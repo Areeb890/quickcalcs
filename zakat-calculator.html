@@ -12,6 +12,18 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Zakat Calculator Pakistan 2026","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"},"description":"Free Zakat calculator for Pakistan with current gold and silver nisab in PKR."},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What percentage is Zakat?","acceptedAnswer":{"@type":"Answer","text":"2.5% of your total net zakatable wealth, once it is above the nisab."}},
+{"@type":"Question","name":"Is Zakat due on gold jewelry that I wear?","acceptedAnswer":{"@type":"Answer","text":"According to the Hanafi view, which most people in Pakistan follow, yes. Zakat applies to gold and silver jewelry even if you wear it. Other schools differ, so follow your scholar if you follow a different view."}},
+{"@type":"Question","name":"Do I pay Zakat on my salary?","acceptedAnswer":{"@type":"Answer","text":"Not on each payment. Zakat applies to the savings from your salary that you still hold on your Zakat date, if they are above the nisab."}},
+{"@type":"Question","name":"Can I pay Zakat in installments?","acceptedAnswer":{"@type":"Answer","text":"Many scholars allow you to pay in advance or in parts, as long as the full amount is paid by your Zakat date. Ask your scholar if your situation is unusual."}},
+{"@type":"Question","name":"Who is eligible to receive Zakat?","acceptedAnswer":{"@type":"Answer","text":"The Quran names eight categories, including the poor and needy, those in debt, travelers in need, and those working to collect and distribute Zakat. You cannot give Zakat to your parents, grandparents, children, or spouse."}},
+{"@type":"Question","name":"Is my house included in Zakat?","acceptedAnswer":{"@type":"Answer","text":"No. Your primary home and personal use items are not included in the Zakat calculation."}}
+]}]}
+</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0f0a00;--surface:rgba(255,255,255,0.04);--border:rgba(255,255,255,0.09);--text:#fff8e7;--muted:rgba(255,248,231,0.55);--accent:#f59e0b;--accent2:#fbbf24;--accent3:#34d399;--radius:16px;--radius-sm:10px}
@@ -264,17 +276,59 @@ footer a:hover{color:var(--accent)}
 
   <section class="seo-section">
     <h2>How to calculate Zakat in Pakistan 2026</h2>
-    <p>Add all zakatable assets — cash, savings, gold, silver, business inventory, investments, and money owed to you. Subtract debts due now. If the remaining amount exceeds the nisab and you've held it for one lunar year, you owe 2.5% as Zakat. If your bank already deducted Zakat on 1st Ramadan, subtract that amount from what you owe.</p>
-    <h3>What assets are included in Zakat?</h3>
-    <p>Cash, bank savings, all gold and silver (including jewelry you wear, according to the Hanafi view followed by most people in Pakistan), business stock, shares at market value, and money owed to you. Your home, car, and personal use items are NOT included.</p>
-    <h3>What is the Nisab for Zakat in Pakistan 2026?</h3>
-    <p>As of 24 November 2026, the silver nisab (52.5 tola) is approximately <span class="n-silver">PKR 248,588</span> and the gold nisab (7.5 tola) is approximately <span class="n-gold">PKR 2,881,020</span>. Most scholars in Pakistan recommend the silver nisab.</p>
-    <h3>What is the 1st Ramadan Zakat deduction by banks?</h3>
-    <p>Banks in Pakistan deduct 2.5% Zakat from eligible savings balances on the 1st of Ramadan, unless the account holder has submitted a valid exemption declaration. Enter the amount deducted in the calculator so you don't pay twice. Your gold, shares, cash at home, and other assets still need to be calculated separately.</p>
+    <p class="field-hint" style="margin-bottom:1rem">Last updated: 24 November 2026 · Rates: 24K gold PKR 384,136 per tola, silver PKR 4,735 per tola</p>
+    <p>Zakat is 2.5% of your net zakatable wealth, paid once a year, if that wealth has stayed above the nisab for a full Islamic lunar year (hawl). The calculator above does the arithmetic, but it helps to know what each step means so you can enter the right numbers.</p>
+
+    <h3>Step 1: Pick your Zakat date</h3>
+    <p>Choose one fixed date each year, for example 1 Ramadan, and calculate everything on that day. Your wealth only needs to be above the nisab on that date once the year has passed. Many people in Pakistan use 1 Ramadan because their bank deducts Zakat then as well.</p>
+
+    <h3>Step 2: Add up your zakatable assets</h3>
+    <p>Include everything below that you own on your Zakat date:</p>
+    <ul style="margin:0 0 .75rem 1.25rem;color:var(--muted);font-size:15px;line-height:1.8">
+      <li>Cash at home, in bank accounts, and in wallets such as JazzCash and Easypaisa</li>
+      <li>Gold and silver of any kind, including jewelry you wear (Hanafi view, followed by most people in Pakistan)</li>
+      <li>Business stock and goods for sale, valued at market price</li>
+      <li>Shares, mutual funds, savings certificates and prize bonds at current value</li>
+      <li>Loans you gave that you expect to be repaid</li>
+      <li>Plots or property bought to resell (but not the home you live in)</li>
+    </ul>
+    <p>Do not include your own house, car, furniture, clothes, or tools you use for work. Money you owe that is due now is subtracted in the next step.</p>
+
+    <h3>Step 3: Subtract debts, then compare with the nisab</h3>
+    <p>Subtract debts that are due now, such as unpaid bills, credit card balances and the installment currently payable on a loan. Compare what is left with the nisab. The nisab is the minimum amount before Zakat applies: <strong class="n-silver" style="display:inline;color:var(--accent)">PKR 248,588</strong> using silver (52.5 tola), or <strong class="n-gold" style="display:inline;color:var(--accent)">PKR 2,881,020</strong> using gold (7.5 tola), at today's rates. If your net wealth is below the nisab you owe nothing. If it is equal or above, you owe 2.5% of the whole amount, not just the part above the nisab.</p>
+
+    <h3>Silver or gold nisab: which one should I use?</h3>
+    <p>Most scholars in Pakistan recommend the silver nisab because it is lower, so more people qualify and more poor people receive help. The gold nisab is much higher at the moment, so using it would exclude many people who hold modest savings. If you are unsure, use the silver nisab or ask your scholar.</p>
+
+    <h3>Worked example 1: Zakat is due</h3>
+    <p>Ahmed has PKR 400,000 in cash and bank savings, 3 tola of 22K gold jewelry worth about PKR 1,056,374 (3 × 384,136 × 22/24), PKR 150,000 in shares, and PKR 50,000 owed to him by a friend. He owes PKR 100,000 on bills. His total assets are PKR 1,656,374, so his net wealth is PKR 1,556,374 after debts. That is well above the silver nisab, so his Zakat is 2.5% of 1,556,374, which is about <strong>PKR 38,909</strong>. If his bank already deducted PKR 7,500 on 1st Ramadan, he still has about <strong>PKR 31,409</strong> to pay.</p>
+
+    <h3>Worked example 2: Zakat is not due</h3>
+    <p>Sana has PKR 180,000 in savings and a small amount of silver worth PKR 20,000. Her net wealth is PKR 200,000, which is below the silver nisab of PKR 248,588, so she does not owe Zakat this year.</p>
+
+    <h3>The 1st Ramadan bank deduction</h3>
+    <p>Under Pakistan's Zakat and Ushr Ordinance, banks deduct 2.5% Zakat from eligible savings balances on the 1st of Ramadan. People who do not want the deduction, for example because they follow a different school of thought, can submit a declaration (often called CZ-50) to their bank. The deduction only covers bank savings, so your gold, shares, cash at home and other assets still need to be calculated and paid separately. Enter the amount deducted in the calculator so you do not pay twice.</p>
+
+    <h3>Zakat on specific assets: common questions</h3>
+    <p><strong>Salary:</strong> Zakat is not charged on each salary payment. It applies to whatever savings from your salary remain on your Zakat date, if they are above the nisab. <strong>Shares:</strong> Shares bought to trade are generally valued at market price. For shares held long term for dividends, scholars differ on the method, so ask your scholar if the amount is large. <strong>Provident fund and savings certificates:</strong> opinions differ on timing, especially for funds you cannot withdraw yet, so check with a scholar. <strong>Property:</strong> a plot or flat bought to resell is zakatable at market value. Your own home, and property you rent out (but not the rent saved up), are not.</p>
+
+    <h3>Who can receive your Zakat?</h3>
+    <p>The Qur'an names eight categories of recipients, including the poor (fuqara), the needy (masakin), those in debt, travelers in need, and those employed to collect and distribute Zakat. You cannot give Zakat to your parents, grandparents, children or spouse, because you are already responsible for supporting them. Many scholars also say it should not be given to Sayyid families. Give it to a trusted person or organization, and make the intention (niyyah) when you pay.</p>
+
+    <h3>Common mistakes to avoid</h3>
+    <ul style="margin:0 0 .75rem 1.25rem;color:var(--muted);font-size:15px;line-height:1.8">
+      <li>Leaving out worn gold and silver jewelry</li>
+      <li>Calculating Zakat only on the amount above the nisab instead of on the full net wealth</li>
+      <li>Using old gold or silver prices from last year</li>
+      <li>Paying twice because the bank deduction was not subtracted</li>
+      <li>Subtracting long-term loans in full instead of only the part currently due</li>
+    </ul>
   </section>
 
   <section style="margin-top:1.5rem">
-    <div class="faq-item"><h3>What percentage is Zakat?</h3><p>2.5% of your total net zakatable wealth above the nisab threshold.</p></div>
+    <div class="faq-item"><h3>What percentage is Zakat?</h3><p>2.5% of your total net zakatable wealth, once it is above the nisab.</p></div>
+    <div class="faq-item"><h3>Is Zakat due on gold jewelry that I wear?</h3><p>According to the Hanafi view, which most people in Pakistan follow, yes. Zakat applies to gold and silver jewelry even if you wear it. Other schools differ, so follow your scholar if you follow a different view.</p></div>
+    <div class="faq-item"><h3>Do I pay Zakat on my salary?</h3><p>Not on each payment. Zakat applies to the savings from your salary that you still hold on your Zakat date, if they are above the nisab.</p></div>
     <div class="faq-item"><h3>Can I pay Zakat in installments?</h3><p>Many scholars allow you to pay in advance or in parts, as long as the full amount is paid by your Zakat date. Ask your scholar if your situation is unusual.</p></div>
     <div class="faq-item"><h3>Who is eligible to receive Zakat?</h3><p>The Qur'an names eight categories, including the poor and needy, those in debt, travelers in need, and those working to collect and distribute Zakat. You can't give Zakat to your parents, grandparents, children, or spouse.</p></div>
     <div class="faq-item"><h3>Is my house included in Zakat?</h3><p>No. Your primary home and personal use items are not included in the Zakat calculation.</p></div>
