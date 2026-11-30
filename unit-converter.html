@@ -3,10 +3,17 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Unit Converter – kg to lbs, cm to inches, km to miles | QuickCalcs</title>
-<meta name="description" content="Free online unit converter. Convert kg to lbs, cm to inches, kilometers to miles, Celsius to Fahrenheit and more. Fast and accurate." />
+<title>Unit Converter – kg to lbs, cm to inches, km to miles, tola to grams | QuickCalcs</title>
+<meta name="description" content="Free unit converter for weight, length, distance and temperature: kg to lbs, cm to inches, km to miles, Celsius to Fahrenheit and tola to grams, with formulas and examples." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://quickcalcs.com/unit-converter" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/unit-converter.html" />
+<meta property="og:title" content="Unit Converter – kg to lbs, cm to inches, km to miles, tola to grams" />
+<meta property="og:description" content="Free unit converter for weight, length, distance and temperature: kg to lbs, cm to inches, km to miles, Celsius to Fahrenheit and tola to grams, with formulas and examples." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/unit-converter.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Unit Converter", "url": "https://quickcalcs-beta.vercel.app/unit-converter.html", "description": "Free unit converter for weight, length, distance and temperature.", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many pounds is 1 kg?", "acceptedAnswer": {"@type": "Answer", "text": "1 kilogram is about 2.20462 pounds. So 70 kg is about 154.3 lbs."}}, {"@type": "Question", "name": "How many centimetres are in 1 inch?", "acceptedAnswer": {"@type": "Answer", "text": "Exactly 2.54 centimetres. So 6 feet (72 inches) is 182.88 cm."}}, {"@type": "Question", "name": "How do I convert Celsius to Fahrenheit?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply by 9/5 (or 1.8) and add 32. For example, 25 °C × 1.8 + 32 = 77 °F. To go back, subtract 32 and multiply by 5/9."}}, {"@type": "Question", "name": "How many grams is 1 tola?", "acceptedAnswer": {"@type": "Answer", "text": "1 tola is about 11.6638 grams, the unit commonly used for gold and silver in Pakistan and India. Use the weight converter's tola option."}}, {"@type": "Question", "name": "How many kilometres is 1 mile?", "acceptedAnswer": {"@type": "Answer", "text": "1 mile is about 1.609 kilometres. So 10 miles is about 16.09 km."}}, {"@type": "Question", "name": "What is the difference between metric and imperial units?", "acceptedAnswer": {"@type": "Answer", "text": "Metric units (kilograms, metres, litres, Celsius) are based on tens and are used in most countries. Imperial and US customary units (pounds, feet, miles, Fahrenheit) are used mainly in the United States and, for some everyday measures, the UK."}}, {"@type": "Question", "name": "How accurate are the conversions?", "acceptedAnswer": {"@type": "Answer", "text": "They use standard conversion factors and show up to four decimal places. For scientific or legal work, check the figure against an authoritative source."}}, {"@type": "Question", "name": "Is my input saved anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversions run in your browser and nothing you enter is stored or sent to us."}}]}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
@@ -18,12 +25,9 @@
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
 body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 20%,rgba(96,165,250,0.10) 0%,transparent 50%),radial-gradient(ellipse at 80% 80%,rgba(129,140,248,0.10) 0%,transparent 50%),radial-gradient(ellipse at 50% 0%,rgba(244,114,182,0.06) 0%,transparent 40%);pointer-events:none;z-index:0}
-
-/* Orbiting arrows */
 .orbit-wrap{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .orbit{position:absolute;font-size:var(--fs);opacity:0.05;animation:spin var(--dur) linear infinite;animation-delay:var(--del)}
 @keyframes spin{from{transform:rotate(0deg) translateX(var(--r)) rotate(0deg)}to{transform:rotate(360deg) translateX(var(--r)) rotate(-360deg)}}
-
 header{position:sticky;top:0;z-index:100;background:rgba(10,14,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
 .header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
 .logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
@@ -37,14 +41,12 @@ nav a:hover{color:var(--accent)}
 .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(10,14,26,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
 .nav-mobile.open{display:flex}
-.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);transition:background 0.15s}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);transition:background 0.15s;margin-left:0}
 .nav-mobile a:hover{background:rgba(96,165,250,0.1);color:var(--accent)}
 .nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
 .nav-overlay.open{display:block}
 @media(max-width:768px){.nav-desktop{display:none}.hamburger{display:flex}}
 .page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
-
-/* Hero */
 .hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(96,165,250,0.12);border:1px solid rgba(96,165,250,0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
 .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,58px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,#e8f0ff 30%,#60a5fa 55%,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both}
@@ -54,21 +56,14 @@ nav a:hover{color:var(--accent)}
 @keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-15px) rotate(5deg)}}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-
-.ad-slot{background:var(--surface);border:1px dashed rgba(255,255,255,0.1);border-radius:var(--radius);height:90px;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted);margin-bottom:2rem}
-
-/* Tabs */
 .tabs{display:flex;gap:8px;margin-bottom:1.5rem;flex-wrap:wrap}
 .tab{padding:9px 20px;border:1px solid var(--border);border-radius:30px;font-size:14px;cursor:pointer;background:var(--surface);color:var(--muted);font-family:'DM Sans',sans-serif;transition:all 0.25s;backdrop-filter:blur(6px)}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.active{background:linear-gradient(135deg,#2563eb,#60a5fa);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(96,165,250,0.35);font-weight:600}
-
 .card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s ease both}
 .converter-panel{display:none}
 .converter-panel.active{display:block}
 .conv-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.5rem}
-
-/* Converter layout */
 .conv-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:end;margin-bottom:1.5rem}
 @media(max-width:500px){.conv-grid{grid-template-columns:1fr}.arrow-wrap{display:none}}
 .field label{display:block;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.06em}
@@ -78,18 +73,13 @@ nav a:hover{color:var(--accent)}
 .arrow-wrap{display:flex;align-items:flex-end;padding-bottom:13px;justify-content:center}
 .arrow-icon{font-size:24px;color:var(--accent);animation:arrowPulse 1.5s ease-in-out infinite}
 @keyframes arrowPulse{0%,100%{transform:translateX(0);opacity:0.7}50%{transform:translateX(4px);opacity:1}}
-
-/* Big result */
 .result-box{display:none;margin-top:1.5rem;background:linear-gradient(135deg,rgba(96,165,250,0.12),rgba(129,140,248,0.08));border:1px solid rgba(96,165,250,0.25);border-radius:var(--radius-sm);padding:1.75rem;text-align:center}
 .result-num{font-family:'DM Serif Display',serif;font-size:48px;color:var(--accent);line-height:1}
 .result-label{font-size:14px;color:var(--muted);margin-top:8px}
-
-/* Quick reference */
 .ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .ref-item{background:rgba(96,165,250,0.07);border:1px solid rgba(96,165,250,0.15);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
 .ref-item:hover{transform:translateY(-2px);border-color:rgba(96,165,250,0.35)}
 .ref-item strong{display:block;font-size:14px;color:var(--text);margin-bottom:3px}
-
 .seo-section{margin-top:3rem}
 .seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
 .seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
@@ -100,6 +90,17 @@ nav a:hover{color:var(--accent)}
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent)}
+.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
 </style>
 </head>
 <body>
@@ -107,10 +108,8 @@ footer a:hover{color:var(--accent)}
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
-    <nav class="nav-desktop">
-      <a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakaat Calculator</a>
-    </nav>
-    <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakat Calculator</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 <nav class="nav-mobile" id="nav-mobile">
@@ -119,7 +118,9 @@ footer a:hover{color:var(--accent)}
   <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
   <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
   <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
-  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakaat Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
 </nav>
 <main class="page">
   <div class="hero">
@@ -135,7 +136,6 @@ footer a:hover{color:var(--accent)}
     <h1>Convert Anything<br>In Seconds</h1>
     <p>Weight, length, distance, temperature — instant accurate conversions for everyday life and travel.</p>
   </div>
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
 
   <div class="tabs">
     <button class="tab active" onclick="switchTab('weight',this)">⚖️ Weight</button>
@@ -145,29 +145,28 @@ footer a:hover{color:var(--accent)}
   </div>
 
   <div class="card">
-    <!-- Weight -->
     <div class="converter-panel active" id="panel-weight">
       <p class="conv-title">⚖️ Weight converter</p>
       <div class="conv-grid">
-        <div class="field"><label>Amount</label><input type="number" id="w-input" placeholder="e.g. 70" oninput="convertWeight()" /></div>
+        <div class="field"><label for="w-input">Amount</label><input type="number" id="w-input" placeholder="e.g. 70" oninput="convertWeight()" /></div>
         <div class="arrow-wrap"><div class="arrow-icon">→</div></div>
-        <div class="field"><label>Convert</label>
+        <div class="field"><label for="w-type">Convert</label>
           <select id="w-type" onchange="convertWeight()">
             <option value="kg-lbs">kg → lbs</option><option value="lbs-kg">lbs → kg</option>
             <option value="kg-g">kg → grams</option><option value="g-kg">grams → kg</option>
             <option value="kg-oz">kg → oz</option><option value="oz-kg">oz → kg</option>
+            <option value="tola-g">tola → grams</option><option value="g-tola">grams → tola</option>
           </select>
         </div>
       </div>
       <div class="result-box" id="w-result"><div class="result-num" id="w-num"></div><div class="result-label" id="w-lbl"></div></div>
     </div>
-    <!-- Length -->
     <div class="converter-panel" id="panel-length">
       <p class="conv-title">📏 Length converter</p>
       <div class="conv-grid">
-        <div class="field"><label>Amount</label><input type="number" id="l-input" placeholder="e.g. 180" oninput="convertLength()" /></div>
+        <div class="field"><label for="l-input">Amount</label><input type="number" id="l-input" placeholder="e.g. 180" oninput="convertLength()" /></div>
         <div class="arrow-wrap"><div class="arrow-icon">→</div></div>
-        <div class="field"><label>Convert</label>
+        <div class="field"><label for="l-type">Convert</label>
           <select id="l-type" onchange="convertLength()">
             <option value="cm-in">cm → inches</option><option value="in-cm">inches → cm</option>
             <option value="m-ft">meters → feet</option><option value="ft-m">feet → meters</option>
@@ -177,13 +176,12 @@ footer a:hover{color:var(--accent)}
       </div>
       <div class="result-box" id="l-result"><div class="result-num" id="l-num"></div><div class="result-label" id="l-lbl"></div></div>
     </div>
-    <!-- Distance -->
     <div class="converter-panel" id="panel-distance">
       <p class="conv-title">🗺️ Distance converter</p>
       <div class="conv-grid">
-        <div class="field"><label>Amount</label><input type="number" id="d-input" placeholder="e.g. 10" oninput="convertDistance()" /></div>
+        <div class="field"><label for="d-input">Amount</label><input type="number" id="d-input" placeholder="e.g. 10" oninput="convertDistance()" /></div>
         <div class="arrow-wrap"><div class="arrow-icon">→</div></div>
-        <div class="field"><label>Convert</label>
+        <div class="field"><label for="d-type">Convert</label>
           <select id="d-type" onchange="convertDistance()">
             <option value="km-mi">km → miles</option><option value="mi-km">miles → km</option>
             <option value="km-m">km → meters</option><option value="m-km">meters → km</option>
@@ -193,13 +191,12 @@ footer a:hover{color:var(--accent)}
       </div>
       <div class="result-box" id="d-result"><div class="result-num" id="d-num"></div><div class="result-label" id="d-lbl"></div></div>
     </div>
-    <!-- Temperature -->
     <div class="converter-panel" id="panel-temp">
       <p class="conv-title">🌡️ Temperature converter</p>
       <div class="conv-grid">
-        <div class="field"><label>Amount</label><input type="number" id="t-input" placeholder="e.g. 100" oninput="convertTemp()" /></div>
+        <div class="field"><label for="t-input">Amount</label><input type="number" id="t-input" placeholder="e.g. 100" oninput="convertTemp()" /></div>
         <div class="arrow-wrap"><div class="arrow-icon">→</div></div>
-        <div class="field"><label>Convert</label>
+        <div class="field"><label for="t-type">Convert</label>
           <select id="t-type" onchange="convertTemp()">
             <option value="c-f">°C → °F</option><option value="f-c">°F → °C</option>
             <option value="c-k">°C → Kelvin</option><option value="k-c">Kelvin → °C</option>
@@ -219,24 +216,42 @@ footer a:hover{color:var(--accent)}
       <div class="ref-item"><strong>0°C = 32°F</strong>Freezing point</div>
       <div class="ref-item"><strong>100°C = 212°F</strong>Boiling point</div>
       <div class="ref-item"><strong>1 foot = 30.48 cm</strong>Foot to centimeter</div>
+      <div class="ref-item"><strong>1 tola = 11.664 g</strong>Gold and silver unit</div>
     </div>
   </div>
 
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
   <section class="seo-section">
-    <h2>How to use this unit converter</h2>
-    <p>Select a category — Weight, Length, Distance, or Temperature. Enter your number and choose the conversion type. Results appear instantly as you type.</p>
-    <h3>Why use an online unit converter?</h3>
-    <p>Perfect for cooking, fitness, travel, science, and everyday life.</p>
+    <h2>Unit Converter: formulas, factors and examples</h2>
+    <p class="upd">Last updated: November 2026</p>
+    <p>This free unit converter changes weight, length, distance and temperature between metric and imperial units, and also converts tola to grams for gold and silver. The result updates as you type, and the notes below show the exact factors used so you can verify any answer.</p>
+    <h3>How to use this unit converter</h3>
+    <p>Pick a category using the tabs: Weight, Length, Distance or Temperature. Type a number, choose the conversion from the drop-down, and the result updates as you type. The quick-reference box shows the most common conversion factors so you can sanity-check any result.</p>
+    <h3>Common conversion factors</h3>
+    <div class="tbl-wrap"><table><tr><th>From</th><th>To</th><th>Factor</th></tr><tr><td>1 kilogram</td><td>pounds</td><td>2.20462</td></tr><tr><td>1 pound</td><td>kilograms</td><td>0.45359</td></tr><tr><td>1 inch</td><td>centimetres</td><td>2.54 (exact)</td></tr><tr><td>1 foot</td><td>metres</td><td>0.3048 (exact)</td></tr><tr><td>1 mile</td><td>kilometres</td><td>1.60934</td></tr><tr><td>1 tola</td><td>grams</td><td>11.6638</td></tr></table></div>
+    <h3>Temperature formulas</h3>
+    <p>Celsius to Fahrenheit: °F = °C × 9/5 + 32. Fahrenheit to Celsius: °C = (°F − 32) × 5/9. Celsius to Kelvin: K = °C + 273.15. For example, normal body temperature of 37 °C is 98.6 °F, water freezes at 0 °C (32 °F) and boils at 100 °C (212 °F) at sea level.</p>
+    <h3>Worked examples</h3>
+    <ul><li>A person weighing 70 kg weighs about 154.3 lbs (70 × 2.20462).</li><li>A height of 6 ft is 72 inches, or 182.88 cm (72 × 2.54).</li><li>A 100 km road trip is about 62.1 miles (100 × 0.621371).</li><li>A 10-tola gold bar weighs about 116.64 g (10 × 11.6638).</li></ul>
+    <h3>Tola, gold and Zakat</h3>
+    <p>The tola is a traditional unit used for gold and silver in Pakistan and India, equal to about 11.6638 grams. The Zakat nisab is commonly given as 7.5 tola of gold or 52.5 tola of silver, so this converter helps you check your own gold and silver weight. You can then use our <a href="zakat-calculator.html">Zakat Calculator</a> to work out what you owe.</p>
+    <h3>Tips for accurate conversions</h3>
+    <p>Check that you picked the right direction (kg to lbs, not lbs to kg), keep extra decimal places while you calculate and round only at the end, and remember that US and UK gallons and some other volume units differ. For cooking, a small rounding difference rarely matters; for science, engineering or medicine, use the full precision and an authoritative source.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="zakat-calculator.html">Zakat Calculator</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="age-calculator.html">Age Calculator</a></div>
   </section>
+
   <section style="margin-top:1.5rem">
-    <div class="faq-item"><h3>How many lbs is 1 kg?</h3><p>1 kilogram equals 2.2046 pounds. So 70 kg = about 154.3 lbs.</p></div>
-    <div class="faq-item"><h3>How many cm is 1 inch?</h3><p>1 inch equals exactly 2.54 centimeters. So 6 feet (72 inches) = about 182.9 cm.</p></div>
-    <div class="faq-item"><h3>How do I convert Celsius to Fahrenheit?</h3><p>Multiply by 9/5 then add 32. For example 25°C × 9/5 + 32 = 77°F.</p></div>
+    <div class="faq-item"><h3>How many pounds is 1 kg?</h3><p>1 kilogram is about 2.20462 pounds. So 70 kg is about 154.3 lbs.</p></div>
+    <div class="faq-item"><h3>How many centimetres are in 1 inch?</h3><p>Exactly 2.54 centimetres. So 6 feet (72 inches) is 182.88 cm.</p></div>
+    <div class="faq-item"><h3>How do I convert Celsius to Fahrenheit?</h3><p>Multiply by 9/5 (or 1.8) and add 32. For example, 25 °C × 1.8 + 32 = 77 °F. To go back, subtract 32 and multiply by 5/9.</p></div>
+    <div class="faq-item"><h3>How many grams is 1 tola?</h3><p>1 tola is about 11.6638 grams, the unit commonly used for gold and silver in Pakistan and India. Use the weight converter's tola option.</p></div>
+    <div class="faq-item"><h3>How many kilometres is 1 mile?</h3><p>1 mile is about 1.609 kilometres. So 10 miles is about 16.09 km.</p></div>
+    <div class="faq-item"><h3>What is the difference between metric and imperial units?</h3><p>Metric units (kilograms, metres, litres, Celsius) are based on tens and are used in most countries. Imperial and US customary units (pounds, feet, miles, Fahrenheit) are used mainly in the United States and, for some everyday measures, the UK.</p></div>
+    <div class="faq-item"><h3>How accurate are the conversions?</h3><p>They use standard conversion factors and show up to four decimal places. For scientific or legal work, check the figure against an authoritative source.</p></div>
+    <div class="faq-item"><h3>Is my input saved anywhere?</h3><p>No. The conversions run in your browser and nothing you enter is stored or sent to us.</p></div>
   </section>
-  <div class="ad-slot" style="margin-top:2rem">Advertisement — Google AdSense goes here</div>
 </main>
-<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p></footer>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
 <a href="contact.html" style="position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#2563eb,#60a5fa);color:#fff;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(96,165,250,0.4);z-index:997;">💬 Feedback</a>
 <script>
 function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
@@ -244,7 +259,7 @@ function closeMenu(){document.getElementById('hamburger').classList.remove('open
 window.addEventListener('resize',()=>{if(window.innerWidth>768)closeMenu()});
 function switchTab(panel,btn){document.querySelectorAll('.converter-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));document.getElementById('panel-'+panel).classList.add('active');btn.classList.add('active');}
 function showResult(numId,lblId,boxId,value,label){document.getElementById(boxId).style.display='block';document.getElementById(numId).textContent=value;document.getElementById(lblId).textContent=label;}
-function convertWeight(){const v=parseFloat(document.getElementById('w-input').value);if(isNaN(v))return;const type=document.getElementById('w-type').value;const c={'kg-lbs':[v*2.20462,'lbs','kg → pounds'],'lbs-kg':[v/2.20462,'kg','pounds → kg'],'kg-g':[v*1000,'g','kg → grams'],'g-kg':[v/1000,'kg','grams → kg'],'kg-oz':[v*35.274,'oz','kg → oz'],'oz-kg':[v/35.274,'kg','oz → kg']};const[r,u,l]=c[type];showResult('w-num','w-lbl','w-result',r.toFixed(4)+' '+u,l);}
+function convertWeight(){const v=parseFloat(document.getElementById('w-input').value);if(isNaN(v))return;const type=document.getElementById('w-type').value;const c={'kg-lbs':[v*2.20462,'lbs','kg → pounds'],'lbs-kg':[v/2.20462,'kg','pounds → kg'],'kg-g':[v*1000,'g','kg → grams'],'g-kg':[v/1000,'kg','grams → kg'],'kg-oz':[v*35.274,'oz','kg → oz'],'oz-kg':[v/35.274,'kg','oz → kg'],'tola-g':[v*11.6638,'g','tola → grams'],'g-tola':[v/11.6638,'tola','grams → tola']};const[r,u,l]=c[type];showResult('w-num','w-lbl','w-result',r.toFixed(4)+' '+u,l);}
 function convertLength(){const v=parseFloat(document.getElementById('l-input').value);if(isNaN(v))return;const type=document.getElementById('l-type').value;const c={'cm-in':[v/2.54,'in','cm → inches'],'in-cm':[v*2.54,'cm','inches → cm'],'m-ft':[v*3.28084,'ft','m → feet'],'ft-m':[v/3.28084,'m','feet → m'],'cm-m':[v/100,'m','cm → m'],'m-cm':[v*100,'cm','m → cm']};const[r,u,l]=c[type];showResult('l-num','l-lbl','l-result',r.toFixed(4)+' '+u,l);}
 function convertDistance(){const v=parseFloat(document.getElementById('d-input').value);if(isNaN(v))return;const type=document.getElementById('d-type').value;const c={'km-mi':[v*0.621371,'mi','km → miles'],'mi-km':[v*1.60934,'km','miles → km'],'km-m':[v*1000,'m','km → m'],'m-km':[v/1000,'km','m → km'],'mi-ft':[v*5280,'ft','miles → feet'],'ft-mi':[v/5280,'mi','feet → miles']};const[r,u,l]=c[type];showResult('d-num','d-lbl','d-result',r.toFixed(4)+' '+u,l);}
 function convertTemp(){const v=parseFloat(document.getElementById('t-input').value);if(isNaN(v))return;const type=document.getElementById('t-type').value;let r,u,l;if(type==='c-f'){r=v*9/5+32;u='°F';l='Celsius → Fahrenheit';}else if(type==='f-c'){r=(v-32)*5/9;u='°C';l='Fahrenheit → Celsius';}else if(type==='c-k'){r=v+273.15;u='K';l='Celsius → Kelvin';}else{r=v-273.15;u='°C';l='Kelvin → Celsius';}showResult('t-num','t-lbl','t-result',r.toFixed(2)+' '+u,l);}
