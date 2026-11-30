@@ -4,11 +4,15 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>BMI Calculator – Calculate Your Body Mass Index Free | QuickCalcs</title>
-<meta name="description" content="Free online BMI calculator. Enter your height and weight to instantly calculate your Body Mass Index and find out if you are underweight, normal, overweight or obese." />
+<meta name="description" content="Free BMI calculator in metric or imperial units. Get your BMI, WHO category and healthy weight range for your height. For adults 18+. Private and instant." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://quickcalcs.com/bmi-calculator" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/bmi-calculator.html" />
+<meta property="og:title" content="BMI Calculator – Calculate Your Body Mass Index Free" />
+<meta property="og:description" content="Free BMI calculator in metric or imperial units. Get your BMI, WHO category and healthy weight range for your height. For adults 18+. Private and instant." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/bmi-calculator.html" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"BMI Calculator","url":"https://quickcalcs.com/bmi-calculator","description":"Free online BMI calculator.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "BMI Calculator", "url": "https://quickcalcs-beta.vercel.app/bmi-calculator.html", "description": "Free BMI calculator showing body mass index, category and healthy weight range.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate BMI?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your weight in kilograms by your height in metres squared. For example, 70 kg at 1.75 m is 70 ÷ 3.0625 = 22.9. This calculator does it instantly in metric or imperial units."}}, {"@type": "Question", "name": "What BMI is considered overweight?", "acceptedAnswer": {"@type": "Answer", "text": "Under the standard adult categories, 25 to 29.9 is overweight and 30 or above is obese. Some health bodies use lower cut-offs for South and East Asian adults, so ask your doctor which applies to you."}}, {"@type": "Question", "name": "What is a healthy BMI range?", "acceptedAnswer": {"@type": "Answer", "text": "For most adults, 18.5 to 24.9 is the healthy range. The results table shows the weight range that corresponds to this for your height."}}, {"@type": "Question", "name": "Can I use this BMI calculator for my child?", "acceptedAnswer": {"@type": "Answer", "text": "No. This tool is for adults aged 18 and over. Children and teens are assessed using BMI-for-age percentiles, which depend on age and sex. Please ask a paediatrician."}}, {"@type": "Question", "name": "Is BMI accurate for athletes or pregnant women?", "acceptedAnswer": {"@type": "Answer", "text": "Not reliably. BMI cannot tell muscle from fat, so muscular people can show a high BMI. It is also not meant for pregnant women. Talk to a health professional for a proper assessment."}}, {"@type": "Question", "name": "Does BMI diagnose a health problem?", "acceptedAnswer": {"@type": "Answer", "text": "No. BMI is a quick screening number, not a diagnosis. A doctor looks at other factors such as waist size, blood pressure, blood sugar, family history and lifestyle."}}, {"@type": "Question", "name": "How is the healthy weight range calculated?", "acceptedAnswer": {"@type": "Answer", "text": "We multiply your height in metres squared by 18.5 and by 24.9 to find the lowest and highest weights that fall in the normal BMI range for your height."}}, {"@type": "Question", "name": "Is my height and weight data saved?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing is sent to or stored on our servers."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,207 +21,67 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#0a1628;
-  --surface:rgba(255,255,255,0.05);
-  --border:rgba(255,255,255,0.1);
-  --text:#e8f4f8;
-  --muted:rgba(232,244,248,0.55);
-  --accent:#34d399;
-  --accent2:#06b6d4;
-  --accent3:#f59e0b;
-  --radius:16px;
-  --radius-sm:10px;
-}
+:root{--bg:#0a1628;--surface:rgba(255,255,255,0.05);--border:rgba(255,255,255,0.1);--text:#e8f4f8;--muted:rgba(232,244,248,0.55);--accent:#34d399;--accent2:#06b6d4;--accent3:#f59e0b;--radius:16px;--radius-sm:10px}
 html{scroll-behavior:smooth}
-body{
-  font-family:'DM Sans',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  min-height:100vh;
-  line-height:1.6;
-  overflow-x:hidden;
-}
-body::before{
-  content:'';position:fixed;inset:0;
-  background:
-    radial-gradient(ellipse at 10% 30%,rgba(52,211,153,0.10) 0%,transparent 50%),
-    radial-gradient(ellipse at 90% 70%,rgba(6,182,212,0.10) 0%,transparent 50%),
-    radial-gradient(ellipse at 50% 90%,rgba(16,185,129,0.07) 0%,transparent 40%);
-  pointer-events:none;z-index:0;
-}
-
-/* Pulse rings background */
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 10% 30%,rgba(52,211,153,0.10) 0%,transparent 50%),radial-gradient(ellipse at 90% 70%,rgba(6,182,212,0.10) 0%,transparent 50%),radial-gradient(ellipse at 50% 90%,rgba(16,185,129,0.07) 0%,transparent 40%);pointer-events:none;z-index:0}
 .pulse-rings{position:fixed;inset:0;pointer-events:none;z-index:0;display:flex;align-items:center;justify-content:center}
-.ring{
-  position:absolute;border-radius:50%;
-  border:1px solid rgba(52,211,153,0.08);
-  animation:ringPulse 4s ease-out infinite;
-}
-@keyframes ringPulse{
-  0%{transform:scale(0.8);opacity:0.6}
-  100%{transform:scale(2.5);opacity:0}
-}
-
-header{
-  position:sticky;top:0;z-index:100;
-  background:rgba(10,22,40,0.85);
-  backdrop-filter:blur(20px);
-  border-bottom:1px solid var(--border);
-  padding:0 1.5rem;
-}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(52,211,153,0.08);animation:ringPulse 4s ease-out infinite}
+@keyframes ringPulse{0%{transform:scale(0.8);opacity:0.6}100%{transform:scale(2.5);opacity:0}}
+header{position:sticky;top:0;z-index:100;background:rgba(10,22,40,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
 .header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
 .logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
 .logo span{color:var(--accent)}
 nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.25rem;transition:color 0.2s}
 nav a:hover{color:var(--accent)}
-
 .page{max-width:900px;margin:0 auto;padding:3rem 1.5rem 5rem;position:relative;z-index:1}
-
-/* Hero */
 .hero{text-align:center;margin-bottom:3rem;padding:4rem 2rem 3rem;position:relative}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  background:rgba(52,211,153,0.12);
-  border:1px solid rgba(52,211,153,0.3);
-  border-radius:30px;padding:6px 16px;
-  font-size:13px;color:var(--accent);
-  margin-bottom:1.5rem;
-  animation:fadeDown 0.6s ease both;
-}
-.hero h1{
-  font-family:'DM Serif Display',serif;
-  font-size:clamp(36px,6vw,58px);
-  font-weight:400;line-height:1.1;margin-bottom:1rem;
-  background:linear-gradient(135deg,#e8f4f8 30%,#34d399 60%,#06b6d4);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
-  animation:fadeDown 0.6s 0.1s ease both;
-}
-.hero p{font-size:17px;color:var(--muted);max-width:460px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,58px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,#e8f4f8 30%,#34d399 60%,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both}
+.hero p{font-size:17px;color:var(--muted);max-width:460px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
 .emoji-ring{position:absolute;inset:0;pointer-events:none}
-.emoji-float{
-  position:absolute;font-size:26px;
-  animation:floatOrbit var(--dur2) ease-in-out infinite;
-  animation-delay:var(--delay2);opacity:0.75;
-}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
 @keyframes floatOrbit{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-15px) scale(1.1)}}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-
-.ad-slot{
-  background:var(--surface);border:1px dashed rgba(255,255,255,0.12);
-  border-radius:var(--radius);height:90px;display:flex;align-items:center;
-  justify-content:center;font-size:13px;color:var(--muted);margin-bottom:2rem;
-}
-
-.card{
-  background:rgba(255,255,255,0.04);border:1px solid var(--border);
-  border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;
-  backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.3s ease both;
-}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.3s ease both}
 .card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
-
-/* Unit toggle */
-.toggle-wrap{
-  display:flex;background:rgba(255,255,255,0.06);
-  border:1px solid var(--border);
-  border-radius:30px;padding:4px;margin-bottom:1.75rem;width:fit-content;
-}
-.toggle-btn{
-  padding:8px 22px;border-radius:26px;border:none;
-  background:none;font-family:'DM Sans',sans-serif;font-size:14px;
-  cursor:pointer;color:var(--muted);transition:all 0.25s;
-}
-.toggle-btn.active{
-  background:linear-gradient(135deg,#059669,#34d399);
-  color:#fff;font-weight:600;
-  box-shadow:0 2px 12px rgba(52,211,153,0.35);
-}
-
+.toggle-wrap{display:flex;background:rgba(255,255,255,0.06);border:1px solid var(--border);border-radius:30px;padding:4px;margin-bottom:1.75rem;width:fit-content}
+.toggle-btn{padding:8px 22px;border-radius:26px;border:none;background:none;font-family:'DM Sans',sans-serif;font-size:14px;cursor:pointer;color:var(--muted);transition:all 0.25s}
+.toggle-btn.active{background:linear-gradient(135deg,#059669,#34d399);color:#fff;font-weight:600;box-shadow:0 2px 12px rgba(52,211,153,0.35)}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:1.5rem}
 @media(max-width:500px){.form-grid{grid-template-columns:1fr}}
 .field label{display:block;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.08em}
-.field input{
-  width:100%;padding:12px 16px;
-  border:1px solid var(--border);border-radius:var(--radius-sm);
-  font-family:'DM Sans',sans-serif;font-size:15px;
-  background:rgba(255,255,255,0.06);color:var(--text);outline:none;
-  transition:border-color 0.2s,box-shadow 0.2s;
-}
+.field input{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
 .field input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(52,211,153,0.2)}
 .field .unit{font-size:12px;color:var(--muted);margin-top:5px}
-
-.calc-btn{
-  width:100%;padding:15px;
-  background:linear-gradient(135deg,#059669,#34d399,#06b6d4);
-  color:#fff;border:none;border-radius:var(--radius-sm);
-  font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;
-  cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;
-  box-shadow:0 4px 20px rgba(52,211,153,0.35);
-}
+.calc-btn{width:100%;padding:15px;background:linear-gradient(135deg,#059669,#34d399,#06b6d4);color:#fff;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(52,211,153,0.35)}
 .calc-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(52,211,153,0.45)}
 .calc-btn:active{transform:translateY(0)}
-
-/* Results */
 #results{display:none;margin-top:2rem}
-
-/* Big BMI circle */
 .bmi-circle-wrap{display:flex;justify-content:center;margin-bottom:1.75rem}
-.bmi-circle{
-  width:160px;height:160px;border-radius:50%;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  border:3px solid var(--accent);
-  box-shadow:0 0 40px rgba(52,211,153,0.3);
-  transition:border-color 0.5s,box-shadow 0.5s;
-  background:rgba(52,211,153,0.07);
-}
-.bmi-circle .bmi-number{
-  font-family:'DM Serif Display',serif;font-size:52px;line-height:1;
-  color:var(--accent);transition:color 0.5s;
-}
+.bmi-circle{width:160px;height:160px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid var(--accent);box-shadow:0 0 40px rgba(52,211,153,0.3);transition:border-color 0.5s,box-shadow 0.5s;background:rgba(52,211,153,0.07)}
+.bmi-circle .bmi-number{font-family:'DM Serif Display',serif;font-size:52px;line-height:1;color:var(--accent);transition:color 0.5s}
 .bmi-circle .bmi-category{font-size:13px;font-weight:600;margin-top:4px;transition:color 0.5s}
 .bmi-desc{text-align:center;font-size:14px;color:var(--muted);margin-bottom:1.5rem}
-
-/* Scale bar */
 .scale-wrap{margin-bottom:1.5rem}
-.scale-bar{
-  height:14px;border-radius:7px;
-  background:linear-gradient(to right,#60a5fa,#34d399,#f59e0b,#ef4444);
-  position:relative;margin-bottom:8px;
-  box-shadow:0 2px 8px rgba(0,0,0,0.3);
-}
-.scale-marker{
-  position:absolute;top:-5px;
-  width:24px;height:24px;
-  background:#fff;border-radius:50%;
-  transform:translateX(-50%);
-  border:3px solid #1a1a2e;
-  box-shadow:0 2px 10px rgba(0,0,0,0.4);
-  transition:left 0.7s cubic-bezier(0.34,1.56,0.64,1);
-}
+.scale-bar{height:14px;border-radius:7px;background:linear-gradient(to right,#60a5fa,#34d399,#f59e0b,#ef4444);position:relative;margin-bottom:8px;box-shadow:0 2px 8px rgba(0,0,0,0.3)}
+.scale-marker{position:absolute;top:-5px;width:24px;height:24px;background:#fff;border-radius:50%;transform:translateX(-50%);border:3px solid #1a1a2e;box-shadow:0 2px 10px rgba(0,0,0,0.4);transition:left 0.7s cubic-bezier(0.34,1.56,0.64,1)}
 .scale-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
-
 .detail-table{width:100%;border-collapse:collapse;font-size:14px}
 .detail-table tr{border-bottom:1px solid var(--border)}
 .detail-table tr:last-child{border-bottom:none}
 .detail-table td{padding:11px 0}
 .detail-table td:first-child{color:var(--muted)}
 .detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
-
-/* Category cards */
 .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
-.cat-item{
-  padding:12px 14px;border-radius:var(--radius-sm);
-  font-size:13px;border:1px solid transparent;
-  transition:transform 0.2s;
-}
+.cat-item{padding:12px 14px;border-radius:var(--radius-sm);font-size:13px;border:1px solid transparent;transition:transform 0.2s}
 .cat-item:hover{transform:translateY(-2px)}
 .cat-item strong{display:block;font-size:15px;margin-bottom:3px}
 .cat-under{background:rgba(96,165,250,0.1);border-color:rgba(96,165,250,0.25);color:#93c5fd}
 .cat-normal{background:rgba(52,211,153,0.1);border-color:rgba(52,211,153,0.25);color:#6ee7b7}
 .cat-over{background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.25);color:#fcd34d}
 .cat-obese{background:rgba(239,68,68,0.1);border-color:rgba(239,68,68,0.25);color:#fca5a5}
-
 .seo-section{margin-top:3rem}
 .seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
 .seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
@@ -228,11 +92,21 @@ nav a:hover{color:var(--accent)}
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent)}
+@media(max-width:768px){.header-inner{height:auto;min-height:56px;padding:.5rem 0;flex-wrap:wrap;gap:.25rem 1rem}header nav{display:flex;flex-wrap:wrap;gap:.2rem .9rem}header nav a{margin-left:0}}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
 </style>
 </head>
 <body>
 
-<!-- Pulse ring background -->
 <div class="pulse-rings">
   <div class="ring" style="width:300px;height:300px;animation-delay:0s"></div>
   <div class="ring" style="width:500px;height:500px;animation-delay:1.3s"></div>
@@ -242,14 +116,7 @@ footer a:hover{color:var(--accent)}
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
-    <nav>
-      <a href="age-calculator.html">Age</a>
-      <a href="gpa-calculator.html">GPA</a>
-      <a href="unit-converter.html">Units</a>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="percentage-calculator.html">Percentage Calculator</a>
-      <a href="zakat-calculator.html">Zakaat Calculator</a>
-    </nav>
+    <nav><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakat Calculator</a><a href="about.html">About</a></nav>
   </div>
 </header>
 
@@ -269,8 +136,6 @@ footer a:hover{color:var(--accent)}
     <p>Enter your height and weight to instantly calculate your BMI and see exactly where you stand.</p>
   </div>
 
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
-
   <div class="card">
     <p class="card-title">Select unit system</p>
     <div class="toggle-wrap">
@@ -281,12 +146,12 @@ footer a:hover{color:var(--accent)}
     <div id="metric-form">
       <div class="form-grid">
         <div class="field">
-          <label>📏 Height</label>
+          <label for="m-height">📏 Height</label>
           <input type="number" id="m-height" placeholder="e.g. 175" min="50" max="250" />
           <div class="unit">centimeters (cm)</div>
         </div>
         <div class="field">
-          <label>⚖️ Weight</label>
+          <label for="m-weight">⚖️ Weight</label>
           <input type="number" id="m-weight" placeholder="e.g. 70" min="10" max="300" />
           <div class="unit">kilograms (kg)</div>
         </div>
@@ -296,17 +161,17 @@ footer a:hover{color:var(--accent)}
     <div id="imperial-form" style="display:none">
       <div class="form-grid">
         <div class="field">
-          <label>📏 Height (feet)</label>
+          <label for="i-feet">📏 Height (feet)</label>
           <input type="number" id="i-feet" placeholder="e.g. 5" min="1" max="8" />
           <div class="unit">feet</div>
         </div>
         <div class="field">
-          <label>📏 Height (inches)</label>
+          <label for="i-inches">📏 Height (inches)</label>
           <input type="number" id="i-inches" placeholder="e.g. 9" min="0" max="11" />
           <div class="unit">inches</div>
         </div>
         <div class="field">
-          <label>⚖️ Weight</label>
+          <label for="i-weight">⚖️ Weight</label>
           <input type="number" id="i-weight" placeholder="e.g. 154" min="20" max="700" />
           <div class="unit">pounds (lbs)</div>
         </div>
@@ -341,6 +206,7 @@ footer a:hover{color:var(--accent)}
           <tr><td>Healthy weight range for your height</td><td id="d-range"></td></tr>
           <tr><td>Weight adjustment needed</td><td id="d-diff"></td></tr>
         </table>
+        <p class="note-box">BMI is a general screening number for adults, not a medical diagnosis. It does not account for muscle, age or body type. Please speak to a doctor about your health. See our <a href="disclaimer.html" style="color:var(--accent)">Disclaimer</a>.</p>
       </div>
     </div>
   </div>
@@ -355,28 +221,40 @@ footer a:hover{color:var(--accent)}
     </div>
   </div>
 
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
-
   <section class="seo-section">
-    <h2>What is BMI and how is it calculated?</h2>
-    <p>BMI (Body Mass Index) uses your height and weight to estimate healthy weight. It's calculated by dividing your weight in kg by your height in meters squared.</p>
-    <h3>Is BMI accurate?</h3>
-    <p>BMI is a useful screening tool but doesn't directly measure body fat. Athletes may have high BMI due to muscle mass. Always consult a doctor for a full health assessment.</p>
-    <h3>What is a healthy BMI?</h3>
-    <p>A BMI between 18.5 and 24.9 is considered healthy for most adults.</p>
+    <h2>BMI Calculator: how it works and how to read your result</h2>
+    <p class="upd">Last updated: November 2026</p>
+    <p>This free BMI calculator works out your Body Mass Index from your height and weight and shows which standard adult category you fall in, together with the weight range that is healthy for your height. It is for adults aged 18 and over, and your numbers stay in your browser.</p>
+    <h3>What BMI is and how it is calculated</h3>
+    <p>Body Mass Index (BMI) is a number that compares your weight with your height. It is widely used as a quick screening tool because it is simple and needs no equipment. The formula in metric units is weight in kilograms divided by height in metres squared. In imperial units it is 703 multiplied by weight in pounds, divided by height in inches squared.</p>
+    <h3>Worked example</h3>
+    <p>A person who weighs 70 kg and is 175 cm (1.75 m) tall has a BMI of 70 ÷ (1.75 × 1.75) = 70 ÷ 3.0625 = 22.9, which is in the normal range. In imperial units, 154 lb at 5 ft 9 in (69 in) gives 703 × 154 ÷ 4761 = 22.7. The small difference comes from rounding the unit conversions. At 175 cm, the healthy weight range works out to about 56.7 kg to 76.3 kg.</p>
+    <h3>BMI categories for adults</h3>
+    <div class="tbl-wrap"><table><tr><th>BMI</th><th>Category</th></tr><tr><td>Below 18.5</td><td>Underweight</td></tr><tr><td>18.5 – 24.9</td><td>Normal weight</td></tr><tr><td>25 – 29.9</td><td>Overweight</td></tr><tr><td>30 and above</td><td>Obese</td></tr></table></div><p>These are the standard World Health Organization adult categories. Some health organisations suggest lower action points for South and East Asian adults (around 23 for increased risk and 27.5 for high risk) because health risks can rise at a lower BMI in these populations. If you are of South Asian background, ask your doctor which cut-offs they use.</p>
+    <h3>What BMI cannot tell you</h3>
+    <p>BMI is only a screening number. It does not measure body fat directly and does not show where fat is stored. Muscular people and athletes can have a high BMI without excess fat. Older adults may have a normal BMI but low muscle mass. BMI is not designed for children, teenagers or pregnant women, and it should never be used alone to judge health. Waist size, blood pressure, blood sugar, diet, activity and family history all matter.</p>
+    <h3>What to do with your result</h3>
+    <p>If your BMI is in the normal range, keep up balanced eating and regular activity. If it is below or above the normal range, treat the number as a prompt to talk to a doctor or dietitian, not as a diagnosis. Small, steady changes in food and activity are usually safer and easier to keep up than crash diets.</p>
+    <h3>Metric and imperial units</h3>
+    <p>Use the toggle at the top of the calculator to switch between kilograms and centimetres or pounds, feet and inches. Both give the same BMI apart from tiny rounding differences. Please read our <a href="disclaimer.html">Disclaimer</a>: this tool is for general information and is not medical advice.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="age-calculator.html">Age Calculator</a><a href="unit-converter.html">Unit Converter (kg to lbs, cm to inches)</a><a href="percentage-calculator.html">Percentage Calculator</a></div>
   </section>
 
   <section style="margin-top:1.5rem">
-    <div class="faq-item"><h3>How do I calculate BMI?</h3><p>Divide weight in kg by height in meters squared. This calculator does it instantly.</p></div>
-    <div class="faq-item"><h3>What BMI is overweight?</h3><p>A BMI of 25 or above is overweight. 30 or above is obese.</p></div>
-    <div class="faq-item"><h3>Can I use this for my child?</h3><p>This is designed for adults 18+. Children use different age/gender-based scales.</p></div>
+    <div class="faq-item"><h3>How do I calculate BMI?</h3><p>Divide your weight in kilograms by your height in metres squared. For example, 70 kg at 1.75 m is 70 ÷ 3.0625 = 22.9. This calculator does it instantly in metric or imperial units.</p></div>
+    <div class="faq-item"><h3>What BMI is considered overweight?</h3><p>Under the standard adult categories, 25 to 29.9 is overweight and 30 or above is obese. Some health bodies use lower cut-offs for South and East Asian adults, so ask your doctor which applies to you.</p></div>
+    <div class="faq-item"><h3>What is a healthy BMI range?</h3><p>For most adults, 18.5 to 24.9 is the healthy range. The results table shows the weight range that corresponds to this for your height.</p></div>
+    <div class="faq-item"><h3>Can I use this BMI calculator for my child?</h3><p>No. This tool is for adults aged 18 and over. Children and teens are assessed using BMI-for-age percentiles, which depend on age and sex. Please ask a paediatrician.</p></div>
+    <div class="faq-item"><h3>Is BMI accurate for athletes or pregnant women?</h3><p>Not reliably. BMI cannot tell muscle from fat, so muscular people can show a high BMI. It is also not meant for pregnant women. Talk to a health professional for a proper assessment.</p></div>
+    <div class="faq-item"><h3>Does BMI diagnose a health problem?</h3><p>No. BMI is a quick screening number, not a diagnosis. A doctor looks at other factors such as waist size, blood pressure, blood sugar, family history and lifestyle.</p></div>
+    <div class="faq-item"><h3>How is the healthy weight range calculated?</h3><p>We multiply your height in metres squared by 18.5 and by 24.9 to find the lowest and highest weights that fall in the normal BMI range for your height.</p></div>
+    <div class="faq-item"><h3>Is my height and weight data saved?</h3><p>No. The calculation runs in your browser and nothing is sent to or stored on our servers.</p></div>
   </section>
-
-  <div class="ad-slot" style="margin-top:2rem">Advertisement — Google AdSense goes here</div>
 </main>
 
 <footer>
-  <p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p>
+  <p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p>
 </footer>
 
 <a href="contact.html" style="position:fixed;bottom:24px;right:24px;background:linear-gradient(135deg,#059669,#34d399);color:#fff;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;text-decoration:none;box-shadow:0 4px 16px rgba(52,211,153,0.4);z-index:999;">💬 Feedback</a>
@@ -391,7 +269,6 @@ function switchUnit(u,btn){
   document.getElementById('imperial-form').style.display=u==='imperial'?'block':'none';
   document.getElementById('results').style.display='none';
 }
-
 function animateNum(el,target,decimals=1){
   const dur=700,start=performance.now(),from=0;
   function step(now){
@@ -401,7 +278,6 @@ function animateNum(el,target,decimals=1){
   }
   requestAnimationFrame(step);
 }
-
 function calculate(){
   let heightM,weightKg;
   if(unit==='metric'){
@@ -422,10 +298,8 @@ function calculate(){
   else if(bmi<25){cat='Normal Weight';desc='You are within the healthy weight range. Great job!';borderColor='#34d399';glowColor='rgba(52,211,153,0.35)';}
   else if(bmi<30){cat='Overweight';desc='You are slightly above the healthy weight range.';borderColor='#f59e0b';glowColor='rgba(245,158,11,0.3)';}
   else{cat='Obese';desc='Significantly above healthy range. Consider consulting a doctor.';borderColor='#ef4444';glowColor='rgba(239,68,68,0.3)';}
-
   const minW=(18.5*heightM*heightM),maxW=(24.9*heightM*heightM);
   const diff=weightKg<minW?(minW-weightKg).toFixed(1)+' kg to gain':weightKg>maxW?(weightKg-maxW).toFixed(1)+' kg to lose':'✅ You are in the healthy range!';
-
   const circle=document.getElementById('bmi-circle');
   circle.style.borderColor=borderColor;
   circle.style.boxShadow=`0 0 40px ${glowColor}`;
@@ -440,7 +314,6 @@ function calculate(){
   document.getElementById('d-cat').textContent=cat;
   document.getElementById('d-range').textContent=minW.toFixed(1)+' kg – '+maxW.toFixed(1)+' kg';
   document.getElementById('d-diff').textContent=diff;
-
   const pct=Math.min(Math.max((bmi-10)/30*100,2),98);
   document.getElementById('marker').style.left=pct+'%';
   document.getElementById('results').style.display='block';
