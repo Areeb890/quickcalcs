@@ -4,22 +4,28 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Privacy Policy | QuickCalcs</title>
-<meta name="description" content="Privacy Policy for QuickCalcs.com – Learn how we collect, use, and protect your information." />
+<meta name="description" content="Privacy Policy for QuickCalcs: how we handle calculator inputs, contact messages, cookies, Google Analytics and Google AdSense advertising." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://quickcalcss.netlify.app/privacy-policy.html" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/privacy-policy.html" />
+<meta property="og:title" content="Privacy Policy" />
+<meta property="og:description" content="Privacy Policy for QuickCalcs: how we handle calculator inputs, contact messages, cookies, Google Analytics and Google AdSense advertising." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/privacy-policy.html" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f7f6f3;--surface:#fff;--border:#e5e3de;--text:#1a1917;--muted:#6b6966;--accent-light:#f0ede8;--radius:12px;--radius-sm:8px}
+:root{--bg:#f7f6f3;--surface:#fff;--border:#e5e3de;--text:#1a1917;--muted:#6b6966;--accent-light:#f0ede8;--radius:12px;--radius-sm:8px;--green:#2f855a}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
 header{background:var(--surface);border-bottom:1px solid var(--border);padding:0 1.5rem}
-.header-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.header-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.4rem 0;flex-wrap:wrap}
 .logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
 .logo span{color:#888}
-nav a{font-size:14px;color:var(--muted);text-decoration:none;margin-left:1.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+nav a{font-size:14px;color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--text)}
+nav a.active{color:var(--text);font-weight:500}
 .page{max-width:780px;margin:0 auto;padding:3rem 1.5rem 5rem}
 .hero{margin-bottom:2.5rem}
 .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,40px);font-weight:400;margin-bottom:.5rem}
@@ -30,8 +36,11 @@ nav a:hover{color:var(--text)}
 .card p:last-child{margin-bottom:0}
 .card ul{padding-left:1.25rem;margin-top:.5rem}
 .card ul li{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.25rem}
+.card a,.page a.in{color:var(--text)}
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--text)}
+
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
 <script>
@@ -44,77 +53,73 @@ footer a{color:var(--muted);text-decoration:none}
 <body>
 <header>
   <div class="header-inner">
-    <a class="logo" href="index.html">Quick<span>Calcs</span></a>
-    <nav>
-      <a href="age-calculator.html">Age</a>
-      <a href="gpa-calculator.html">GPA</a>
-      <a href="unit-converter.html">Units</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI</a><a href="percentage-calculator.html">Percentage</a><a href="zakat-calculator.html">Zakat</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   </div>
 </header>
 <main class="page">
   <div class="hero">
     <h1>Privacy Policy</h1>
-    <p>Last updated: April 2025</p>
+    <p>Last updated: November 2026</p>
   </div>
 
   <div class="card">
     <h2>Who we are</h2>
-    <p>QuickCalcs is a free online calculator and converter tool website available at quickcalcss.netlify.app. We provide tools including an Age Calculator, GPA Calculator, and Unit Converter completely free of charge.</p>
+    <p>QuickCalcs is a free website of online calculators and converters, including Age, GPA, BMI, Percentage, Unit Conversion and Zakat calculators. This policy explains what information is handled when you use the site and the choices you have.</p>
   </div>
-
   <div class="card">
     <h2>What information we collect</h2>
-    <p>QuickCalcs does not collect any personal information from users. All calculations happen directly in your browser and no data you enter is sent to our servers.</p>
-    <p>We may automatically collect basic non-personal information through analytics tools including:</p>
-    <ul>
-      <li>Pages visited on our website</li>
-      <li>Time spent on each page</li>
-      <li>Browser type and device type</li>
-      <li>Country of visit</li>
-    </ul>
-    <p>This information is anonymous and cannot be used to identify you personally.</p>
+    <p><strong>Calculator inputs.</strong> The numbers you type into our calculators are processed in your browser. We do not send them to our servers and we do not store them.</p>
+    <p><strong>Contact form.</strong> If you send us a message, we receive the details you choose to give: your name, an optional email address, your message, and any star ratings you select. The form is handled by a third-party service, Formspree, which passes the message to us. We use this information only to read and reply to your message and to improve the site.</p>
+    <p><strong>Analytics data.</strong> We use Google Analytics to collect non-personal usage information, such as:</p>
+    <ul><li>Pages visited and time spent on each page</li><li>Browser type, device type and screen size</li><li>Approximate location (country or city level)</li><li>How you arrived at the site</li></ul>
   </div>
-
   <div class="card">
-    <h2>Cookies</h2>
-    <p>QuickCalcs may use cookies to improve your experience on our website. Cookies are small files stored on your device that help us understand how visitors use our site.</p>
-    <p>We also use Google AdSense to display advertisements. Google may use cookies to show relevant ads based on your browsing history. You can opt out of personalized ads by visiting <a href="https://www.google.com/settings/ads" style="color:var(--text)">Google Ad Settings</a>.</p>
+    <h2>Cookies and similar technologies</h2>
+    <p>Cookies are small files stored on your device. We and our partners use cookies and similar technologies for analytics and, where enabled, to show advertising. You can control or delete cookies in your browser settings. Blocking cookies may affect how some third-party features work, but our calculators will continue to function.</p>
   </div>
-
   <div class="card">
     <h2>Google AdSense and advertising</h2>
-    <p>We use Google AdSense to display ads on our website. Google AdSense uses cookies to serve ads based on your prior visits to our website and other sites on the internet. You may opt out of personalized advertising by visiting Google's Ads Settings page.</p>
+    <p>We use, or may in future use, Google AdSense to show advertisements on this site. Third-party vendors, including Google, use cookies to serve ads based on a user's previous visits to this website and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to our site and other sites on the internet.</p>
+    <p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
   </div>
-
   <div class="card">
     <h2>Google Analytics</h2>
-    <p>We use Google Analytics to understand how visitors use our website. Google Analytics collects anonymous data about your visit including pages viewed, time on site, and general location. This data is used only to improve our website and tools.</p>
+    <p>Google Analytics helps us understand how visitors use the site so we can improve our tools. It collects data such as pages viewed, time on site and general location. Google provides a browser add-on that lets you opt out of Google Analytics: <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
   </div>
-
   <div class="card">
-    <h2>Third party links</h2>
-    <p>Our website may contain links to other websites. We are not responsible for the privacy practices or content of those websites. We encourage you to read the privacy policy of any website you visit.</p>
+    <h2>Visitors from the EEA, UK and Switzerland</h2>
+    <p>If you visit from the European Economic Area, the United Kingdom or Switzerland, we will ask for your consent before using cookies for personalised advertising, in line with applicable law. You can change or withdraw your choice at any time.</p>
   </div>
-
+  <div class="card">
+    <h2>Your rights</h2>
+    <p>Depending on where you live, you may have the right to ask what personal information we hold about you, to have it corrected or deleted, or to object to certain uses. Because we hold very little personal information (usually only messages sent through the contact form), you can make any request through our <a href="contact.html">Contact page</a> and we will respond within a reasonable time. We do not sell personal information.</p>
+  </div>
+  <div class="card">
+    <h2>Data retention and security</h2>
+    <p>Messages sent through the contact form are kept only as long as needed to respond and improve the site, and can be deleted on request. Our site is served over HTTPS. No method of transmission over the internet is completely secure, so we cannot guarantee absolute security.</p>
+  </div>
+  <div class="card">
+    <h2>Third-party links</h2>
+    <p>Our website may link to other websites. We are not responsible for the privacy practices or content of those sites, and we encourage you to read their privacy policies.</p>
+  </div>
   <div class="card">
     <h2>Children's privacy</h2>
-    <p>QuickCalcs is safe for all ages. We do not knowingly collect any personal information from children under the age of 13. Our tools are educational and suitable for students of all ages.</p>
+    <p>QuickCalcs is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has sent us personal information, please contact us and we will delete it.</p>
   </div>
-
   <div class="card">
     <h2>Changes to this policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date at the top. We encourage you to review this policy periodically.</p>
+    <p>We may update this Privacy Policy from time to time. The date at the top shows when it was last changed. Please review it periodically.</p>
   </div>
-
   <div class="card">
     <h2>Contact us</h2>
-    <p>If you have any questions about this Privacy Policy please contact us through our <a href="contact.html" style="color:var(--text)">Contact page</a>.</p>
+    <p>If you have questions about this Privacy Policy, please get in touch through our <a href="contact.html">Contact page</a>.</p>
   </div>
+
 </main>
 <footer>
-  <p>&copy; 2025 QuickCalcs &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p>
+  <p>&copy; 2026 QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p>
 </footer>
+
 </body>
 </html>
