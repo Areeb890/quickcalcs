@@ -3,12 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>GPA Calculator – Calculate Your GPA Instantly | QuickCalcs</title>
-<meta name="description" content="Free online GPA calculator. Add your courses, grades, and credit hours to instantly calculate your GPA. Perfect for high school and college students." />
+<title>GPA Calculator – Calculate Your GPA & CGPA Instantly | QuickCalcs</title>
+<meta name="description" content="Free GPA calculator on the 4.0 scale. Add your courses, grades and credit hours to get your GPA, with a worked example and a guide to semester and cumulative GPA." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://quickcalcs.com/gpa-calculator" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/gpa-calculator.html" />
+<meta property="og:title" content="GPA Calculator – Calculate Your GPA & CGPA Instantly" />
+<meta property="og:description" content="Free GPA calculator on the 4.0 scale. Add your courses, grades and credit hours to get your GPA, with a worked example and a guide to semester and cumulative GPA." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/gpa-calculator.html" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"GPA Calculator","url":"https://quickcalcs.com/gpa-calculator","description":"Free GPA calculator for students.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "GPA Calculator", "url": "https://quickcalcs-beta.vercel.app/gpa-calculator.html", "description": "Free GPA calculator for students on the 4.0 grade scale.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my semester GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Enter only the courses from that semester, with each grade and its credit hours, then press Calculate GPA."}}, {"@type": "Question", "name": "How do I calculate my cumulative GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Add up the grade points (grade value × credits) from all your semesters and divide by your total credits. Do not simply average your semester GPAs, because semesters with more credits count for more."}}, {"@type": "Question", "name": "What is a 4.0 GPA?", "acceptedAnswer": {"@type": "Answer", "text": "The highest score on the 4.0 scale. It means an A or A+ in every course."}}, {"@type": "Question", "name": "Does this work for college and high school?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it uses the standard 4.0 scale with plus and minus grades, which suits most colleges and many high schools. It does not handle weighted GPAs for honors or AP courses."}}, {"@type": "Question", "name": "Will my university calculate GPA the same way?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Grade values, plus/minus rules and the maximum GPA differ between universities and countries. Use this calculator for a good estimate and check your institution's official grading policy for the final figure."}}, {"@type": "Question", "name": "What is a good GPA?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your goals and institution. Many people treat 3.5 and above as excellent, 3.0 to 3.5 as good and 2.0 to 3.0 as average, but scholarships and programs set their own minimums."}}, {"@type": "Question", "name": "What happens if I repeat a course?", "acceptedAnswer": {"@type": "Answer", "text": "Policies differ. Some universities replace the old grade, others average both. This calculator counts every row you enter, so remove the old attempt if your university replaces it."}}, {"@type": "Question", "name": "Is my grade data stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. All calculations run in your browser, and nothing you enter is sent to us or saved."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,222 +21,68 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#12091f;
-  --surface:rgba(255,255,255,0.05);
-  --border:rgba(255,255,255,0.1);
-  --text:#f5f0ff;
-  --muted:rgba(245,240,255,0.55);
-  --accent:#fbbf24;
-  --accent2:#a78bfa;
-  --accent3:#f472b6;
-  --radius:16px;
-  --radius-sm:10px;
-  --red:#ef4444;
-  --green:#34d399;
-}
+:root{--bg:#12091f;--surface:rgba(255,255,255,0.05);--border:rgba(255,255,255,0.1);--text:#f5f0ff;--muted:rgba(245,240,255,0.55);--accent:#fbbf24;--accent2:#a78bfa;--accent3:#f472b6;--radius:16px;--radius-sm:10px;--red:#ef4444;--green:#34d399}
 html{scroll-behavior:smooth}
-body{
-  font-family:'DM Sans',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  min-height:100vh;
-  line-height:1.6;
-  overflow-x:hidden;
-}
-body::before{
-  content:'';position:fixed;inset:0;
-  background:
-    radial-gradient(ellipse at 15% 25%,rgba(251,191,36,0.08) 0%,transparent 45%),
-    radial-gradient(ellipse at 85% 75%,rgba(167,139,250,0.10) 0%,transparent 45%),
-    radial-gradient(ellipse at 50% 10%,rgba(244,114,182,0.06) 0%,transparent 40%);
-  pointer-events:none;z-index:0;
-}
-
-/* Floating stars/sparks */
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 15% 25%,rgba(251,191,36,0.08) 0%,transparent 45%),radial-gradient(ellipse at 85% 75%,rgba(167,139,250,0.10) 0%,transparent 45%),radial-gradient(ellipse at 50% 10%,rgba(244,114,182,0.06) 0%,transparent 40%);pointer-events:none;z-index:0}
 .sparks{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.spark{
-  position:absolute;
-  width:2px;height:2px;border-radius:50%;
-  background:var(--accent);
-  animation:sparkAnim var(--dur) ease-in-out infinite;
-  animation-delay:var(--delay);
-}
-@keyframes sparkAnim{
-  0%{opacity:0;transform:translateY(0) scale(1)}
-  50%{opacity:1;transform:translateY(-30px) scale(1.5)}
-  100%{opacity:0;transform:translateY(-60px) scale(0.5)}
-}
-
-header{
-  position:sticky;top:0;z-index:100;
-  background:rgba(18,9,31,0.85);
-  backdrop-filter:blur(20px);
-  border-bottom:1px solid var(--border);
-  padding:0 1.5rem;
-}
+.spark{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--accent);animation:sparkAnim var(--dur) ease-in-out infinite;animation-delay:var(--delay)}
+@keyframes sparkAnim{0%{opacity:0;transform:translateY(0) scale(1)}50%{opacity:1;transform:translateY(-30px) scale(1.5)}100%{opacity:0;transform:translateY(-60px) scale(0.5)}}
+header{position:sticky;top:0;z-index:100;background:rgba(18,9,31,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
 .header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
 .logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
 .logo span{color:var(--accent)}
 nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.25rem;transition:color 0.2s}
 nav a:hover{color:var(--accent)}
-
 .page{max-width:900px;margin:0 auto;padding:3rem 1.5rem 5rem;position:relative;z-index:1}
-
-/* Hero */
 .hero{text-align:center;margin-bottom:3rem;padding:4rem 2rem 3rem;position:relative}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  background:rgba(251,191,36,0.12);
-  border:1px solid rgba(251,191,36,0.3);
-  border-radius:30px;padding:6px 16px;
-  font-size:13px;color:var(--accent);
-  margin-bottom:1.5rem;
-  animation:fadeDown 0.6s ease both;
-}
-.hero h1{
-  font-family:'DM Serif Display',serif;
-  font-size:clamp(36px,6vw,58px);
-  font-weight:400;line-height:1.1;margin-bottom:1rem;
-  background:linear-gradient(135deg,#f5f0ff 30%,#fbbf24 55%,#a78bfa);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
-  animation:fadeDown 0.6s 0.1s ease both;
-}
-.hero p{font-size:17px;color:var(--muted);max-width:460px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,58px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,#f5f0ff 30%,#fbbf24 55%,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both}
+.hero p{font-size:17px;color:var(--muted);max-width:460px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
 .emoji-ring{position:absolute;inset:0;pointer-events:none}
-.emoji-float{
-  position:absolute;font-size:26px;
-  animation:floatOrbit var(--dur2) ease-in-out infinite;
-  animation-delay:var(--delay2);opacity:0.75;
-}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
 @keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-15px) rotate(3deg)}}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-
-.ad-slot{
-  background:var(--surface);border:1px dashed rgba(255,255,255,0.12);
-  border-radius:var(--radius);height:90px;display:flex;align-items:center;
-  justify-content:center;font-size:13px;color:var(--muted);margin-bottom:2rem;
-}
-
-.card{
-  background:rgba(255,255,255,0.04);border:1px solid var(--border);
-  border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;
-  backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.3s ease both;
-}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.3s ease both}
 .card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
-
-/* Course table */
 .course-table{width:100%;border-collapse:collapse;margin-bottom:1rem}
-.course-table th{
-  font-size:11px;font-weight:600;color:var(--accent);
-  text-transform:uppercase;letter-spacing:0.06em;
-  padding:0 8px 12px;text-align:left;
-  border-bottom:1px solid var(--border);
-}
+.course-table th{font-size:11px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.06em;padding:0 8px 12px;text-align:left;border-bottom:1px solid var(--border)}
 .course-row{animation:slideIn 0.25s ease both}
 @keyframes slideIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
 .course-row td{padding:6px 4px}
-.course-row input,.course-row select{
-  width:100%;padding:9px 12px;
-  border:1px solid var(--border);border-radius:var(--radius-sm);
-  font-family:'DM Sans',sans-serif;font-size:14px;
-  background:rgba(255,255,255,0.06);color:var(--text);outline:none;
-  transition:border-color 0.2s,box-shadow 0.2s;
-}
-.course-row input:focus,.course-row select:focus{
-  border-color:var(--accent);box-shadow:0 0 0 3px rgba(251,191,36,0.15);
-}
+.course-row input,.course-row select{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:14px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.course-row input:focus,.course-row select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(251,191,36,0.15)}
 .course-row select option{background:#1a1030;color:var(--text)}
-
-.del-btn{
-  background:none;border:1px solid transparent;cursor:pointer;
-  color:var(--muted);font-size:18px;padding:4px 8px;
-  border-radius:var(--radius-sm);transition:all 0.15s;
-}
+.del-btn{background:none;border:1px solid transparent;cursor:pointer;color:var(--muted);font-size:18px;padding:4px 8px;border-radius:var(--radius-sm);transition:all 0.15s}
 .del-btn:hover{color:var(--red);border-color:rgba(239,68,68,0.3);background:rgba(239,68,68,0.08)}
-
-.add-btn{
-  background:rgba(251,191,36,0.1);border:1px solid rgba(251,191,36,0.25);
-  border-radius:var(--radius-sm);padding:9px 18px;
-  font-family:'DM Sans',sans-serif;font-size:14px;
-  color:var(--accent);cursor:pointer;margin-bottom:1.5rem;
-  transition:all 0.2s;
-}
+.add-btn{background:rgba(251,191,36,0.1);border:1px solid rgba(251,191,36,0.25);border-radius:var(--radius-sm);padding:9px 18px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--accent);cursor:pointer;margin-bottom:1.5rem;transition:all 0.2s}
 .add-btn:hover{background:rgba(251,191,36,0.18);transform:translateY(-1px)}
-
-.calc-btn{
-  width:100%;padding:15px;
-  background:linear-gradient(135deg,#b45309,#fbbf24,#a78bfa);
-  color:#fff;border:none;border-radius:var(--radius-sm);
-  font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;
-  cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;
-  box-shadow:0 4px 20px rgba(251,191,36,0.3);
-}
+.calc-btn{width:100%;padding:15px;background:linear-gradient(135deg,#b45309,#fbbf24,#a78bfa);color:#fff;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(251,191,36,0.3)}
 .calc-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(251,191,36,0.4)}
 .calc-btn:active{transform:translateY(0)}
-
-/* Results */
 #results{display:none;margin-top:2rem}
-
-/* GPA display */
-.gpa-display{
-  text-align:center;padding:2.5rem 2rem;
-  background:linear-gradient(135deg,rgba(251,191,36,0.12),rgba(167,139,250,0.12));
-  border:1px solid rgba(251,191,36,0.2);
-  border-radius:var(--radius-sm);margin-bottom:1.5rem;
-  position:relative;overflow:hidden;
-}
-.gpa-display::before{
-  content:'🎓';position:absolute;font-size:100px;
-  top:-10px;right:-10px;opacity:0.08;
-}
-.gpa-number{
-  font-family:'DM Serif Display',serif;font-size:80px;line-height:1;
-  color:var(--accent);
-}
+.gpa-display{text-align:center;padding:2.5rem 2rem;background:linear-gradient(135deg,rgba(251,191,36,0.12),rgba(167,139,250,0.12));border:1px solid rgba(251,191,36,0.2);border-radius:var(--radius-sm);margin-bottom:1.5rem;position:relative;overflow:hidden}
+.gpa-display::before{content:'🎓';position:absolute;font-size:100px;top:-10px;right:-10px;opacity:0.08}
+.gpa-number{font-family:'DM Serif Display',serif;font-size:80px;line-height:1;color:var(--accent)}
 .gpa-label{font-size:13px;color:var(--muted);margin-top:6px;text-transform:uppercase;letter-spacing:0.06em}
 .gpa-grade{font-size:20px;font-weight:600;margin-top:10px;color:var(--accent2)}
-
-/* Progress bar for GPA */
 .gpa-bar-wrap{margin-bottom:1.5rem}
 .gpa-bar-label{font-size:12px;color:var(--muted);margin-bottom:6px;display:flex;justify-content:space-between}
-.gpa-bar-track{
-  height:10px;background:rgba(255,255,255,0.1);
-  border-radius:5px;overflow:hidden;
-}
-.gpa-bar-fill{
-  height:100%;border-radius:5px;
-  background:linear-gradient(90deg,#b45309,#fbbf24,#34d399);
-  width:0%;transition:width 0.9s cubic-bezier(0.34,1.56,0.64,1);
-}
-
+.gpa-bar-track{height:10px;background:rgba(255,255,255,0.1);border-radius:5px;overflow:hidden}
+.gpa-bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,#b45309,#fbbf24,#34d399);width:0%;transition:width 0.9s cubic-bezier(0.34,1.56,0.64,1)}
 .detail-table{width:100%;border-collapse:collapse;font-size:14px}
 .detail-table tr{border-bottom:1px solid var(--border)}
 .detail-table tr:last-child{border-bottom:none}
 .detail-table td{padding:11px 0}
 .detail-table td:first-child{color:var(--muted)}
 .detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
-
-.reset-btn{
-  width:100%;padding:11px;background:none;
-  border:1px solid var(--border);border-radius:var(--radius-sm);
-  font-family:'DM Sans',sans-serif;font-size:14px;color:var(--muted);
-  cursor:pointer;margin-top:1rem;transition:all 0.2s;
-}
+.reset-btn{width:100%;padding:11px;background:none;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:14px;color:var(--muted);cursor:pointer;margin-top:1rem;transition:all 0.2s}
 .reset-btn:hover{border-color:var(--accent);color:var(--accent)}
-
-/* Grade scale */
 .scale-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
-.scale-item{
-  background:rgba(255,255,255,0.04);border:1px solid var(--border);
-  border-radius:var(--radius-sm);padding:10px 10px;
-  font-size:13px;color:var(--muted);
-  transition:all 0.2s;cursor:default;
-}
+.scale-item{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px 10px;font-size:13px;color:var(--muted);transition:all 0.2s;cursor:default}
 .scale-item:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
 .scale-item strong{display:block;font-size:16px;color:var(--text);margin-bottom:2px}
-
 .seo-section{margin-top:3rem}
 .seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
 .seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
@@ -243,6 +93,17 @@ nav a:hover{color:var(--accent)}
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent)}
+@media(max-width:768px){.header-inner{height:auto;min-height:56px;padding:.5rem 0;flex-wrap:wrap;gap:.25rem 1rem}header nav{display:flex;flex-wrap:wrap;gap:.2rem .9rem}header nav a{margin-left:0}}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
 </style>
 </head>
 <body>
@@ -252,14 +113,7 @@ footer a:hover{color:var(--accent)}
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
-    <nav>
-      <a href="age-calculator.html">Age</a>
-      <a href="gpa-calculator.html">GPA</a>
-      <a href="unit-converter.html">Units</a>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="percentage-calculator.html">Percentage Calculator</a>
-      <a href="zakat-calculator.html">Zakaat Calculator</a>
-    </nav>
+    <nav><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakat Calculator</a><a href="about.html">About</a></nav>
   </div>
 </header>
 
@@ -278,8 +132,6 @@ footer a:hover{color:var(--accent)}
     <h1>Calculate Your<br>GPA Instantly</h1>
     <p>Add your courses, grades, and credit hours — get your Grade Point Average in seconds.</p>
   </div>
-
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
 
   <div class="card">
     <p class="card-title">📚 Your courses</p>
@@ -315,6 +167,7 @@ footer a:hover{color:var(--accent)}
         <tr><td>Number of courses</td><td id="d-courses"></td></tr>
         <tr><td>Academic standing</td><td id="d-standing"></td></tr>
       </table>
+      <p class="note-box">This is an estimate on the standard 4.0 scale. Your university's official grading policy decides your actual GPA.</p>
       <button class="reset-btn" onclick="resetCalc()">↺ Reset & start over</button>
     </div>
   </div>
@@ -337,34 +190,47 @@ footer a:hover{color:var(--accent)}
     </div>
   </div>
 
-  <div class="ad-slot">Advertisement — Google AdSense goes here</div>
-
   <section class="seo-section">
-    <h2>How to use this GPA calculator</h2>
-    <p>Enter each course, select your grade, and enter credit hours. Click Calculate GPA and your result appears instantly. Add as many courses as you need.</p>
-    <h3>What is a good GPA?</h3>
-    <p>3.5+ is excellent. 3.0–3.5 is good. 2.0–3.0 is average. Below 2.0 may risk academic probation at many universities.</p>
-    <h3>How is GPA calculated?</h3>
-    <p>Each course's grade points × credit hours, summed, then divided by total credit hours. This calculator does it all automatically.</p>
+    <h2>GPA Calculator: how GPA works and how to calculate yours</h2>
+    <p class="upd">Last updated: November 2026</p>
+    <p>This free GPA calculator turns your course grades and credit hours into a Grade Point Average on the standard 4.0 scale. It is useful for students checking a semester result, planning for a scholarship, or estimating a cumulative GPA. Nothing you enter is stored.</p>
+    <h3>How to use this GPA calculator</h3>
+    <p>Add a row for each course. Enter an optional name, choose the grade you received or expect, and enter the credit hours. Use Add course for more rows and the × button to remove one. Press Calculate GPA to see your GPA, a progress bar out of 4.0, your total credits and grade points, and a general standing.</p>
+    <h3>How GPA is calculated</h3>
+    <p>GPA is a weighted average. Each grade is converted to grade points (for example A is 4.0 and B+ is 3.3), multiplied by the course's credit hours, and summed. That total is divided by the total credit hours. Courses with more credits therefore affect your GPA more than courses with fewer credits.</p>
+    <h3>Worked example</h3>
+    <p>Take four courses: Mathematics, A, 3 credits (4.0 × 3 = 12); English, B+, 3 credits (3.3 × 3 = 9.9); Science, A−, 4 credits (3.7 × 4 = 14.8); History, C, 2 credits (2.0 × 2 = 4). Total grade points are 40.7 and total credits are 12, so GPA = 40.7 ÷ 12 = 3.39.</p>
+    <h3>Semester GPA and cumulative GPA</h3>
+    <p>Semester GPA covers one term. Cumulative GPA (CGPA) covers every term so far. To combine them, add up grade points and credits across all terms and divide once. For example, 15 credits at a 3.2 GPA (48 points) and 18 credits at 3.6 (64.8 points) give a cumulative GPA of 112.8 ÷ 33 = 3.42. Averaging 3.2 and 3.6 directly would give 3.40, which is slightly wrong.</p>
+    <h3>Grade scales differ between universities</h3>
+    <p>This calculator uses the standard 4.0 scale shown in the grade point table. Many universities in Pakistan, the US and elsewhere use similar 4.0 scales, but the exact points for each grade, the cut-offs for letter grades and the handling of A+ vary. Some systems use percentages or a 5.0 or 10-point scale instead. Always check your university's own grading policy for official results.</p>
+    <h3>Tips for raising your GPA</h3>
+    <p>Courses with more credits move your GPA the most, so protect your grades in them. A few higher grades early help because the total number of credits is still small. Ask your instructor or advisor early if you are struggling, and check whether your university lets you repeat a course to replace a low grade.</p>
+    <h3>What this calculator does not cover</h3>
+    <p>It does not handle weighted grades for honors or AP classes, transfer credits, pass/fail courses or university-specific rules. Treat the result as an estimate and not an official transcript figure. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="percentage-calculator.html">Percentage Calculator (marks to percent)</a><a href="age-calculator.html">Age Calculator</a><a href="unit-converter.html">Unit Converter</a></div>
   </section>
 
-  <section style="margin-top:2rem">
-    <div class="faq-item"><h3>Can I calculate my semester GPA?</h3><p>Yes — enter only the courses from that semester and click Calculate GPA.</p></div>
-    <div class="faq-item"><h3>What is a 4.0 GPA?</h3><p>The highest possible GPA — you received an A or A+ in every course.</p></div>
-    <div class="faq-item"><h3>Does this work for college and high school?</h3><p>Yes, it works for both using the standard 4.0 scale.</p></div>
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>How do I calculate my semester GPA?</h3><p>Enter only the courses from that semester, with each grade and its credit hours, then press Calculate GPA.</p></div>
+    <div class="faq-item"><h3>How do I calculate my cumulative GPA?</h3><p>Add up the grade points (grade value × credits) from all your semesters and divide by your total credits. Do not simply average your semester GPAs, because semesters with more credits count for more.</p></div>
+    <div class="faq-item"><h3>What is a 4.0 GPA?</h3><p>The highest score on the 4.0 scale. It means an A or A+ in every course.</p></div>
+    <div class="faq-item"><h3>Does this work for college and high school?</h3><p>Yes, it uses the standard 4.0 scale with plus and minus grades, which suits most colleges and many high schools. It does not handle weighted GPAs for honors or AP courses.</p></div>
+    <div class="faq-item"><h3>Will my university calculate GPA the same way?</h3><p>Not always. Grade values, plus/minus rules and the maximum GPA differ between universities and countries. Use this calculator for a good estimate and check your institution's official grading policy for the final figure.</p></div>
+    <div class="faq-item"><h3>What is a good GPA?</h3><p>It depends on your goals and institution. Many people treat 3.5 and above as excellent, 3.0 to 3.5 as good and 2.0 to 3.0 as average, but scholarships and programs set their own minimums.</p></div>
+    <div class="faq-item"><h3>What happens if I repeat a course?</h3><p>Policies differ. Some universities replace the old grade, others average both. This calculator counts every row you enter, so remove the old attempt if your university replaces it.</p></div>
+    <div class="faq-item"><h3>Is my grade data stored anywhere?</h3><p>No. All calculations run in your browser, and nothing you enter is sent to us or saved.</p></div>
   </section>
-
-  <div class="ad-slot" style="margin-top:2rem">Advertisement — Google AdSense goes here</div>
 </main>
 
 <footer>
-  <p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p>
+  <p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p>
 </footer>
 
 <a href="contact.html" style="position:fixed;bottom:24px;right:24px;background:linear-gradient(135deg,#b45309,#fbbf24);color:#1a1030;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(251,191,36,0.4);z-index:999;">💬 Feedback</a>
 
 <script>
-// Generate floating sparks
 const sc=document.getElementById('sparks');
 for(let i=0;i<50;i++){
   const s=document.createElement('div');
@@ -372,26 +238,22 @@ for(let i=0;i<50;i++){
   s.style.cssText=`left:${Math.random()*100}%;top:${60+Math.random()*40}%;--dur:${2+Math.random()*3}s;--delay:${Math.random()*4}s;background:${Math.random()>0.5?'#fbbf24':'#a78bfa'}`;
   sc.appendChild(s);
 }
-
 const gradePoints={'A+':4.0,'A':4.0,'A-':3.7,'B+':3.3,'B':3.0,'B-':2.7,'C+':2.3,'C':2.0,'C-':1.7,'D+':1.3,'D':1.0,'F':0.0};
 const grades=['A+','A','A-','B+','B','B-','C+','C','C-','D+','D','F'];
 let rowCount=0;
-
 function addRow(name='',grade='A',credits='3'){
   rowCount++;
   const tbody=document.getElementById('course-body');
   const tr=document.createElement('tr');
   tr.className='course-row';tr.id='row-'+rowCount;
   tr.innerHTML=`
-    <td><input type="text" placeholder="e.g. Mathematics" value="${name}" /></td>
-    <td><select>${grades.map(g=>`<option value="${g}"${g===grade?' selected':''}>${g}</option>`).join('')}</select></td>
-    <td><input type="number" min="1" max="6" value="${credits}" /></td>
-    <td><button class="del-btn" onclick="delRow('row-${rowCount}')">×</button></td>`;
+    <td><input type="text" placeholder="e.g. Mathematics" value="${name}" aria-label="Course name" /></td>
+    <td><select aria-label="Grade">${grades.map(g=>`<option value="${g}"${g===grade?' selected':''}>${g}</option>`).join('')}</select></td>
+    <td><input type="number" min="1" max="6" value="${credits}" aria-label="Credit hours" /></td>
+    <td><button class="del-btn" onclick="delRow('row-${rowCount}')" aria-label="Remove course">×</button></td>`;
   tbody.appendChild(tr);
 }
-
 function delRow(id){const r=document.getElementById(id);if(r)r.remove();}
-
 function animateGPA(el,target){
   const dur=900,start=performance.now();
   function step(now){
@@ -402,7 +264,6 @@ function animateGPA(el,target){
   }
   requestAnimationFrame(step);
 }
-
 function calculate(){
   const rows=document.querySelectorAll('.course-row');
   if(rows.length===0){alert('Please add at least one course.');return;}
@@ -415,30 +276,25 @@ function calculate(){
   });
   if(totalCredits===0){alert('Please enter valid credit hours.');return;}
   const gpa=totalPoints/totalCredits;
-
   animateGPA(document.getElementById('gpa-num'),gpa);
   setTimeout(()=>{
     document.getElementById('gpa-bar').style.width=(gpa/4*100)+'%';
   },100);
-
   document.getElementById('d-credits').textContent=totalCredits;
   document.getElementById('d-points').textContent=totalPoints.toFixed(2);
   document.getElementById('d-courses').textContent=rows.length;
-
   let letter='',standing='';
-  if(gpa>=3.7){letter='A — Excellent 🌟';standing="Dean's List";}
+  if(gpa>=3.7){letter='A — Excellent 🌟';standing='Excellent (often Dean\'s List range)';}
   else if(gpa>=3.3){letter='A− / B+ — Very Good';standing='Good Standing';}
   else if(gpa>=3.0){letter='B — Good';standing='Good Standing';}
   else if(gpa>=2.7){letter='B− — Above Average';standing='Good Standing';}
   else if(gpa>=2.0){letter='C — Average';standing='Satisfactory';}
   else{letter='Below Average';standing='Academic Probation Risk';}
-
   document.getElementById('gpa-letter').textContent=letter;
   document.getElementById('d-standing').textContent=standing;
   document.getElementById('results').style.display='block';
   document.getElementById('results').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
-
 function resetCalc(){
   document.getElementById('course-body').innerHTML='';
   document.getElementById('results').style.display='none';
@@ -446,13 +302,9 @@ function resetCalc(){
   rowCount=0;
   addRow();addRow();addRow();
 }
-
 addRow('Mathematics','A','3');
 addRow('English','B+','3');
 addRow('Science','A-','4');
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I calculate my semester GPA?","acceptedAnswer":{"@type":"Answer","text":"Yes, enter only the courses from that semester."}},{"@type":"Question","name":"What is a 4.0 GPA?","acceptedAnswer":{"@type":"Answer","text":"The highest possible GPA — an A or A+ in every course."}},{"@type":"Question","name":"Does this work for college and high school?","acceptedAnswer":{"@type":"Answer","text":"Yes, for both using the standard 4.0 scale."}}]}
 </script>
 </body>
 </html>
