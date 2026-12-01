@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zakat Calculator USD, GBP, AED, SAR, CAD, AUD, EUR – Nisab 2026 | QuickCalcs</title>
+<meta name="description" content="Free Zakat calculator in USD, GBP, EUR, CAD, AUD, AED and SAR. See the current silver and gold nisab in your currency and calculate 2.5% Zakat on savings, gold, shares and more." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/zakat-calculator-international.html" />
+<meta property="og:title" content="Zakat Calculator USD, GBP, AED, SAR, CAD, AUD, EUR – Nisab 2026" />
+<meta property="og:description" content="Free Zakat calculator in USD, GBP, EUR, CAD, AUD, AED and SAR. See the current silver and gold nisab in your currency and calculate 2.5% Zakat on savings, gold, shares and more." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/zakat-calculator-international.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "International Zakat Calculator", "url": "https://quickcalcs-beta.vercel.app/zakat-calculator-international.html", "description": "Free Zakat calculator in USD, GBP, EUR, CAD, AUD, AED and SAR.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate Zakat in USD, GBP or AED?", "acceptedAnswer": {"@type": "Answer", "text": "Add up your zakatable assets, subtract debts that are due now, and if the total is at or above the nisab for your currency, pay 2.5%. Select your currency in the calculator and it shows the nisab and the amount for you."}}, {"@type": "Question", "name": "What is the nisab for Zakat today?", "acceptedAnswer": {"@type": "Answer", "text": "It is the value of 612.36 g of silver or 87.48 g of gold. The calculator converts both to your chosen currency using the reference prices shown on the page. Most scholars recommend the silver nisab, which is lower."}}, {"@type": "Question", "name": "Which nisab should I use, gold or silver?", "acceptedAnswer": {"@type": "Answer", "text": "The silver nisab is the one most scholars recommend because it protects the right of the poor and is much lower than the gold nisab at current prices. Use the gold nisab only if your scholar advises it."}}, {"@type": "Question", "name": "Do I pay Zakat on gold jewelry I wear?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Hanafi view, yes. Other schools do not require Zakat on jewelry that is worn regularly. Follow the opinion of your own scholar."}}, {"@type": "Question", "name": "How is Zakat calculated on shares and investments?", "acceptedAnswer": {"@type": "Answer", "text": "For shares you hold to trade, many scholars use the full market value. For long-term investments held for dividends, some scholars use only the zakatable part of the company's assets. Ask a scholar if the amount is large."}}, {"@type": "Question", "name": "Is Zakat due on retirement accounts such as a 401(k), IRA or pension?", "acceptedAnswer": {"@type": "Answer", "text": "Scholars differ. Some say Zakat is due only on the amount you can withdraw, while others say it is due on the balance each year or when you receive it. Please ask a qualified scholar."}}, {"@type": "Question", "name": "Can I deduct my mortgage or loans?", "acceptedAnswer": {"@type": "Answer", "text": "Most scholars allow you to deduct debts that are due now, such as the instalments payable in the coming year, not the whole long-term balance. Ask a scholar about your own case."}}, {"@type": "Question", "name": "Are the metal prices and exchange rates live?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are reference values updated by hand and shown on the page. Prices and exchange rates move daily, so use the editable fields or check a current source if you are close to the nisab."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#150a10;--text:#fff0f2;--muted:rgba(255,240,242,0.58);--border:rgba(255,255,255,0.1);--surface:rgba(255,255,255,0.04);--accent:#fb7185;--accent2:#fdba74;--rgb:251,113,133;--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 18% 18%,rgba(251,113,133,0.12) 0%,transparent 48%),radial-gradient(ellipse at 85% 82%,rgba(253,186,116,0.09) 0%,transparent 45%);pointer-events:none;z-index:0}
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+header{position:sticky;top:0;z-index:100;background:rgba(21,10,16,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.1rem;transition:color 0.2s;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(21,10,16,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(var(--rgb),0.1);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
+.page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
+.hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,6vw,56px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(120deg,#fff0f2 15%,#fb7185 40%,#fdba74 65%,#fff0f2 90%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
+.emoji-ring{position:absolute;inset:0;pointer-events:none}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
+@keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.2s ease both}
+.card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.07em}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.row{display:flex;gap:8px;align-items:center}
+.row input,.row select,.field>input,.field>select{flex:1;min-width:0;width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.row input:focus,.row select:focus,.field>input:focus,.field>select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+select option{background:#1d0f17;color:var(--text)}
+.cur{font-size:13px;font-weight:600;color:var(--accent);background:rgba(var(--rgb),0.12);padding:12px 14px;border-radius:var(--radius-sm);border:1px solid rgba(var(--rgb),0.25);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+.btn{width:100%;padding:15px;background:linear-gradient(135deg,#be123c,#fb7185,#fdba74);color:#210a10;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(var(--rgb),0.35);margin-top:.5rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--rgb),0.45)}
+.btn:active{transform:translateY(0)}
+.btn-sm{background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);color:var(--accent);border-radius:var(--radius-sm);padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background 0.2s}
+.btn-sm:hover{background:rgba(var(--rgb),0.22)}
+.result{display:none;margin-top:1.75rem;animation:fadeUp 0.5s ease both}
+.big-box{text-align:center;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(var(--rgb),0.16),rgba(var(--rgb),0.05));border:1px solid rgba(var(--rgb),0.3);border-radius:var(--radius-sm);margin-bottom:1.25rem;position:relative;overflow:hidden}
+.big-num{font-family:'DM Serif Display',serif;font-size:clamp(34px,8vw,52px);line-height:1.1;background:linear-gradient(120deg,#fff0f2 15%,#fb7185 40%,#fdba74 65%,#fff0f2 90%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite}
+.big-lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table tr{border-bottom:1px solid var(--border)}
+.detail-table tr:last-child{border-bottom:none}
+.detail-table td{padding:11px 0}
+.detail-table td:first-child{color:var(--muted)}
+.detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
+.status{text-align:center;font-weight:500;padding:.9rem 1rem;border-radius:var(--radius-sm);margin-bottom:1rem;font-size:15px}
+.ok{background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:#6ee7b7}
+.no{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25);color:#fca5a5}
+.nisab-box{background:rgba(var(--rgb),0.08);border:1px solid rgba(var(--rgb),0.25);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:14px;color:var(--muted)}
+.nisab-box strong{color:var(--accent)}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{background:rgba(var(--rgb),0.07);border:1px solid rgba(var(--rgb),0.18);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
+.mini:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),0.4)}
+.mini strong{display:block;font-size:15px;color:var(--text);margin-bottom:2px}
+.seo-section{margin-top:3rem}
+.seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
+.seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
+.seo-section p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.75rem}
+.faq-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:.75rem}
+.faq-item h3{font-size:15px;font-weight:500;margin-bottom:6px}
+.faq-item p{font-size:14px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.fb{position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#be123c,#fb7185,#fdba74);color:#210a10;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(var(--rgb),0.4);z-index:997}
+.sym{position:absolute;font-family:'DM Serif Display',serif;color:rgba(251,113,133,0.09);font-size:var(--fs);left:var(--l);top:var(--t);animation:drift var(--dur) ease-in-out infinite;animation-delay:var(--del)}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-26px) rotate(8deg)}}
+.ring2{position:fixed;left:50%;top:50%;width:640px;height:640px;margin:-320px 0 0 -320px;border:1px dashed rgba(251,113,133,0.14);border-radius:50%;animation:spin 70s linear infinite;pointer-events:none;z-index:0}
+.ring2::after{content:'🌙';position:absolute;top:-14px;left:50%;font-size:24px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.helper{margin-top:8px}.helper input,.helper select{padding:9px 12px;font-size:14px}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="ring2"></div><div class="bgfx"><span class="sym" style="--fs:76px;--l:40%;--t:16%;--dur:11s;--del:3s">$</span><span class="sym" style="--fs:107px;--l:21%;--t:14%;--dur:6s;--del:0s">£</span><span class="sym" style="--fs:97px;--l:72%;--t:40%;--dur:6s;--del:1s">€</span><span class="sym" style="--fs:92px;--l:37%;--t:25%;--dur:6s;--del:2s">﷼</span><span class="sym" style="--fs:73px;--l:5%;--t:85%;--dur:8s;--del:6s">د.إ</span><span class="sym" style="--fs:80px;--l:26%;--t:24%;--dur:8s;--del:2s">C$</span><span class="sym" style="--fs:93px;--l:13%;--t:80%;--dur:8s;--del:5s">A$</span><span class="sym" style="--fs:95px;--l:66%;--t:34%;--dur:7s;--del:1s">$</span><span class="sym" style="--fs:106px;--l:37%;--t:14%;--dur:10s;--del:6s">£</span><span class="sym" style="--fs:84px;--l:2%;--t:40%;--dur:10s;--del:5s">€</span></div>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI</a><a href="percentage-calculator.html">Percentage</a><a href="zakat-calculator.html">Zakat</a><a href="zakat-calculator-international.html">Intl Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="fitrana-calculator.html">Fitrana</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana & Fidya Calculator</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
+<main class="page">
+  <div class="hero">
+    <div class="emoji-ring">
+      <span class="emoji-float" style="top:10%;left:5%;--dur2:3.5s;--delay2:0s">🌍</span>
+      <span class="emoji-float" style="top:15%;right:8%;--dur2:4s;--delay2:0.5s">🌙</span>
+      <span class="emoji-float" style="bottom:20%;left:8%;--dur2:3s;--delay2:1s">💷</span>
+      <span class="emoji-float" style="bottom:15%;right:5%;--dur2:4.5s;--delay2:0.2s">💵</span>
+      <span class="emoji-float" style="top:50%;left:2%;--dur2:3.8s;--delay2:0.8s">🤲</span>
+      <span class="emoji-float" style="top:40%;right:2%;--dur2:3.2s;--delay2:1.2s">🕌</span>
+    </div>
+    <div class="hero-badge">🌍 Global Zakat Tool</div>
+    <h1>Zakat Calculator<br>USD · GBP · AED</h1>
+    <p>Nisab and Zakat in your own currency, for Muslims living anywhere.</p>
+  </div>
+  <div class="card">
+    <p class="card-title">🌍 Choose your currency</p>
+    <div class="field"><label for="cur">Currency</label><select id="cur" onchange="setCur()">
+      <option value="USD">US Dollar (USD)</option><option value="GBP">British Pound (GBP)</option><option value="EUR">Euro (EUR)</option><option value="CAD">Canadian Dollar (CAD)</option><option value="AUD">Australian Dollar (AUD)</option><option value="AED">UAE Dirham (AED)</option><option value="SAR">Saudi Riyal (SAR)</option>
+    </select></div>
+    <div class="nisab-box">
+      <p>Silver nisab (612.36 g): <strong id="ns">–</strong><br>Gold nisab (87.48 g): <strong id="ng">–</strong></p>
+      <p class="hint" style="margin-top:6px;font-size:12px" id="ratenote"></p>
+    </div>
+
+    <p class="card-title">💼 Your assets</p>
+    <div class="field"><label for="cash">Cash and savings</label><div class="row"><span class="cur c">$</span><input type="number" id="cash" min="0" step="any" placeholder="0" inputmode="decimal" /></div></div>
+    <div class="field"><label for="gold">Gold</label><div class="row"><span class="cur c">$</span><input type="number" id="gold" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+      <div class="row helper"><input type="number" id="gw" min="0" step="any" placeholder="Weight" aria-label="Gold weight" /><select id="gu" aria-label="Gold weight unit"><option value="g">grams</option><option value="oz">troy oz</option><option value="tola">tola</option></select><select id="gk" aria-label="Gold karat"><option value="24">24K</option><option value="22" selected>22K</option><option value="21">21K</option><option value="18">18K</option></select><button class="btn-sm" type="button" onclick="fillGold()">Fill value</button></div></div>
+    <div class="field"><label for="silver">Silver</label><div class="row"><span class="cur c">$</span><input type="number" id="silver" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+      <div class="row helper"><input type="number" id="sw" min="0" step="any" placeholder="Weight" aria-label="Silver weight" /><select id="su" aria-label="Silver weight unit"><option value="g">grams</option><option value="oz">troy oz</option><option value="tola">tola</option></select><button class="btn-sm" type="button" onclick="fillSilver()">Fill value</button></div></div>
+    <div class="field"><label for="inv">Shares, funds and investments</label><div class="row"><span class="cur c">$</span><input type="number" id="inv" min="0" step="any" placeholder="0" inputmode="decimal" /></div><div class="hint">Current market value</div></div>
+    <div class="field"><label for="biz">Business stock and trade goods</label><div class="row"><span class="cur c">$</span><input type="number" id="biz" min="0" step="any" placeholder="0" inputmode="decimal" /></div></div>
+    <div class="field"><label for="recv">Money owed to you</label><div class="row"><span class="cur c">$</span><input type="number" id="recv" min="0" step="any" placeholder="0" inputmode="decimal" /></div><div class="hint">Loans you expect to get back</div></div>
+    <div class="field"><label for="debt">Debts due now (subtract)</label><div class="row"><span class="cur c">$</span><input type="number" id="debt" min="0" step="any" placeholder="0" inputmode="decimal" /></div><div class="hint">Credit cards, bills and loan instalments due</div></div>
+    <div class="field"><label for="basis">Nisab to use</label><select id="basis"><option value="silver">Silver nisab (recommended)</option><option value="gold">Gold nisab</option></select></div>
+    <button class="btn" onclick="calc()">🌙 Calculate my Zakat</button>
+
+    <div class="result" id="res">
+      <div class="status" id="status"></div>
+      <div class="big-box"><div class="big-num" id="zk">0</div><div class="big-lbl">Zakat due (2.5%)</div></div>
+      <table class="detail-table">
+        <tr><td>Total assets</td><td id="d-t"></td></tr>
+        <tr><td>Less debts</td><td id="d-d"></td></tr>
+        <tr><td>Net zakatable wealth</td><td id="d-n"></td></tr>
+        <tr><td>Nisab used</td><td id="d-ns"></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <section class="seo-section">
+    <h2>International Zakat Calculator: nisab and Zakat in your currency</h2>
+    <p class="upd">Last updated: 1 December 2026 · Reference prices, not live</p>
+    <p>This free calculator works out your Zakat in US dollars, British pounds, euros, Canadian and Australian dollars, UAE dirhams or Saudi riyals. It shows the current silver and gold nisab in your currency and calculates 2.5% on your net zakatable wealth. It is built for Muslims living in the US, UK, Canada, Australia, Europe and the Gulf.</p>
+    <h3>How to use this international Zakat calculator</h3>
+    <p>Choose your currency, then enter your assets: cash and savings, gold, silver, shares and investments, business stock and money owed to you. Subtract debts that are due now. The calculator compares the total with the nisab in your currency and shows how much Zakat is due at 2.5%. You can type the value of your gold and silver directly, or enter a weight and let the tool convert it.</p>
+    <h3>Nisab in your currency</h3>
+    <p>The nisab is the minimum wealth before Zakat is due. It is the value of 612.36 grams of silver or 87.48 grams of gold. With the reference prices on this page (gold about $3,663 and silver about $46.8 per troy ounce), the silver nisab is about <strong>$921</strong> and the gold nisab is about <strong>$10,302</strong>. In British pounds, the silver nisab is about £695. Choose your currency above to see your exact figure.</p>
+    <h3>Silver or gold nisab?</h3>
+    <p>Most scholars recommend the silver nisab because it is lower, so more people qualify and more poor people are helped. The gold nisab is far higher at today's prices. If your scholar recommends gold, select it in the calculator.</p>
+    <h3>What is zakatable?</h3>
+    <ul><li>Cash at home and in current, savings and online accounts</li><li>Gold and silver, including jewelry (Hanafi view)</li><li>Shares, funds and other investments at market value</li><li>Business stock and goods for sale</li><li>Money owed to you that you expect to be repaid</li><li>Property bought to resell, at market value</li></ul><p>Your own home, car, furniture and clothes are not zakatable. Rulings on retirement accounts, crypto assets and long-term shares differ between scholars, so ask yours if these make up a large part of your wealth.</p>
+    <h3>Worked example in pounds</h3>
+    <p>Fatima lives in the UK. She has £8,000 in savings, £2,500 of gold jewelry and £1,000 of bills due. Her net wealth is £8,000 + £2,500 − £1,000 = £9,500. That is well above the silver nisab, so Zakat is 2.5% × £9,500 = <strong>£237.50</strong>.</p>
+    <h3>Worked example in US dollars</h3>
+    <p>Omar lives in the US. He has $20,000 in savings, $8,000 in shares and owes $3,000 on a credit card. His net wealth is $25,000. That is above the nisab, so Zakat is 2.5% × $25,000 = <strong>$625</strong>.</p>
+    <h3>When to pay</h3>
+    <p>Zakat is due once your wealth has stayed at or above the nisab for one full lunar year (hawl). Choose one fixed date each year, such as the first of Ramadan, and calculate everything on that day. Paying in Ramadan is common, but you can pay at any time of year once it is due.</p>
+    <h3>Who can receive Zakat</h3>
+    <p>The Qur'an names eight categories, including the poor, the needy, those in debt and travellers in need. You cannot give Zakat to your parents, grandparents, children or spouse. Many scholars also say it should not go to Sayyid families. Give to a trusted person or registered charity and make the intention (niyyah) when you pay.</p>
+    <h3>About the prices and rates</h3>
+    <p>Gold and silver prices and the exchange rates on this page are reference values from early December 2026 and are not live. Use the editable nisab field if you want to use today's price. For Pakistani rupees and local tola rates, use our <a href="zakat-calculator.html">Zakat Calculator for Pakistan</a>. This calculator is a guide, not a fatwa. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="zakat-calculator.html">Zakat Calculator (PKR)</a><a href="gold-price-calculator.html">Gold Price Calculator</a><a href="fitrana-calculator.html">Fitrana Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a></div>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>How do I calculate Zakat in USD, GBP or AED?</h3><p>Add up your zakatable assets, subtract debts that are due now, and if the total is at or above the nisab for your currency, pay 2.5%. Select your currency in the calculator and it shows the nisab and the amount for you.</p></div>
+    <div class="faq-item"><h3>What is the nisab for Zakat today?</h3><p>It is the value of 612.36 g of silver or 87.48 g of gold. The calculator converts both to your chosen currency using the reference prices shown on the page. Most scholars recommend the silver nisab, which is lower.</p></div>
+    <div class="faq-item"><h3>Which nisab should I use, gold or silver?</h3><p>The silver nisab is the one most scholars recommend because it protects the right of the poor and is much lower than the gold nisab at current prices. Use the gold nisab only if your scholar advises it.</p></div>
+    <div class="faq-item"><h3>Do I pay Zakat on gold jewelry I wear?</h3><p>According to the Hanafi view, yes. Other schools do not require Zakat on jewelry that is worn regularly. Follow the opinion of your own scholar.</p></div>
+    <div class="faq-item"><h3>How is Zakat calculated on shares and investments?</h3><p>For shares you hold to trade, many scholars use the full market value. For long-term investments held for dividends, some scholars use only the zakatable part of the company's assets. Ask a scholar if the amount is large.</p></div>
+    <div class="faq-item"><h3>Is Zakat due on retirement accounts such as a 401(k), IRA or pension?</h3><p>Scholars differ. Some say Zakat is due only on the amount you can withdraw, while others say it is due on the balance each year or when you receive it. Please ask a qualified scholar.</p></div>
+    <div class="faq-item"><h3>Can I deduct my mortgage or loans?</h3><p>Most scholars allow you to deduct debts that are due now, such as the instalments payable in the coming year, not the whole long-term balance. Ask a scholar about your own case.</p></div>
+    <div class="faq-item"><h3>Are the metal prices and exchange rates live?</h3><p>No. They are reference values updated by hand and shown on the page. Prices and exchange rates move daily, so use the editable fields or check a current source if you are close to the nisab.</p></div>
+  </section>
+</main>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
+<a class="fb" href="contact.html">💬 Feedback</a>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
+/* ===== UPDATE THESE: reference metal prices (USD per troy ounce) and exchange rates (units per 1 USD) ===== */
+const GOLD_OZ=3663,SILVER_OZ=46.8,OZ=31.1035,TOLA=11.6638;
+const RATE_DATE='1 December 2026';
+const CUR={USD:{s:'$',fx:1,sp:''},GBP:{s:'£',fx:0.754,sp:''},EUR:{s:'€',fx:0.906,sp:''},CAD:{s:'C$',fx:1.383,sp:''},AUD:{s:'A$',fx:1.464,sp:''},AED:{s:'AED ',fx:3.6725,sp:''},SAR:{s:'SAR ',fx:3.75,sp:''}};
+
+const $=id=>document.getElementById(id);
+const num=id=>Math.max(0,parseFloat($(id).value)||0);
+let code='USD';
+const fmt=n=>CUR[code].s+Math.round(n).toLocaleString('en-US');
+const gPerG=()=>GOLD_OZ/OZ*CUR[code].fx, sPerG=()=>SILVER_OZ/OZ*CUR[code].fx;
+const nS=()=>612.36*sPerG(), nG=()=>87.48*gPerG();
+function setCur(){
+  code=$('cur').value;
+  document.querySelectorAll('.c').forEach(e=>e.textContent=CUR[code].s.trim());
+  $('ns').textContent=fmt(nS());$('ng').textContent=fmt(nG());
+  $('ratenote').textContent='Reference prices as of '+RATE_DATE+': gold $'+GOLD_OZ.toLocaleString('en-US')+' and silver $'+SILVER_OZ+' per troy ounce; 1 USD = '+CUR[code].fx+' '+code+'. Not live.';
+  $('res').style.display='none';
+}
+const toG=(w,u)=>u==='oz'?w*OZ:u==='tola'?w*TOLA:w;
+function fillGold(){$('gold').value=Math.round(toG(num('gw'),$('gu').value)*parseInt($('gk').value,10)/24*gPerG());}
+function fillSilver(){$('silver').value=Math.round(toG(num('sw'),$('su').value)*sPerG());}
+function count(el,t){const dur=900,st=performance.now();function step(n){const p=Math.min((n-st)/dur,1);el.textContent=fmt((1-Math.pow(1-p,3))*t);if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+function calc(){
+  const total=num('cash')+num('gold')+num('silver')+num('inv')+num('biz')+num('recv'),debts=num('debt');
+  const net=Math.max(0,total-debts),nisab=$('basis').value==='gold'?nG():nS();
+  const met=net>0&&net>=nisab,zakat=met?net*0.025:0;
+  const st=$('status');
+  st.className='status '+(met?'ok':'no');
+  st.textContent=met?'✅ Your net wealth is above the nisab, so Zakat is due.':'ℹ️ Your net wealth is below the nisab, so Zakat is not due.';
+  count($('zk'),zakat);
+  $('d-t').textContent=fmt(total);$('d-d').textContent='− '+fmt(debts);$('d-n').textContent=fmt(net);$('d-ns').textContent=fmt(nisab)+' ('+$('basis').value+')';
+  $('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+setCur();
+</script>
+</body>
+</html>

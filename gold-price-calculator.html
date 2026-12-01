@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gold Price Calculator Pakistan – Tola, Karat & Making Charges | QuickCalcs</title>
+<meta name="description" content="Free gold price calculator for Pakistan. Enter weight in tola, masha, ratti or grams, choose 24K, 22K, 21K or 18K and get the value in PKR with making charges. Rates as of 1 Dec 2026." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/gold-price-calculator.html" />
+<meta property="og:title" content="Gold Price Calculator Pakistan – Tola, Karat & Making Charges" />
+<meta property="og:description" content="Free gold price calculator for Pakistan. Enter weight in tola, masha, ratti or grams, choose 24K, 22K, 21K or 18K and get the value in PKR with making charges. Rates as of 1 Dec 2026." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/gold-price-calculator.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Gold Price Calculator", "url": "https://quickcalcs-beta.vercel.app/gold-price-calculator.html", "description": "Free gold value calculator for Pakistan with tola, karat and making charges.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate the price of gold in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Convert your weight to tola or grams, multiply by the purity (karat ÷ 24), then multiply by the 24K rate. For example, 2 tola of 22K gold at a 24K rate of Rs388,836 per tola is 2 × 22/24 × 388,836 = Rs712,866 before making charges."}}, {"@type": "Question", "name": "How many grams are in one tola?", "acceptedAnswer": {"@type": "Answer", "text": "One tola is about 11.6638 grams. One tola is also 12 masha and 96 ratti, so one masha is about 0.972 g and one ratti is about 0.1215 g."}}, {"@type": "Question", "name": "What is the gold rate per gram in Pakistan today?", "acceptedAnswer": {"@type": "Answer", "text": "On 1 December 2026 the 24K rate was about Rs33,336 per gram (Rs388,836 per tola, from the All Pakistan Sarafa Association). The rate changes daily, so check the latest rate and type it into the calculator."}}, {"@type": "Question", "name": "What is the difference between 24K, 22K, 21K and 18K gold?", "acceptedAnswer": {"@type": "Answer", "text": "Karat measures purity out of 24. 24K is pure gold, 22K is about 91.7% gold, 21K is 87.5% and 18K is 75%. The rest is other metal added for strength, so lower karat jewelry is cheaper per gram."}}, {"@type": "Question", "name": "Why is my jeweller's price different from the calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Jewellers add making charges and sometimes wastage, set their own margins and may use a slightly different daily rate. Enter their rate and charges in the calculator to compare."}}, {"@type": "Question", "name": "How do I work out making charges?", "acceptedAnswer": {"@type": "Answer", "text": "Making charges are quoted as a percentage of the gold value, an amount per tola or an amount per gram. Choose the matching option in the calculator and enter the figure your jeweller quotes."}}, {"@type": "Question", "name": "How much will I get if I sell my gold?", "acceptedAnswer": {"@type": "Answer", "text": "Usually less than the market value, because jewellers deduct wastage or a margin when they buy old jewelry. Use Selling mode and enter the deduction your jeweller offers to estimate the payout."}}, {"@type": "Question", "name": "Is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing you enter is saved or sent to us."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#120d03;--text:#fff7e0;--muted:rgba(255,247,224,0.6);--border:rgba(255,255,255,0.1);--surface:rgba(255,255,255,0.04);--accent:#f5c542;--accent2:#f59e0b;--rgb:245,197,66;--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 15%,rgba(245,197,66,0.13) 0%,transparent 48%),radial-gradient(ellipse at 85% 85%,rgba(245,158,11,0.10) 0%,transparent 45%);pointer-events:none;z-index:0}
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+header{position:sticky;top:0;z-index:100;background:rgba(18,13,3,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.1rem;transition:color 0.2s;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(18,13,3,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(var(--rgb),0.1);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
+.page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
+.hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,6vw,56px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(110deg,#fff7e0 15%,#f5c542 38%,#fff3b0 50%,#f59e0b 62%,#fff7e0 85%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
+.emoji-ring{position:absolute;inset:0;pointer-events:none}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
+@keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.2s ease both}
+.card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.07em}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.row{display:flex;gap:8px;align-items:center}
+.row input,.row select,.field>input,.field>select{flex:1;min-width:0;width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.row input:focus,.row select:focus,.field>input:focus,.field>select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+select option{background:#1a1203;color:var(--text)}
+.cur{font-size:13px;font-weight:600;color:var(--accent);background:rgba(var(--rgb),0.12);padding:12px 14px;border-radius:var(--radius-sm);border:1px solid rgba(var(--rgb),0.25);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+.btn{width:100%;padding:15px;background:linear-gradient(135deg,#b45309,#f5c542,#fde68a);color:#1a1203;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(var(--rgb),0.35);margin-top:.5rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--rgb),0.45)}
+.btn:active{transform:translateY(0)}
+.btn-sm{background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);color:var(--accent);border-radius:var(--radius-sm);padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background 0.2s}
+.btn-sm:hover{background:rgba(var(--rgb),0.22)}
+.result{display:none;margin-top:1.75rem;animation:fadeUp 0.5s ease both}
+.big-box{text-align:center;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(var(--rgb),0.16),rgba(var(--rgb),0.05));border:1px solid rgba(var(--rgb),0.3);border-radius:var(--radius-sm);margin-bottom:1.25rem;position:relative;overflow:hidden}
+.big-num{font-family:'DM Serif Display',serif;font-size:clamp(34px,8vw,52px);line-height:1.1;background:linear-gradient(110deg,#fff7e0 15%,#f5c542 38%,#fff3b0 50%,#f59e0b 62%,#fff7e0 85%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite}
+.big-lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table tr{border-bottom:1px solid var(--border)}
+.detail-table tr:last-child{border-bottom:none}
+.detail-table td{padding:11px 0}
+.detail-table td:first-child{color:var(--muted)}
+.detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
+.status{text-align:center;font-weight:500;padding:.9rem 1rem;border-radius:var(--radius-sm);margin-bottom:1rem;font-size:15px}
+.ok{background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:#6ee7b7}
+.no{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25);color:#fca5a5}
+.nisab-box{background:rgba(var(--rgb),0.08);border:1px solid rgba(var(--rgb),0.25);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:14px;color:var(--muted)}
+.nisab-box strong{color:var(--accent)}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{background:rgba(var(--rgb),0.07);border:1px solid rgba(var(--rgb),0.18);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
+.mini:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),0.4)}
+.mini strong{display:block;font-size:15px;color:var(--text);margin-bottom:2px}
+.seo-section{margin-top:3rem}
+.seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
+.seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
+.seo-section p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.75rem}
+.faq-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:.75rem}
+.faq-item h3{font-size:15px;font-weight:500;margin-bottom:6px}
+.faq-item p{font-size:14px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.fb{position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#b45309,#f5c542,#fde68a);color:#1a1203;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(var(--rgb),0.4);z-index:997}
+.dust{position:absolute;bottom:-10px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff3b0,#f5c542 60%,transparent 70%);opacity:0;animation:rise var(--dur) ease-in infinite;animation-delay:var(--del)}
+@keyframes rise{0%{transform:translateY(0) translateX(0) scale(.6);opacity:0}15%{opacity:.9}100%{transform:translateY(-105vh) translateX(var(--dx)) scale(1.2);opacity:0}}
+.big-box::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,243,176,.22) 50%,transparent 65%);transform:translateX(-120%);animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-120%)}60%,100%{transform:translateX(120%)}}
+.rates-table{width:100%;border-collapse:collapse;font-size:14px}
+.rates-table th,.rates-table td{padding:10px 6px;border-bottom:1px solid var(--border);text-align:right}
+.rates-table th:first-child,.rates-table td:first-child{text-align:left}
+.rates-table th{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.rates-table td{color:var(--text);font-variant-numeric:tabular-nums}
+.rates-wrap{overflow-x:auto}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="bgfx" id="bgfx"></div>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI</a><a href="percentage-calculator.html">Percentage</a><a href="zakat-calculator.html">Zakat</a><a href="zakat-calculator-international.html">Intl Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="fitrana-calculator.html">Fitrana</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana & Fidya Calculator</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
+<main class="page">
+  <div class="hero">
+    <div class="emoji-ring">
+      <span class="emoji-float" style="top:10%;left:5%;--dur2:3.5s;--delay2:0s">🥇</span>
+      <span class="emoji-float" style="top:15%;right:8%;--dur2:4s;--delay2:0.5s">💍</span>
+      <span class="emoji-float" style="bottom:20%;left:8%;--dur2:3s;--delay2:1s">📿</span>
+      <span class="emoji-float" style="bottom:15%;right:5%;--dur2:4.5s;--delay2:0.2s">👑</span>
+      <span class="emoji-float" style="top:50%;left:2%;--dur2:3.8s;--delay2:0.8s">🪙</span>
+      <span class="emoji-float" style="top:40%;right:2%;--dur2:3.2s;--delay2:1.2s">✨</span>
+    </div>
+    <div class="hero-badge">🥇 Jewelry & Gold Tool</div>
+    <h1>Gold Price<br>Calculator</h1>
+    <p>Value your gold in PKR by tola, masha, ratti or grams, with making charges.</p>
+  </div>
+  <div class="card">
+    <p class="card-title">💍 Your gold</p>
+    <div class="grid2">
+      <div class="field"><label for="w">Weight</label><input type="number" id="w" step="any" min="0" placeholder="e.g. 2" inputmode="decimal" /></div>
+      <div class="field"><label for="u">Unit</label><select id="u"><option value="tola">Tola</option><option value="masha">Masha</option><option value="ratti">Ratti</option><option value="g">Grams</option><option value="oz">Troy ounce</option></select></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label for="k">Karat</label><select id="k"><option value="24">24K (pure)</option><option value="22" selected>22K</option><option value="21">21K</option><option value="18">18K</option></select></div>
+      <div class="field"><label for="rate">24K rate per tola</label><div class="row"><span class="cur">PKR</span><input type="number" id="rate" step="any" min="0" inputmode="decimal" /></div><div class="hint">1 Dec 2026 rate pre-filled. Edit to match your jeweller.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label for="mode">I am</label><select id="mode"><option value="buy">Buying (add making charges)</option><option value="sell">Selling (deduct wastage)</option></select></div>
+      <div class="field"><label for="ct">Charge type</label><select id="ct"><option value="pct">Percent of gold value</option><option value="tola">PKR per tola</option><option value="gram">PKR per gram</option></select></div>
+    </div>
+    <div class="field"><label for="cv">Making charges or deduction (optional)</label><input type="number" id="cv" step="any" min="0" placeholder="e.g. 8" inputmode="decimal" /></div>
+    <button class="btn" onclick="calc()">🥇 Calculate gold value</button>
+    <div class="result" id="res">
+      <div class="big-box"><div class="big-num" id="total">PKR 0</div><div class="big-lbl" id="tlbl"></div></div>
+      <table class="detail-table">
+        <tr><td>Gold weight</td><td id="d-w"></td></tr>
+        <tr><td>Pure gold content</td><td id="d-pure"></td></tr>
+        <tr><td>Rate for your karat (per gram)</td><td id="d-rg"></td></tr>
+        <tr><td>Gold value</td><td id="d-val"></td></tr>
+        <tr><td id="d-clbl">Making charges</td><td id="d-chg"></td></tr>
+      </table>
+      <p class="note-box">Estimate only. Jewellers set their own rates, charges and deductions. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="card-title">📊 Rates by karat (based on the rate above)</p>
+    <div class="rates-wrap"><table class="rates-table"><thead><tr><th>Karat</th><th>Per tola</th><th>Per 10 g</th><th>Per gram</th></tr></thead><tbody id="rt"></tbody></table></div>
+  </div>
+
+  <section class="seo-section">
+    <h2>Gold Price Calculator: how to value gold in Pakistan</h2>
+    <p class="upd">Last updated: 1 December 2026 · Rate: APGJSA / Pakistan Observer</p>
+    <p>This free gold price calculator turns the weight and karat of your gold into a value in Pakistani rupees. It understands tola, masha, ratti, grams and troy ounces, and it can add making charges when you buy or subtract a deduction when you sell. The reference rate was last updated on 1 December 2026.</p>
+    <h3>How to use this gold price calculator</h3>
+    <p>Enter the weight of your gold, pick the unit (tola, masha, ratti, gram or ounce) and the karat. The 24K rate per tola is pre-filled from the latest published Pakistani rate, and you can change it to match your jeweller. Choose Buying or Selling, add making charges or the jeweller's deduction if you know them, and press Calculate.</p>
+    <h3>Gold units used in Pakistan</h3>
+    <div class="tbl-wrap"><table><tr><th>Unit</th><th>Equal to</th><th>Grams</th></tr><tr><td>1 tola</td><td>12 masha</td><td>11.6638 g</td></tr><tr><td>1 masha</td><td>8 ratti</td><td>0.9720 g</td></tr><tr><td>1 ratti</td><td>1/96 tola</td><td>0.1215 g</td></tr><tr><td>1 troy ounce</td><td>2.667 tola</td><td>31.1035 g</td></tr></table></div>
+    <h3>Karat and purity</h3>
+    <p>Karat tells you how much of the item is pure gold, out of 24 parts. 24K is pure gold. 22K is 22 parts gold, so about 91.7% pure, and it is the most common choice for jewelry in Pakistan. 21K is 87.5% and 18K is 75%. To find the pure gold in a piece, multiply its weight by karat ÷ 24.</p>
+    <h3>The formula</h3>
+    <p>Gold value = weight in grams × (karat ÷ 24) × (24K rate per tola ÷ 11.6638). When buying, add the jeweller's making charges. When selling, subtract the deduction the jeweller applies.</p>
+    <h3>Worked example: buying jewelry</h3>
+    <p>You buy 2 tola of 22K jewelry when the 24K rate is Rs388,836 per tola. The 22K rate is 388,836 × 22/24 = Rs356,433 per tola, so the gold value is 2 × 356,433 = Rs712,866. With 8% making charges (Rs57,029), you pay about <strong>Rs769,895</strong>.</p>
+    <h3>Worked example: selling jewelry</h3>
+    <p>If you sell the same 2 tola of 22K jewelry and the jeweller deducts 5% for wastage, the payout is Rs712,866 − Rs35,643 = about <strong>Rs677,223</strong>. Deductions vary between shops, so ask for the exact terms before you sell.</p>
+    <h3>Worked example: grams and karat</h3>
+    <p>25 grams of 21K gold contains 25 × 21/24 = 21.875 g of pure gold. At a 24K rate of Rs33,337 per gram, its gold value is about <strong>Rs729,247</strong>.</p>
+    <h3>What affects the gold rate</h3>
+    <p>Pakistan's gold price follows the international price per ounce in US dollars and the dollar to rupee exchange rate, plus local demand and import costs. That is why it can move by thousands of rupees in a day. The rate in this calculator is a manual reference, so update it to the day's rate from the All Pakistan Sarafa Association or your jeweller.</p>
+    <h3>Tips before you buy or sell</h3>
+    <p>Compare rates and making charges at more than one jeweller, ask for a written receipt that states weight, karat and rate, and check for a hallmark where available. Stone weight is usually not gold, so check whether the weight includes stones. If you hold gold for Zakat, the nisab is 7.5 tola, and you can work out what you owe with our <a href="zakat-calculator.html">Zakat Calculator</a>. This tool gives estimates only. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="zakat-calculator.html">Zakat Calculator (PKR)</a><a href="unit-converter.html">Unit Converter (tola to grams)</a><a href="fitrana-calculator.html">Fitrana Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a></div>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>How do I calculate the price of gold in Pakistan?</h3><p>Convert your weight to tola or grams, multiply by the purity (karat ÷ 24), then multiply by the 24K rate. For example, 2 tola of 22K gold at a 24K rate of Rs388,836 per tola is 2 × 22/24 × 388,836 = Rs712,866 before making charges.</p></div>
+    <div class="faq-item"><h3>How many grams are in one tola?</h3><p>One tola is about 11.6638 grams. One tola is also 12 masha and 96 ratti, so one masha is about 0.972 g and one ratti is about 0.1215 g.</p></div>
+    <div class="faq-item"><h3>What is the gold rate per gram in Pakistan today?</h3><p>On 1 December 2026 the 24K rate was about Rs33,336 per gram (Rs388,836 per tola, from the All Pakistan Sarafa Association). The rate changes daily, so check the latest rate and type it into the calculator.</p></div>
+    <div class="faq-item"><h3>What is the difference between 24K, 22K, 21K and 18K gold?</h3><p>Karat measures purity out of 24. 24K is pure gold, 22K is about 91.7% gold, 21K is 87.5% and 18K is 75%. The rest is other metal added for strength, so lower karat jewelry is cheaper per gram.</p></div>
+    <div class="faq-item"><h3>Why is my jeweller's price different from the calculator?</h3><p>Jewellers add making charges and sometimes wastage, set their own margins and may use a slightly different daily rate. Enter their rate and charges in the calculator to compare.</p></div>
+    <div class="faq-item"><h3>How do I work out making charges?</h3><p>Making charges are quoted as a percentage of the gold value, an amount per tola or an amount per gram. Choose the matching option in the calculator and enter the figure your jeweller quotes.</p></div>
+    <div class="faq-item"><h3>How much will I get if I sell my gold?</h3><p>Usually less than the market value, because jewellers deduct wastage or a margin when they buy old jewelry. Use Selling mode and enter the deduction your jeweller offers to estimate the payout.</p></div>
+    <div class="faq-item"><h3>Is my data stored?</h3><p>No. The calculation runs in your browser and nothing you enter is saved or sent to us.</p></div>
+  </section>
+</main>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
+<a class="fb" href="contact.html">💬 Feedback</a>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
+const bg=document.getElementById('bgfx');
+for(let i=0;i<45;i++){const d=document.createElement('div');d.className='dust';d.style.cssText=`left:${Math.random()*100}%;--s:${3+Math.random()*5}px;--dur:${6+Math.random()*8}s;--del:${Math.random()*10}s;--dx:${(Math.random()-0.5)*80}px`;bg.appendChild(d);}
+/* ===== UPDATE: 24K gold rate per tola (PKR). Source: Pakistan market rate, 1 Dec 2026 ===== */
+const DEFAULT_RATE=388836;
+const TOLA=11.6638;
+const UNIT={tola:TOLA,masha:TOLA/12,ratti:TOLA/96,g:1,oz:31.1035};
+const $=id=>document.getElementById(id);
+const fmt=n=>'PKR '+Math.round(n).toLocaleString('en-PK');
+const num=id=>Math.max(0,parseFloat($(id).value)||0);
+$('rate').value=DEFAULT_RATE;
+function buildTable(){
+  const r=num('rate')||DEFAULT_RATE;
+  $('rt').innerHTML=[24,22,21,18].map(k=>{const t=r*k/24;return `<tr><td>${k}K</td><td>${Math.round(t).toLocaleString('en-PK')}</td><td>${Math.round(t/TOLA*10).toLocaleString('en-PK')}</td><td>${Math.round(t/TOLA).toLocaleString('en-PK')}</td></tr>`;}).join('');
+}
+$('rate').addEventListener('input',buildTable);buildTable();
+function count(el,target){const dur=900,st=performance.now();function step(n){const p=Math.min((n-st)/dur,1);el.textContent=fmt((1-Math.pow(1-p,3))*target);if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+function calc(){
+  const w=num('w'),rate=num('rate');
+  if(!w||!rate){alert('Please enter the weight and the 24K rate.');return;}
+  const grams=w*UNIT[$('u').value],k=parseInt($('k').value,10);
+  const pure=grams*k/24,rg=rate/TOLA*k/24;
+  const val=pure*rate/TOLA;
+  const cv=num('cv'),ct=$('ct').value,mode=$('mode').value;
+  let chg=0;
+  if(ct==='pct')chg=val*cv/100;else if(ct==='tola')chg=grams/TOLA*cv;else chg=grams*cv;
+  let total=mode==='buy'?val+chg:Math.max(0,val-chg);
+  count($('total'),total);
+  $('tlbl').textContent=mode==='buy'?'Estimated price to pay (gold value + making charges)':'Estimated payout (gold value − deduction)';
+  const tolas=grams/TOLA;
+  $('d-w').textContent=grams.toFixed(3)+' g  ·  '+tolas.toFixed(3)+' tola  ·  '+(tolas*12).toFixed(2)+' masha  ·  '+(tolas*96).toFixed(1)+' ratti';
+  $('d-pure').textContent=pure.toFixed(3)+' g of pure gold';
+  $('d-rg').textContent=fmt(rg);
+  $('d-val').textContent=fmt(val);
+  $('d-clbl').textContent=mode==='buy'?'Making charges':'Wastage / deduction';
+  $('d-chg').textContent=(mode==='buy'?'+ ':'− ')+fmt(chg);
+  $('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body>
+</html>
