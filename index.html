@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>QuickCalcs – Free Online Calculators for Students & Everyday Life</title>
-<meta name="description" content="Free online calculators: Age, GPA, BMI, Percentage, Unit Converter and a Pakistan Zakat Calculator with current nisab. Fast, accurate, private and easy to use." />
+<meta name="description" content="Free online calculators: Age, GPA, BMI, Percentage, Unit Converter, Zakat, Gold Price and Fitrana calculators with current Pakistan rates. Fast, accurate, private and easy to use." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://quickcalcs-beta.vercel.app/" />
 <meta property="og:title" content="QuickCalcs – Free Online Calculators" />
@@ -83,7 +83,7 @@ header{background:rgba(255,255,255,0.75);backdrop-filter:blur(12px);border-botto
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent)}
-@media(max-width:768px){.nav-desktop{display:none}.hamburger{display:flex}.page{padding:1.5rem 1rem 4rem}}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}.page{padding:1.5rem 1rem 4rem}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
 <script>
@@ -104,9 +104,12 @@ footer a:hover{color:var(--accent)}
       <a href="age-calculator.html">Age</a>
       <a href="gpa-calculator.html">GPA</a>
       <a href="unit-converter.html">Units</a>
-      <a href="bmi-calculator.html">BMI Calculator</a>
-      <a href="percentage-calculator.html">Percentage Calculator</a>
-      <a href="zakat-calculator.html">Zakat Calculator</a>
+      <a href="bmi-calculator.html">BMI</a>
+      <a href="percentage-calculator.html">Percentage</a>
+      <a href="zakat-calculator.html">Zakat</a>
+      <a href="zakat-calculator-international.html">Intl Zakat</a>
+      <a href="gold-price-calculator.html">Gold</a>
+      <a href="fitrana-calculator.html">Fitrana</a>
       <a href="about.html">About</a>
     </nav>
     <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
@@ -121,7 +124,13 @@ footer a:hover{color:var(--accent)}
   <a href="unit-converter.html" onclick="closeMenu()"><span class="nav-icon">⚖️</span> Unit Converter</a>
   <a href="bmi-calculator.html" onclick="closeMenu()"><span class="nav-icon">💪</span> BMI Calculator</a>
   <a href="percentage-calculator.html" onclick="closeMenu()"><span class="nav-icon">📊</span> Percentage Calculator</a>
-  <a href="zakat-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌙</span> Zakat Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌙</span> Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()"><span class="nav-icon">🌍</span> Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()"><span class="nav-icon">🥇</span> Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌾</span> Fitrana &amp; Fidya Calculator</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()"><span class="nav-icon">🌍</span> Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()"><span class="nav-icon">🥇</span> Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌾</span> Fitrana &amp; Fidya Calculator</a>
   <a href="about.html" onclick="closeMenu()"><span class="nav-icon">ℹ️</span> About</a>
   <a href="contact.html" onclick="closeMenu()"><span class="nav-icon">💬</span> Contact</a>
 </nav>
@@ -177,6 +186,42 @@ footer a:hover{color:var(--accent)}
       <p>Enter your assets and get your annual Zakat in PKR using today's gold and silver nisab.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
+    <a class="tool-card" href="zakat-calculator-international.html">
+      <div class="tool-icon">🌍</div>
+      <h2>Zakat Calculator (USD, GBP, AED)</h2>
+      <p>Nisab and Zakat in US dollars, pounds, euros, dirhams, riyals and more.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="gold-price-calculator.html">
+      <div class="tool-icon">🥇</div>
+      <h2>Gold Price Calculator</h2>
+      <p>Value your gold in PKR by tola, masha, ratti or grams, with karat and making charges.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="fitrana-calculator.html">
+      <div class="tool-icon">🌾</div>
+      <h2>Fitrana &amp; Fidya Calculator</h2>
+      <p>Work out Sadaqat al-Fitr for your family with the 2026 reference rates.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="zakat-calculator-international.html">
+      <div class="tool-icon">🌍</div>
+      <h2>Zakat Calculator (USD, GBP, AED)</h2>
+      <p>Nisab and Zakat in US dollars, pounds, euros, dirhams and more.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="gold-price-calculator.html">
+      <div class="tool-icon">🥇</div>
+      <h2>Gold Price Calculator</h2>
+      <p>Value gold in PKR by tola, masha, ratti or grams, with making charges.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="fitrana-calculator.html">
+      <div class="tool-icon">🌾</div>
+      <h2>Fitrana &amp; Fidya Calculator</h2>
+      <p>Work out Sadaqat al-Fitr and Fidya for your family in PKR.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
   </div>
 
   <div class="why-section">
@@ -199,7 +244,9 @@ footer a:hover{color:var(--accent)}
       <li><strong>Check your BMI</strong> and see which standard category it falls in with the <a class="in" href="bmi-calculator.html">BMI Calculator</a>.</li>
       <li><strong>Find percentages</strong>, increases and decreases for marks, discounts and prices with the <a class="in" href="percentage-calculator.html">Percentage Calculator</a>.</li>
       <li><strong>Convert units</strong> of length, weight, temperature and more with the <a class="in" href="unit-converter.html">Unit Converter</a>.</li>
-      <li><strong>Calculate Zakat</strong> in PKR using the current gold and silver nisab with the <a class="in" href="zakat-calculator.html">Zakat Calculator</a>.</li>
+      <li><strong>Calculate Zakat</strong> in PKR using the current gold and silver nisab with the <a class="in" href="zakat-calculator.html">Zakat Calculator</a>, or in USD, GBP, AED and other currencies with the <a class="in" href="zakat-calculator-international.html">International Zakat Calculator</a>.</li>
+      <li><strong>Value your gold</strong> by tola, karat and making charges with the <a class="in" href="gold-price-calculator.html">Gold Price Calculator</a>.</li>
+      <li><strong>Work out Fitrana and Fidya</strong> for Ramadan with the <a class="in" href="fitrana-calculator.html">Fitrana Calculator</a>.</li>
     </ul>
     <h3 class="sub">How we keep results accurate</h3>
     <p>We use standard, publicly known formulas and check each tool against hand-worked examples. Where a tool depends on changing numbers, such as the gold and silver rates behind the Zakat nisab, the page shows the date the figures were last updated. Calculator results are guidance only; please read our <a class="in" href="disclaimer.html">Disclaimer</a>, and learn more <a class="in" href="about.html">about QuickCalcs</a>.</p>
@@ -250,7 +297,7 @@ function closeMenu(){
   document.getElementById('overlay').classList.remove('open');
   document.body.style.overflow='';
 }
-window.addEventListener('resize',()=>{if(window.innerWidth>768)closeMenu();});
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu();});
 </script>
 </body>
 </html>
