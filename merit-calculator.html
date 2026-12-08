@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Merit Calculator Pakistan – MDCAT, NUST, FAST, UET Aggregate | QuickCalcs</title>
+<meta name="description" content="Free merit and aggregate calculator for Pakistani university admissions. Presets for MDCAT (MBBS/BDS), NUST NET, FAST-NU and UET ECAT, plus custom weights and a target score finder." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/merit-calculator.html" />
+<meta property="og:title" content="Merit Calculator Pakistan – MDCAT, NUST, FAST, UET Aggregate" />
+<meta property="og:description" content="Free merit and aggregate calculator for Pakistani university admissions. Presets for MDCAT (MBBS/BDS), NUST NET, FAST-NU and UET ECAT, plus custom weights and a target score finder." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/merit-calculator.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Merit Aggregate Calculator Pakistan", "url": "https://quickcalcs-beta.vercel.app/merit-calculator.html", "description": "Free merit and aggregate calculator for MDCAT, NUST, FAST and UET admissions.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the MBBS/BDS merit aggregate calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Convert Matric, FSc and MDCAT marks to percentages, then take 10% of Matric, 40% of FSc and 50% of MDCAT and add them. This 10/40/50 formula is used by PMDC and UHS for medical and dental admissions."}}, {"@type": "Question", "name": "What is the NUST merit formula?", "acceptedAnswer": {"@type": "Answer", "text": "For NET-based undergraduate admission, NUST reports 75% for the NET, 15% for HSSC (FSc or equivalent) and 10% for Matric. Always confirm the current split on the NUST admissions page."}}, {"@type": "Question", "name": "What formula does UET Lahore use?", "acceptedAnswer": {"@type": "Answer", "text": "The formula reported for ECAT-based programs is 33% ECAT, 50% FSc Part-I and 17% Matric. UET says its formula is published on its admission portal each session, so check the current prospectus. Other sources list different splits, which is why this preset is marked as reported."}}, {"@type": "Question", "name": "Which marks should I enter for FSc?", "acceptedAnswer": {"@type": "Answer", "text": "Use the marks the university asks for. Some use Part-I and Part-II together, and some use only Part-I when Part-II is not yet available. Enter the obtained and total marks exactly as that university specifies."}}, {"@type": "Question", "name": "What should I enter as total marks?", "acceptedAnswer": {"@type": "Answer", "text": "Use the total printed on your result card or the test paper. Matric and FSc totals are often 1,100 each, but they differ by board and year. MDCAT has recently been out of 180, and older papers were out of 200."}}, {"@type": "Question", "name": "Can I find the test score I need for a target aggregate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter your target aggregate and the calculator shows the marks you would need in the entrance test, given your Matric and FSc marks. It tells you if the target cannot be reached."}}, {"@type": "Question", "name": "Is this the official merit list calculation?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an estimate. Universities publish their own merit rules each year and may add domicile quotas, minimum marks and other conditions. Confirm everything with the university's prospectus."}}, {"@type": "Question", "name": "Is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing you enter is stored or sent to us."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#071522;--text:#e8f4ff;--muted:rgba(232,244,255,0.58);--border:rgba(255,255,255,0.1);--surface:rgba(255,255,255,0.04);--accent:#7dd3fc;--accent2:#c4b5fd;--rgb:125,211,252;--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 15% 20%,rgba(125,211,252,0.12) 0%,transparent 48%),radial-gradient(ellipse at 85% 80%,rgba(196,181,253,0.10) 0%,transparent 45%);pointer-events:none;z-index:0}
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+header{position:sticky;top:0;z-index:100;background:rgba(7,21,34,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.1rem;transition:color 0.2s;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(7,21,34,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(var(--rgb),0.1);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
+.page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
+.hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,6vw,56px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(120deg,#e8f4ff 15%,#7dd3fc 42%,#c4b5fd 70%,#e8f4ff 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
+.emoji-ring{position:absolute;inset:0;pointer-events:none}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
+@keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.2s ease both}
+.card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.07em}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.row{display:flex;gap:8px;align-items:center}
+.row input,.row select,.field>input,.field>select{flex:1;min-width:0;width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.row input:focus,.row select:focus,.field>input:focus,.field>select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+select option{background:#071522;color:var(--text)}
+.cur{font-size:13px;font-weight:600;color:var(--accent);background:rgba(var(--rgb),0.12);padding:12px 14px;border-radius:var(--radius-sm);border:1px solid rgba(var(--rgb),0.25);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+.btn{width:100%;padding:15px;background:linear-gradient(135deg,#0369a1,#7dd3fc,#c4b5fd);color:#071522;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(var(--rgb),0.35);margin-top:.5rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--rgb),0.45)}
+.btn:active{transform:translateY(0)}
+.btn-sm{background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);color:var(--accent);border-radius:var(--radius-sm);padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background 0.2s}
+.btn-sm:hover{background:rgba(var(--rgb),0.22)}
+.result{display:none;margin-top:1.75rem;animation:fadeUp 0.5s ease both}
+.big-box{text-align:center;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(var(--rgb),0.16),rgba(var(--rgb),0.05));border:1px solid rgba(var(--rgb),0.3);border-radius:var(--radius-sm);margin-bottom:1.25rem;position:relative;overflow:hidden}
+.big-num{font-family:'DM Serif Display',serif;font-size:clamp(34px,8vw,52px);line-height:1.1;background:linear-gradient(120deg,#e8f4ff 15%,#7dd3fc 42%,#c4b5fd 70%,#e8f4ff 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite}
+.big-lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table tr{border-bottom:1px solid var(--border)}
+.detail-table tr:last-child{border-bottom:none}
+.detail-table td{padding:11px 0}
+.detail-table td:first-child{color:var(--muted)}
+.detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
+.status{text-align:center;font-weight:500;padding:.9rem 1rem;border-radius:var(--radius-sm);margin-bottom:1rem;font-size:15px}
+.ok{background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:#6ee7b7}
+.no{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25);color:#fca5a5}
+.nisab-box{background:rgba(var(--rgb),0.08);border:1px solid rgba(var(--rgb),0.25);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:14px;color:var(--muted)}
+.nisab-box strong{color:var(--accent)}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{background:rgba(var(--rgb),0.07);border:1px solid rgba(var(--rgb),0.18);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
+.mini:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),0.4)}
+.mini strong{display:block;font-size:15px;color:var(--text);margin-bottom:2px}
+.seo-section{margin-top:3rem}
+.seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
+.seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
+.seo-section p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.75rem}
+.faq-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:.75rem}
+.faq-item h3{font-size:15px;font-weight:500;margin-bottom:6px}
+.faq-item p{font-size:14px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.fb{position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#0369a1,#7dd3fc,#c4b5fd);color:#071522;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(var(--rgb),0.4);z-index:997}
+.cap{position:absolute;font-size:var(--fs);opacity:.07;left:var(--l);top:var(--t);animation:drift var(--dur) ease-in-out infinite;animation-delay:var(--del)}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-24px) rotate(8deg)}}
+.grid-bg{position:fixed;inset:0;background-image:linear-gradient(rgba(125,211,252,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.04) 1px,transparent 1px);background-size:44px 44px;animation:gridmove 22s linear infinite;pointer-events:none;z-index:0}
+@keyframes gridmove{to{background-position:44px 44px}}
+.mrow{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:10px;align-items:end;margin-bottom:1rem}
+@media(max-width:560px){.mrow{grid-template-columns:1fr 1fr}.mrow .nm{grid-column:1/-1}}
+.mrow label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:.07em}
+.mrow input{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none}
+.mrow input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+.wl{font-size:13px;color:var(--muted)}
+.ringwrap{display:flex;justify-content:center;margin-bottom:1.25rem}
+.ringc{position:relative;width:170px;height:170px}
+.ringc svg{transform:rotate(-90deg)}
+.ringc .bgc{fill:none;stroke:rgba(255,255,255,.1);stroke-width:10}
+.ringc .fg{fill:none;stroke:url(#g);stroke-width:10;stroke-linecap:round;stroke-dasharray:339.3;stroke-dashoffset:339.3;transition:stroke-dashoffset 1.2s cubic-bezier(.34,1.2,.64,1)}
+.ringc .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ringc .c b{font-family:'DM Serif Display',serif;font-size:34px;color:var(--accent);line-height:1}.ringc .c span{font-size:12px;color:var(--muted);margin-top:4px}
+.wts{display:none;gap:8px;margin-bottom:1rem;grid-template-columns:1fr 1fr 1fr}.wts input{width:100%;padding:10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(255,255,255,.06);color:var(--text);font-family:'DM Sans',sans-serif}
+.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div><div class="bgfx"><span class="cap" style="--fs:55px;--l:77%;--t:74%;--dur:7s;--del:2s">📝</span><span class="cap" style="--fs:70px;--l:82%;--t:79%;--dur:6s;--del:4s">🎓</span><span class="cap" style="--fs:70px;--l:35%;--t:75%;--dur:7s;--del:1s">🏛️</span><span class="cap" style="--fs:74px;--l:72%;--t:65%;--dur:9s;--del:5s">📚</span><span class="cap" style="--fs:54px;--l:83%;--t:24%;--dur:10s;--del:3s">🎓</span><span class="cap" style="--fs:82px;--l:10%;--t:25%;--dur:10s;--del:0s">✏️</span><span class="cap" style="--fs:89px;--l:5%;--t:39%;--dur:9s;--del:4s">🏛️</span><span class="cap" style="--fs:85px;--l:56%;--t:55%;--dur:11s;--del:6s">📝</span><span class="cap" style="--fs:68px;--l:19%;--t:51%;--dur:6s;--del:0s">📚</span><span class="cap" style="--fs:71px;--l:29%;--t:38%;--dur:11s;--del:3s">✏️</span><span class="cap" style="--fs:66px;--l:66%;--t:54%;--dur:10s;--del:2s">📝</span><span class="cap" style="--fs:77px;--l:54%;--t:79%;--dur:7s;--del:2s">🎓</span></div>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="bmi-calculator.html">BMI</a><a href="zakat-calculator.html">Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="salary-tax-calculator.html">Salary Tax</a><a href="merit-calculator.html">Merit</a><a href="tools.html">All Tools</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="cgpa-to-percentage-calculator.html" onclick="closeMenu()">🔄 CGPA to Percentage</a>
+  <a href="merit-calculator.html" onclick="closeMenu()">🏛️ Merit / Aggregate Calculator</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="salary-tax-calculator.html" onclick="closeMenu()">💼 Salary Tax Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana &amp; Fidya Calculator</a>
+  <a href="tools.html" onclick="closeMenu()">🧮 All Tools</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
+<main class="page">
+  <div class="hero">
+    <div class="emoji-ring">
+      <span class="emoji-float" style="top:10%;left:5%;--dur2:3.5s;--delay2:0s">🎓</span>
+      <span class="emoji-float" style="top:15%;right:8%;--dur2:4s;--delay2:0.5s">🏛️</span>
+      <span class="emoji-float" style="bottom:20%;left:8%;--dur2:3s;--delay2:1s">📚</span>
+      <span class="emoji-float" style="bottom:15%;right:5%;--dur2:4.5s;--delay2:0.2s">✏️</span>
+      <span class="emoji-float" style="top:50%;left:2%;--dur2:3.8s;--delay2:0.8s">📝</span>
+      <span class="emoji-float" style="top:40%;right:2%;--dur2:3.2s;--delay2:1.2s">⭐</span>
+    </div>
+    <div class="hero-badge">🏛️ Admission Tool</div>
+    <h1>Merit & Aggregate<br>Calculator</h1>
+    <p>Estimate your admission merit for MDCAT, NUST, FAST, UET and more.</p>
+  </div>
+  <div class="card">
+    <p class="card-title">🏛️ Choose the program</p>
+    <div class="field"><label for="pre">University / program</label><select id="pre" onchange="setPre()">
+      <option value="mdcat">MBBS / BDS (MDCAT)</option><option value="nust">NUST (NET)</option><option value="fast">FAST-NU (computing)</option><option value="uet">UET Lahore (ECAT), reported</option><option value="custom">Custom weights</option>
+    </select><div class="hint" id="pnote"></div></div>
+    <div class="wts" id="wts"><input type="number" id="w1" aria-label="Matric weight" placeholder="Matric %" /><input type="number" id="w2" aria-label="FSc weight" placeholder="FSc %" /><input type="number" id="w3" aria-label="Test weight" placeholder="Test %" /></div>
+    <p class="card-title" style="margin-top:1.25rem">📝 Your marks</p>
+    <div class="mrow"><div class="nm"><label id="l1">Matric (SSC)</label><div class="wl" id="x1"></div></div><div><label for="o1">Obtained</label><input type="number" id="o1" min="0" step="any" inputmode="decimal" placeholder="e.g. 1000" /></div><div><label for="t1">Total</label><input type="number" id="t1" min="1" step="any" inputmode="decimal" /></div></div>
+    <div class="mrow"><div class="nm"><label id="l2">FSc / HSSC</label><div class="wl" id="x2"></div></div><div><label for="o2">Obtained</label><input type="number" id="o2" min="0" step="any" inputmode="decimal" placeholder="e.g. 950" /></div><div><label for="t2">Total</label><input type="number" id="t2" min="1" step="any" inputmode="decimal" /></div></div>
+    <div class="mrow"><div class="nm"><label id="l3">Entry test</label><div class="wl" id="x3"></div></div><div><label for="o3">Obtained</label><input type="number" id="o3" min="0" step="any" inputmode="decimal" placeholder="e.g. 150" /></div><div><label for="t3">Total</label><input type="number" id="t3" min="1" step="any" inputmode="decimal" /></div></div>
+    <div class="field"><label for="tg">Target aggregate % (optional)</label><input type="number" id="tg" min="0" max="100" step="any" placeholder="e.g. 90" inputmode="decimal" /><div class="hint">We will show the entry test marks you need to reach it</div></div>
+    <button class="btn" onclick="calc()">🏛️ Calculate merit</button>
+    <div class="result" id="res">
+      <div class="ringwrap"><div class="ringc"><svg width="170" height="170" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs><circle class="bgc" cx="60" cy="60" r="54"/><circle class="fg" id="fg" cx="60" cy="60" r="54"/></svg><div class="c"><b id="agg">0%</b><span>Aggregate</span></div></div></div>
+      <table class="detail-table">
+        <tr><td id="k1"></td><td id="v1"></td></tr>
+        <tr><td id="k2"></td><td id="v2"></td></tr>
+        <tr><td id="k3"></td><td id="v3"></td></tr>
+        <tr><td id="ktg">Marks needed for your target</td><td id="vtg">–</td></tr>
+      </table>
+      <p class="note-box">Estimate only. Universities set their own rules, quotas and minimum marks. Check the official prospectus. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    </div>
+  </div>
+
+  <section class="seo-section">
+    <h2>Merit & Aggregate Calculator: MDCAT, NUST, FAST and UET</h2>
+    <p class="upd">Last updated: December 2026</p>
+    <p>This free calculator estimates your admission merit aggregate from your Matric, FSc and entry test marks. It has presets for MBBS/BDS (MDCAT), NUST (NET), FAST-NU computing and UET Lahore (ECAT), and a custom mode for any other university. It can also work backwards to show the test marks you need for a target aggregate.</p>
+    <h3>How to use this merit calculator</h3>
+    <p>Pick the university or program, then enter your obtained and total marks for Matric, FSc and the entrance test. The calculator turns each into a percentage, applies the weights and shows your aggregate. If your university is not listed, choose Custom weights and enter its percentages. You can also set a target aggregate to see the entrance test marks you need.</p>
+    <h3>Weightages used by popular programs</h3>
+    <div class="tbl-wrap"><table><tr><th>Program</th><th>Matric</th><th>FSc / Inter</th><th>Entry test</th></tr><tr><td>MBBS / BDS (MDCAT)</td><td>10%</td><td>40%</td><td>50%</td></tr><tr><td>NUST (NET)</td><td>10%</td><td>15%</td><td>75%</td></tr><tr><td>FAST-NU (computing)</td><td>10%</td><td>40%</td><td>50%</td></tr><tr><td>UET Lahore (ECAT), as reported</td><td>17%</td><td>50% (Part-I)</td><td>33%</td></tr></table></div><p>Universities can change these weights from year to year, so always confirm the current figures in the official prospectus. The MDCAT split matches the UHS and PMDC aggregate formula, the NUST split is its published NET merit criteria, and the FAST-NU split is for its computing programs.</p>
+    <h3>The formula</h3>
+    <p>Aggregate % = (Matric % × Matric weight) + (FSc % × FSc weight) + (Test % × Test weight), where each percentage is obtained marks ÷ total marks × 100. The weights add up to 100%.</p>
+    <h3>Worked example: MDCAT</h3>
+    <p>A student has 1,050 out of 1,100 in Matric (95.45%), 1,020 out of 1,100 in FSc (92.73%) and 150 out of 180 in MDCAT (83.33%). The aggregate is 0.10 × 95.45 + 0.40 × 92.73 + 0.50 × 83.33 = <strong>88.30%</strong>.</p>
+    <h3>Worked example: NUST</h3>
+    <p>A student has 1,000 out of 1,100 in both Matric and FSc (90.91%) and 160 out of 200 in the NET (80.00%). The aggregate is 0.10 × 90.91 + 0.15 × 90.91 + 0.75 × 80.00 = <strong>82.73%</strong>. The entry test carries three quarters of the weight.</p>
+    <h3>What affects your chances</h3>
+    <p>The aggregate is only one part. Closing merit changes every year, quotas and domicile rules apply, and each university sets minimum marks, for example a minimum MDCAT score for medical admission. A high aggregate improves your chances, but it never guarantees a seat.</p>
+    <h3>Common mistakes to avoid</h3>
+    <p>Using the wrong total marks, mixing up FSc Part-I and Part-II, using last year's weights, and forgetting that some programs apply extra criteria. Please read the official admission notice and see our <a href="disclaimer.html">Disclaimer</a>: this tool gives estimates only.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="cgpa-to-percentage-calculator.html">CGPA to Percentage</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="gpa-calculator.html">GPA Calculator</a><a href="tools.html">All Tools</a></div>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>How is the MBBS/BDS merit aggregate calculated?</h3><p>Convert Matric, FSc and MDCAT marks to percentages, then take 10% of Matric, 40% of FSc and 50% of MDCAT and add them. This 10/40/50 formula is used by PMDC and UHS for medical and dental admissions.</p></div>
+    <div class="faq-item"><h3>What is the NUST merit formula?</h3><p>For NET-based undergraduate admission, NUST reports 75% for the NET, 15% for HSSC (FSc or equivalent) and 10% for Matric. Always confirm the current split on the NUST admissions page.</p></div>
+    <div class="faq-item"><h3>What formula does UET Lahore use?</h3><p>The formula reported for ECAT-based programs is 33% ECAT, 50% FSc Part-I and 17% Matric. UET says its formula is published on its admission portal each session, so check the current prospectus. Other sources list different splits, which is why this preset is marked as reported.</p></div>
+    <div class="faq-item"><h3>Which marks should I enter for FSc?</h3><p>Use the marks the university asks for. Some use Part-I and Part-II together, and some use only Part-I when Part-II is not yet available. Enter the obtained and total marks exactly as that university specifies.</p></div>
+    <div class="faq-item"><h3>What should I enter as total marks?</h3><p>Use the total printed on your result card or the test paper. Matric and FSc totals are often 1,100 each, but they differ by board and year. MDCAT has recently been out of 180, and older papers were out of 200.</p></div>
+    <div class="faq-item"><h3>Can I find the test score I need for a target aggregate?</h3><p>Yes. Enter your target aggregate and the calculator shows the marks you would need in the entrance test, given your Matric and FSc marks. It tells you if the target cannot be reached.</p></div>
+    <div class="faq-item"><h3>Is this the official merit list calculation?</h3><p>No. It is an estimate. Universities publish their own merit rules each year and may add domicile quotas, minimum marks and other conditions. Confirm everything with the university's prospectus.</p></div>
+    <div class="faq-item"><h3>Is my data stored?</h3><p>No. The calculation runs in your browser and nothing you enter is stored or sent to us.</p></div>
+  </section>
+</main>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
+<a class="fb" href="contact.html">💬 Feedback</a>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
+/* Presets. Weights are percentages: [Matric, FSc/Inter, Entry test]. Confirm yearly. */
+const PRE={
+ mdcat:{w:[10,40,50],t:[1100,1100,180],l:['Matric (SSC)','FSc / HSSC (Pre-Medical)','MDCAT'],n:'PMDC / UHS formula: 10% Matric + 40% FSc + 50% MDCAT. MDCAT total has been 180 recently and 200 earlier.'},
+ nust:{w:[10,15,75],t:[1100,1100,200],l:['Matric (SSC)','HSSC (FSc)','NUST NET'],n:'NUST NET merit: 10% Matric + 15% HSSC + 75% NET. Confirm the split on nust.edu.pk.'},
+ fast:{w:[10,40,50],t:[1100,1100,100],l:['Matric (SSC)','Intermediate (HSSC)','Admission test'],n:'FAST-NU computing programs: 10% Matric + 40% Intermediate + 50% test. Check your test total.'},
+ uet:{w:[17,50,33],t:[1100,550,400],l:['Matric (SSC)','FSc Part-I','ECAT'],n:'Reported UET Lahore formula: 17% Matric + 50% FSc Part-I + 33% ECAT (out of 400). Confirm in the current prospectus.'},
+ custom:{w:[10,40,50],t:[1100,1100,200],l:['Matric (SSC)','FSc / Inter','Entry test'],n:'Enter the weights from your university prospectus. They should add up to 100.'}};
+const $=id=>document.getElementById(id);
+const num=id=>parseFloat($(id).value)||0;
+let W=[10,40,50];
+function setPre(){
+  const k=$('pre').value,p=PRE[k];
+  W=p.w.slice();
+  [1,2,3].forEach(i=>{$('l'+i).textContent=p.l[i-1];$('t'+i).value=p.t[i-1];$('w'+i).value=W[i-1];});
+  $('wts').style.display=k==='custom'?'grid':'none';
+  $('pnote').textContent=p.n;upd();
+}
+function upd(){[1,2,3].forEach(i=>{$('x'+i).textContent='Weight: '+W[i-1]+'%';});}
+[1,2,3].forEach(i=>$('w'+i).addEventListener('input',()=>{if($('pre').value==='custom'){W[i-1]=num('w'+i);upd();}}));
+function calc(){
+  const o=[num('o1'),num('o2'),num('o3')],t=[num('t1'),num('t2'),num('t3')];
+  if(t.some(x=>x<=0)){alert('Please enter valid total marks.');return;}
+  if(o.some((x,i)=>x>t[i])){alert('Obtained marks cannot be more than total marks.');return;}
+  if(Math.abs(W[0]+W[1]+W[2]-100)>0.01){alert('The weights must add up to 100.');return;}
+  const p=o.map((x,i)=>x/t[i]*100),c=p.map((x,i)=>x*W[i]/100),agg=c[0]+c[1]+c[2];
+  const lab=PRE[$('pre').value].l;
+  [1,2,3].forEach(i=>{$('k'+i).textContent=lab[i-1]+' ('+W[i-1]+'%)';$('v'+i).textContent=p[i-1].toFixed(2)+'%  →  '+c[i-1].toFixed(2)+' pts';});
+  const tg=num('tg');
+  if(tg>0){const need=(tg-c[0]-c[1])/W[2]*100;$('ktg').textContent='Marks needed in '+lab[2]+' for '+tg+'%';$('vtg').textContent=need>100?'Not reachable (needs over 100%)':need<=0?'Already reached':Math.ceil(need/100*t[2])+' of '+t[2]+' ('+need.toFixed(1)+'%)';}else{$('ktg').textContent='Marks needed for your target';$('vtg').textContent='–';}
+  const el=$('agg'),dur=1000,st=performance.now();
+  (function step(n){const q=Math.min((n-st)/dur,1);el.textContent=((1-Math.pow(1-q,3))*agg).toFixed(2)+'%';if(q<1)requestAnimationFrame(step);})(st);
+  $('fg').style.strokeDashoffset=339.3*(1-Math.min(agg,100)/100);
+  $('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+setPre();
+</script>
+</body>
+</html>
