@@ -93,7 +93,7 @@ nav a:hover{color:var(--accent)}
 footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent)}
-@media(max-width:768px){.header-inner{height:auto;min-height:56px;padding:.5rem 0;flex-wrap:wrap;gap:.25rem 1rem}header nav{display:flex;flex-wrap:wrap;gap:.2rem .9rem}header nav a{margin-left:0}}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
 .seo-section a,.faq-item a{color:var(--accent)}
 .seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
 .seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
@@ -104,6 +104,19 @@ footer a:hover{color:var(--accent)}
 .related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
 .related a:hover{background:rgba(255,255,255,0.06)}
 .note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999;max-height:calc(100vh - 56px);overflow-y:auto}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(255,255,255,0.06);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
 </style>
 </head>
 <body>
@@ -113,9 +126,28 @@ footer a:hover{color:var(--accent)}
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
-    <nav><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="unit-converter.html">Units</a><a href="bmi-calculator.html">BMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakat Calculator</a><a href="about.html">About</a></nav>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="bmi-calculator.html">BMI</a><a href="zakat-calculator.html">Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="salary-tax-calculator.html">Salary Tax</a><a href="merit-calculator.html">Merit</a><a href="tools.html">All Tools</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="cgpa-to-percentage-calculator.html" onclick="closeMenu()">🔄 CGPA to Percentage</a>
+  <a href="merit-calculator.html" onclick="closeMenu()">🏛️ Merit / Aggregate Calculator</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="salary-tax-calculator.html" onclick="closeMenu()">💼 Salary Tax Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana &amp; Fidya Calculator</a>
+  <a href="tools.html" onclick="closeMenu()">🧮 All Tools</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
 
 <main class="page">
 
@@ -305,6 +337,11 @@ function resetCalc(){
 addRow('Mathematics','A','3');
 addRow('English','B+','3');
 addRow('Science','A-','4');
+</script>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
 </script>
 </body>
 </html>
