@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>QuickCalcs – Free Online Calculators for Students & Everyday Life</title>
-<meta name="description" content="Free online calculators: Age, GPA, BMI, Percentage, Unit Converter, Zakat, Gold Price and Fitrana calculators with current Pakistan rates. Fast, accurate, private and easy to use." />
+<meta name="description" content="Free online calculators: GPA, CGPA to percentage, merit aggregate, age, BMI, percentage, units, salary tax, gold price, Zakat and Fitrana. Fast, accurate and private." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://quickcalcs-beta.vercel.app/" />
 <meta property="og:title" content="QuickCalcs – Free Online Calculators" />
@@ -100,19 +100,7 @@ footer a:hover{color:var(--accent)}
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
-    <nav class="nav-desktop">
-      <a href="age-calculator.html">Age</a>
-      <a href="gpa-calculator.html">GPA</a>
-      <a href="unit-converter.html">Units</a>
-      <a href="bmi-calculator.html">BMI</a>
-      <a href="percentage-calculator.html">Percentage</a>
-      <a href="zakat-calculator.html">Zakat</a>
-      <a href="zakat-calculator-international.html">Intl Zakat</a>
-      <a href="gold-price-calculator.html">Gold</a>
-      <a href="fitrana-calculator.html">Fitrana</a>
-      <a href="salart-tax-calculator.html">Salary Tax</a>
-      <a href="about.html">About</a>
-    </nav>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="bmi-calculator.html">BMI</a><a href="zakat-calculator.html">Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="salary-tax-calculator.html">Salary Tax</a><a href="merit-calculator.html">Merit</a><a href="tools.html">All Tools</a><a href="about.html">About</a></nav>
     <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
@@ -122,13 +110,17 @@ footer a:hover{color:var(--accent)}
 <nav class="nav-mobile" id="nav-mobile">
   <a href="age-calculator.html" onclick="closeMenu()"><span class="nav-icon">🎂</span> Age Calculator</a>
   <a href="gpa-calculator.html" onclick="closeMenu()"><span class="nav-icon">🎓</span> GPA Calculator</a>
-  <a href="unit-converter.html" onclick="closeMenu()"><span class="nav-icon">⚖️</span> Unit Converter</a>
+  <a href="cgpa-to-percentage-calculator.html" onclick="closeMenu()"><span class="nav-icon">🔄</span> CGPA to Percentage</a>
+  <a href="merit-calculator.html" onclick="closeMenu()"><span class="nav-icon">🏛️</span> Merit / Aggregate Calculator</a>
   <a href="bmi-calculator.html" onclick="closeMenu()"><span class="nav-icon">💪</span> BMI Calculator</a>
   <a href="percentage-calculator.html" onclick="closeMenu()"><span class="nav-icon">📊</span> Percentage Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()"><span class="nav-icon">⚖️</span> Unit Converter</a>
+  <a href="salary-tax-calculator.html" onclick="closeMenu()"><span class="nav-icon">💼</span> Salary Tax Calculator</a>
   <a href="zakat-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌙</span> Zakat Calculator (PKR)</a>
   <a href="zakat-calculator-international.html" onclick="closeMenu()"><span class="nav-icon">🌍</span> Zakat Calculator (USD, GBP, AED)</a>
   <a href="gold-price-calculator.html" onclick="closeMenu()"><span class="nav-icon">🥇</span> Gold Price Calculator</a>
   <a href="fitrana-calculator.html" onclick="closeMenu()"><span class="nav-icon">🌾</span> Fitrana &amp; Fidya Calculator</a>
+  <a href="tools.html" onclick="closeMenu()"><span class="nav-icon">🧮</span> All Tools</a>
   <a href="about.html" onclick="closeMenu()"><span class="nav-icon">ℹ️</span> About</a>
   <a href="contact.html" onclick="closeMenu()"><span class="nav-icon">💬</span> Contact</a>
 </nav>
@@ -151,55 +143,73 @@ footer a:hover{color:var(--accent)}
     <a class="tool-card" href="age-calculator.html">
       <div class="tool-icon">🎂</div>
       <h2>Age Calculator</h2>
-      <p>Find your exact age in years, months, days, and hours. Plus a birthday countdown.</p>
+      <p>Find your exact age in years, months and days, plus a birthday countdown.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="gpa-calculator.html">
       <div class="tool-icon">🎓</div>
       <h2>GPA Calculator</h2>
-      <p>Add your courses, grades, and credit hours — get your GPA in seconds.</p>
+      <p>Add courses, grades and credit hours to get your GPA in seconds.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
-    <a class="tool-card" href="unit-converter.html">
-      <div class="tool-icon">⚖️</div>
-      <h2>Unit Converter</h2>
-      <p>Convert kg to lbs, cm to inches, kilometers to miles and more.</p>
+    <a class="tool-card" href="cgpa-to-percentage-calculator.html">
+      <div class="tool-icon">🔄</div>
+      <h2>CGPA to Percentage</h2>
+      <p>Convert CGPA to percentage and back on a 4.0, 5.0 or 10.0 scale.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="merit-calculator.html">
+      <div class="tool-icon">🏛️</div>
+      <h2>Merit &amp; Aggregate Calculator</h2>
+      <p>Estimate admission merit for MDCAT, NUST, FAST and UET.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="bmi-calculator.html">
       <div class="tool-icon">💪</div>
       <h2>BMI Calculator</h2>
-      <p>Enter your height and weight to get your BMI and health category instantly.</p>
+      <p>Get your BMI, category and healthy weight range for your height.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="percentage-calculator.html">
       <div class="tool-icon">📊</div>
       <h2>Percentage Calculator</h2>
-      <p>Calculate percentages, increase/decrease, and more in one click.</p>
+      <p>Percentages, increase, decrease, discounts and tax in one click.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="unit-converter.html">
+      <div class="tool-icon">⚖️</div>
+      <h2>Unit Converter</h2>
+      <p>Convert kg, lbs, cm, inches, km, miles, °C, °F and tola to grams.</p>
+      <span class="tool-badge">Try it free →</span>
+    </a>
+    <a class="tool-card" href="salary-tax-calculator.html">
+      <div class="tool-icon">💼</div>
+      <h2>Salary Tax Calculator</h2>
+      <p>Monthly salary tax and take-home pay with the 2026-27 FBR slabs.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="zakat-calculator.html">
       <div class="tool-icon">🌙</div>
-      <h2>Zakat Calculator</h2>
-      <p>Enter your assets and get your annual Zakat in PKR using today's gold and silver nisab.</p>
+      <h2>Zakat Calculator (PKR)</h2>
+      <p>Annual Zakat in rupees with the current gold and silver nisab.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="zakat-calculator-international.html">
       <div class="tool-icon">🌍</div>
       <h2>Zakat Calculator (USD, GBP, AED)</h2>
-      <p>Nisab and Zakat in US dollars, pounds, euros, dirhams, riyals and more.</p>
+      <p>Nisab and Zakat in dollars, pounds, euros, dirhams and more.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="gold-price-calculator.html">
       <div class="tool-icon">🥇</div>
       <h2>Gold Price Calculator</h2>
-      <p>Value your gold in PKR by tola, masha, ratti or grams, with karat and making charges.</p>
+      <p>Value gold in PKR by tola, masha, ratti or grams, with making charges.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
     <a class="tool-card" href="fitrana-calculator.html">
       <div class="tool-icon">🌾</div>
       <h2>Fitrana &amp; Fidya Calculator</h2>
-      <p>Work out Sadaqat al-Fitr for your family with the 2026 reference rates.</p>
+      <p>Sadaqat al-Fitr and Fidya for your family in PKR.</p>
       <span class="tool-badge">Try it free →</span>
     </a>
   </div>
@@ -219,14 +229,18 @@ footer a:hover{color:var(--accent)}
     <p>QuickCalcs is a collection of simple calculators and converters built for students, families and anyone who needs a quick, reliable answer. Each tool has its own page with the calculator at the top and a plain-language guide below it, so you can see how the result is worked out and not only the final number.</p>
     <h3 class="sub">What you can do here</h3>
     <ul>
-      <li><strong>Work out your age</strong> to the day, and count down to your next birthday, with the <a class="in" href="age-calculator.html">Age Calculator</a>.</li>
-      <li><strong>Calculate your GPA</strong> from course grades and credit hours with the <a class="in" href="gpa-calculator.html">GPA Calculator</a>.</li>
-      <li><strong>Check your BMI</strong> and see which standard category it falls in with the <a class="in" href="bmi-calculator.html">BMI Calculator</a>.</li>
-      <li><strong>Find percentages</strong>, increases and decreases for marks, discounts and prices with the <a class="in" href="percentage-calculator.html">Percentage Calculator</a>.</li>
-      <li><strong>Convert units</strong> of length, weight, temperature and more with the <a class="in" href="unit-converter.html">Unit Converter</a>.</li>
-      <li><strong>Calculate Zakat</strong> in PKR using the current gold and silver nisab with the <a class="in" href="zakat-calculator.html">Zakat Calculator</a>, or in USD, GBP, AED and other currencies with the <a class="in" href="zakat-calculator-international.html">International Zakat Calculator</a>.</li>
-      <li><strong>Value your gold</strong> by tola, karat and making charges with the <a class="in" href="gold-price-calculator.html">Gold Price Calculator</a>.</li>
-      <li><strong>Work out Fitrana and Fidya</strong> for Ramadan with the <a class="in" href="fitrana-calculator.html">Fitrana Calculator</a>.</li>
+      <li><strong>Age Calculator</strong> – <a class="in" href="age-calculator.html">Age Calculator</a>: Find your exact age in years, months and days, plus a birthday countdown.</li>
+      <li><strong>GPA Calculator</strong> – <a class="in" href="gpa-calculator.html">GPA Calculator</a>: Add courses, grades and credit hours to get your GPA in seconds.</li>
+      <li><strong>CGPA to Percentage</strong> – <a class="in" href="cgpa-to-percentage-calculator.html">CGPA to Percentage</a>: Convert CGPA to percentage and back on a 4.0, 5.0 or 10.0 scale.</li>
+      <li><strong>Merit &amp; Aggregate Calculator</strong> – <a class="in" href="merit-calculator.html">Merit &amp; Aggregate Calculator</a>: Estimate admission merit for MDCAT, NUST, FAST and UET.</li>
+      <li><strong>BMI Calculator</strong> – <a class="in" href="bmi-calculator.html">BMI Calculator</a>: Get your BMI, category and healthy weight range for your height.</li>
+      <li><strong>Percentage Calculator</strong> – <a class="in" href="percentage-calculator.html">Percentage Calculator</a>: Percentages, increase, decrease, discounts and tax in one click.</li>
+      <li><strong>Unit Converter</strong> – <a class="in" href="unit-converter.html">Unit Converter</a>: Convert kg, lbs, cm, inches, km, miles, °C, °F and tola to grams.</li>
+      <li><strong>Salary Tax Calculator</strong> – <a class="in" href="salary-tax-calculator.html">Salary Tax Calculator</a>: Monthly salary tax and take-home pay with the 2026-27 FBR slabs.</li>
+      <li><strong>Zakat Calculator (PKR)</strong> – <a class="in" href="zakat-calculator.html">Zakat Calculator (PKR)</a>: Annual Zakat in rupees with the current gold and silver nisab.</li>
+      <li><strong>Zakat Calculator (USD, GBP, AED)</strong> – <a class="in" href="zakat-calculator-international.html">Zakat Calculator (USD, GBP, AED)</a>: Nisab and Zakat in dollars, pounds, euros, dirhams and more.</li>
+      <li><strong>Gold Price Calculator</strong> – <a class="in" href="gold-price-calculator.html">Gold Price Calculator</a>: Value gold in PKR by tola, masha, ratti or grams, with making charges.</li>
+      <li><strong>Fitrana &amp; Fidya Calculator</strong> – <a class="in" href="fitrana-calculator.html">Fitrana &amp; Fidya Calculator</a>: Sadaqat al-Fitr and Fidya for your family in PKR.</li>
     </ul>
     <h3 class="sub">How we keep results accurate</h3>
     <p>We use standard, publicly known formulas and check each tool against hand-worked examples. Where a tool depends on changing numbers, such as the gold and silver rates behind the Zakat nisab, the page shows the date the figures were last updated. Calculator results are guidance only; please read our <a class="in" href="disclaimer.html">Disclaimer</a>, and learn more <a class="in" href="about.html">about QuickCalcs</a>.</p>
