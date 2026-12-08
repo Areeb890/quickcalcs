@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Salary Tax Calculator Pakistan 2026-27 – FBR Slabs, Monthly Tax | QuickCalcs</title>
+<meta name="description" content="Free salary income tax calculator for Pakistan using the 2026-27 (Tax Year 2027) FBR slabs. Enter your monthly or annual salary to see tax, take-home pay and the change from 2025-26." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/salary-tax-calculator.html" />
+<meta property="og:title" content="Salary Tax Calculator Pakistan 2026-27 – FBR Slabs, Monthly Tax" />
+<meta property="og:description" content="Free salary income tax calculator for Pakistan using the 2026-27 (Tax Year 2027) FBR slabs. Enter your monthly or annual salary to see tax, take-home pay and the change from 2025-26." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/salary-tax-calculator.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Salary Tax Calculator Pakistan", "url": "https://quickcalcs-beta.vercel.app/salary-tax-calculator.html", "description": "Free salary income tax calculator for Pakistan, FY 2026-27 slabs.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the income tax-free limit for salaried people in Pakistan in 2026-27?", "acceptedAnswer": {"@type": "Answer", "text": "Annual taxable salary up to Rs600,000, which is Rs50,000 a month, is taxed at 0%."}}, {"@type": "Question", "name": "What is the highest tax rate for salaried individuals?", "acceptedAnswer": {"@type": "Answer", "text": "35%. For 2026-27 it applies only to the part of your annual salary above Rs7,000,000. Before, it started at Rs4,100,000."}}, {"@type": "Question", "name": "How is salary tax calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Tax is progressive. Each slab has a fixed amount plus a percentage of the income above the slab's lower limit. Only the income inside each slab is taxed at that slab's rate, so your overall rate is lower than your top rate."}}, {"@type": "Question", "name": "What changed in the 2026-27 budget for salaried people?", "acceptedAnswer": {"@type": "Answer", "text": "The rates for incomes between Rs2.2 million and Rs7 million were reduced, a new 32% slab was added, the 35% rate now starts at Rs7 million instead of Rs4.1 million, and the 9% surcharge on salaried people earning above Rs10 million was removed."}}, {"@type": "Question", "name": "Does my employer deduct this tax?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Employers deduct income tax from salary every month, usually by dividing the estimated annual tax by 12. Your payslip is the final word, because it also reflects things this calculator does not."}}, {"@type": "Question", "name": "Do these rates apply to everyone?", "acceptedAnswer": {"@type": "Answer", "text": "They apply to individuals whose salary income is more than 75% of their total taxable income. People with mostly business or other income are taxed under different slabs."}}, {"@type": "Question", "name": "What does this calculator not include?", "acceptedAnswer": {"@type": "Answer", "text": "Tax credits (such as for donations or pension contributions), exempt allowances, other income, and provincial or professional taxes. It also does not decide filer status."}}, {"@type": "Question", "name": "Is my salary information saved?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing you enter is stored or sent to us."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a1118;--text:#eef7e6;--muted:rgba(238,247,230,0.58);--border:rgba(255,255,255,0.1);--surface:rgba(255,255,255,0.04);--accent:#a3e635;--accent2:#38bdf8;--rgb:163,230,53;--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 15% 20%,rgba(163,230,53,0.10) 0%,transparent 48%),radial-gradient(ellipse at 85% 80%,rgba(56,189,248,0.10) 0%,transparent 45%);pointer-events:none;z-index:0}
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+header{position:sticky;top:0;z-index:100;background:rgba(10,17,24,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.1rem;transition:color 0.2s;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(10,17,24,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(var(--rgb),0.1);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
+.page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
+.hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,6vw,56px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(120deg,#eef7e6 15%,#a3e635 45%,#38bdf8 75%,#eef7e6 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
+.emoji-ring{position:absolute;inset:0;pointer-events:none}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
+@keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.2s ease both}
+.card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.07em}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.row{display:flex;gap:8px;align-items:center}
+.row input,.row select,.field>input,.field>select{flex:1;min-width:0;width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.row input:focus,.row select:focus,.field>input:focus,.field>select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+select option{background:#0a1118;color:var(--text)}
+.cur{font-size:13px;font-weight:600;color:var(--accent);background:rgba(var(--rgb),0.12);padding:12px 14px;border-radius:var(--radius-sm);border:1px solid rgba(var(--rgb),0.25);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+.btn{width:100%;padding:15px;background:linear-gradient(135deg,#4d7c0f,#a3e635,#7dd3fc);color:#0a1118;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(var(--rgb),0.35);margin-top:.5rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--rgb),0.45)}
+.btn:active{transform:translateY(0)}
+.btn-sm{background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);color:var(--accent);border-radius:var(--radius-sm);padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background 0.2s}
+.btn-sm:hover{background:rgba(var(--rgb),0.22)}
+.result{display:none;margin-top:1.75rem;animation:fadeUp 0.5s ease both}
+.big-box{text-align:center;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(var(--rgb),0.16),rgba(var(--rgb),0.05));border:1px solid rgba(var(--rgb),0.3);border-radius:var(--radius-sm);margin-bottom:1.25rem;position:relative;overflow:hidden}
+.big-num{font-family:'DM Serif Display',serif;font-size:clamp(34px,8vw,52px);line-height:1.1;background:linear-gradient(120deg,#eef7e6 15%,#a3e635 45%,#38bdf8 75%,#eef7e6 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite}
+.big-lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table tr{border-bottom:1px solid var(--border)}
+.detail-table tr:last-child{border-bottom:none}
+.detail-table td{padding:11px 0}
+.detail-table td:first-child{color:var(--muted)}
+.detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
+.status{text-align:center;font-weight:500;padding:.9rem 1rem;border-radius:var(--radius-sm);margin-bottom:1rem;font-size:15px}
+.ok{background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:#6ee7b7}
+.no{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25);color:#fca5a5}
+.nisab-box{background:rgba(var(--rgb),0.08);border:1px solid rgba(var(--rgb),0.25);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:14px;color:var(--muted)}
+.nisab-box strong{color:var(--accent)}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{background:rgba(var(--rgb),0.07);border:1px solid rgba(var(--rgb),0.18);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
+.mini:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),0.4)}
+.mini strong{display:block;font-size:15px;color:var(--text);margin-bottom:2px}
+.seo-section{margin-top:3rem}
+.seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
+.seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
+.seo-section p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.75rem}
+.faq-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:.75rem}
+.faq-item h3{font-size:15px;font-weight:500;margin-bottom:6px}
+.faq-item p{font-size:14px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.fb{position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#4d7c0f,#a3e635,#7dd3fc);color:#0a1118;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(var(--rgb),0.4);z-index:997}
+.rs{position:absolute;bottom:-60px;left:var(--l);font-family:'DM Serif Display',serif;font-size:var(--fs);color:rgba(163,230,53,.10);animation:rise2 var(--dur) linear infinite;animation-delay:var(--del)}
+@keyframes rise2{0%{transform:translateY(0) rotate(-8deg)}100%{transform:translateY(-115vh) rotate(14deg)}}
+.taxbar{height:18px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;display:flex;margin:1rem 0 .5rem}
+.taxbar div{height:100%;width:0;transition:width 1.1s cubic-bezier(.34,1.2,.64,1)}
+.tb-net{background:linear-gradient(90deg,#4d7c0f,#a3e635)}.tb-tax{background:linear-gradient(90deg,#f97316,#fb923c)}
+.legend{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:1.25rem}
+.slabs{width:100%;border-collapse:collapse;font-size:13px}
+.slabs th,.slabs td{padding:9px 6px;border-bottom:1px solid var(--border);text-align:right}
+.slabs th:first-child,.slabs td:first-child{text-align:left}
+.slabs th{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.slabs td{color:var(--muted);font-variant-numeric:tabular-nums}
+.slabs tr.on td{color:var(--text);background:rgba(163,230,53,.10);font-weight:600}
+.slabs-wrap{overflow-x:auto}
+.cmp{font-size:14px;color:var(--muted);text-align:center;margin:1rem 0 0}.cmp strong{color:var(--accent)}.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="bgfx"><span class="rs" style="--fs:50px;--l:21%;--dur:20s;--del:10s">Rs</span><span class="rs" style="--fs:34px;--l:70%;--dur:15s;--del:5s">Rs</span><span class="rs" style="--fs:62px;--l:29%;--dur:14s;--del:1s">Rs</span><span class="rs" style="--fs:56px;--l:10%;--dur:17s;--del:1s">Rs</span><span class="rs" style="--fs:33px;--l:74%;--dur:15s;--del:3s">Rs</span><span class="rs" style="--fs:66px;--l:76%;--dur:20s;--del:0s">₨</span><span class="rs" style="--fs:32px;--l:73%;--dur:16s;--del:4s">Rs</span><span class="rs" style="--fs:39px;--l:71%;--dur:15s;--del:9s">%</span><span class="rs" style="--fs:65px;--l:89%;--dur:16s;--del:1s">₨</span><span class="rs" style="--fs:53px;--l:14%;--dur:22s;--del:11s">Rs</span><span class="rs" style="--fs:66px;--l:9%;--dur:23s;--del:3s">Rs</span><span class="rs" style="--fs:73px;--l:70%;--dur:20s;--del:12s">%</span><span class="rs" style="--fs:59px;--l:76%;--dur:21s;--del:5s">%</span><span class="rs" style="--fs:45px;--l:25%;--dur:25s;--del:12s">₨</span><span class="rs" style="--fs:35px;--l:75%;--dur:18s;--del:8s">Rs</span><span class="rs" style="--fs:51px;--l:95%;--dur:21s;--del:4s">Rs</span></div>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="bmi-calculator.html">BMI</a><a href="zakat-calculator.html">Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="salary-tax-calculator.html">Salary Tax</a><a href="merit-calculator.html">Merit</a><a href="tools.html">All Tools</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="cgpa-to-percentage-calculator.html" onclick="closeMenu()">🔄 CGPA to Percentage</a>
+  <a href="merit-calculator.html" onclick="closeMenu()">🏛️ Merit / Aggregate Calculator</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="salary-tax-calculator.html" onclick="closeMenu()">💼 Salary Tax Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana & Fidya Calculator</a>
+  <a href="tools.html" onclick="closeMenu()">🧮 All Tools</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
+<main class="page">
+  <div class="hero">
+    <div class="emoji-ring">
+      <span class="emoji-float" style="top:10%;left:5%;--dur2:3.5s;--delay2:0s">💼</span>
+      <span class="emoji-float" style="top:15%;right:8%;--dur2:4s;--delay2:0.5s">💰</span>
+      <span class="emoji-float" style="bottom:20%;left:8%;--dur2:3s;--delay2:1s">📄</span>
+      <span class="emoji-float" style="bottom:15%;right:5%;--dur2:4.5s;--delay2:0.2s">🧾</span>
+      <span class="emoji-float" style="top:50%;left:2%;--dur2:3.8s;--delay2:0.8s">🇵🇰</span>
+      <span class="emoji-float" style="top:40%;right:2%;--dur2:3.2s;--delay2:1.2s">📈</span>
+    </div>
+    <div class="hero-badge">💼 Pakistan Tax Tool</div>
+    <h1>Salary Tax<br>Calculator 2026-27</h1>
+    <p>Find your monthly tax and take-home pay using the latest FBR slabs.</p>
+  </div>
+  <div class="card">
+    <p class="card-title">💼 Your salary</p>
+    <div class="grid2">
+      <div class="field"><label for="type">Salary entered as</label><select id="type"><option value="m">Monthly salary</option><option value="y">Annual salary</option></select></div>
+      <div class="field"><label for="amt">Gross salary</label><div class="row"><span class="cur">PKR</span><input type="number" id="amt" min="0" step="any" placeholder="e.g. 150000" inputmode="decimal" /></div></div>
+    </div>
+    <div class="field"><label for="bonus">Yearly bonus or arrears (optional)</label><div class="row"><span class="cur">PKR</span><input type="number" id="bonus" min="0" step="any" placeholder="0" inputmode="decimal" /></div><div class="hint">Added to your annual taxable salary</div></div>
+    <button class="btn" onclick="calc()">💼 Calculate my tax</button>
+    <div class="result" id="res">
+      <div class="big-box"><div class="big-num" id="mtax">PKR 0</div><div class="big-lbl">Estimated tax per month</div></div>
+      <div class="taxbar"><div class="tb-net" id="bnet"></div><div class="tb-tax" id="btax"></div></div>
+      <div class="legend"><span>🟢 Take-home: <b id="lnet"></b></span><span>🟠 Tax: <b id="ltax"></b></span></div>
+      <table class="detail-table">
+        <tr><td>Annual taxable salary</td><td id="d-a"></td></tr>
+        <tr><td>Annual tax</td><td id="d-t"></td></tr>
+        <tr><td>Monthly take-home (after tax)</td><td id="d-n"></td></tr>
+        <tr><td>Effective tax rate</td><td id="d-e"></td></tr>
+        <tr><td>Marginal rate (your slab)</td><td id="d-m"></td></tr>
+      </table>
+      <p class="cmp" id="cmp"></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="card-title">📊 2026-27 salary tax slabs</p>
+    <div class="slabs-wrap"><table class="slabs"><thead><tr><th>Annual income</th><th>Rate</th><th>Fixed tax</th></tr></thead><tbody id="st"></tbody></table></div>
+  </div>
+
+  <section class="seo-section">
+    <h2>Salary Tax Calculator Pakistan: slabs, examples and how tax is worked out</h2>
+    <p class="upd">Last updated: December 2026 · Slabs: Finance Act 2026, Tax Year 2027</p>
+    <p>This free calculator estimates income tax on salary in Pakistan for the 2026-27 fiscal year (Tax Year 2027), using the slabs that came into force on 1 July 2026. Enter your monthly or annual salary and see your tax, take-home pay and effective rate, and how much you gain or lose compared with the 2025-26 slabs.</p>
+    <h3>How to use this salary tax calculator</h3>
+    <p>Choose whether you are entering a monthly or annual salary, type the amount, and add any yearly bonus. Press Calculate to see your annual tax, monthly deduction, monthly take-home pay, your effective tax rate and which slab you are in. The tool also compares your 2026-27 tax with the previous year's slabs.</p>
+    <h3>Salary tax slabs for 2026-27 (Tax Year 2027)</h3>
+    <div class="tbl-wrap"><table><tr><th>Annual taxable salary</th><th>Tax</th></tr><tr><td>Up to Rs600,000</td><td>0%</td></tr><tr><td>Rs600,001 – 1,200,000</td><td>1% of the amount above Rs600,000</td></tr><tr><td>Rs1,200,001 – 2,200,000</td><td>Rs6,000 + 11% above Rs1,200,000</td></tr><tr><td>Rs2,200,001 – 3,200,000</td><td>Rs116,000 + 20% above Rs2,200,000</td></tr><tr><td>Rs3,200,001 – 4,100,000</td><td>Rs316,000 + 25% above Rs3,200,000</td></tr><tr><td>Rs4,100,001 – 5,600,000</td><td>Rs541,000 + 29% above Rs4,100,000</td></tr><tr><td>Rs5,600,001 – 7,000,000</td><td>Rs976,000 + 32% above Rs5,600,000</td></tr><tr><td>Above Rs7,000,000</td><td>Rs1,424,000 + 35% above Rs7,000,000</td></tr></table></div><p>These rates come from the Finance Act 2026 and apply from 1 July 2026. They are used for salaried individuals whose salary is more than 75% of their taxable income. Please check the current slabs on the FBR website if you rely on them for filing.</p>
+    <h3>What changed from 2025-26</h3>
+    <p>Rates for incomes between Rs2.2 million and Rs3.2 million fell from 23% to 20%, Rs3.2 million to Rs4.1 million from 30% to 25%, and Rs4.1 million to Rs5.6 million from 35% to 29%. A new 32% slab covers Rs5.6 million to Rs7 million, and the top 35% rate now starts at Rs7 million. The 9% surcharge on salaried incomes above Rs10 million was removed. The first two slabs, 1% and 11%, did not change.</p>
+    <h3>Worked examples</h3>
+    <ul><li><strong>Rs50,000 a month</strong> is Rs600,000 a year, which is at the tax-free limit, so the tax is <strong>Rs0</strong>.</li><li><strong>Rs100,000 a month</strong> is Rs1,200,000 a year. Tax is 1% of the amount above Rs600,000, which is Rs6,000 a year, or about <strong>Rs500 a month</strong>.</li><li><strong>Rs200,000 a month</strong> is Rs2,400,000 a year. Tax is Rs116,000 + 20% × Rs200,000 = Rs156,000 a year, or about <strong>Rs13,000 a month</strong>. Under the old 23% slab it was Rs162,000.</li><li><strong>Rs400,000 a month</strong> is Rs4,800,000 a year. Tax is Rs541,000 + 29% × Rs700,000 = Rs744,000 a year, or about <strong>Rs62,000 a month</strong>. Under the old slabs it was Rs861,000.</li></ul>
+    <h3>Marginal rate versus effective rate</h3>
+    <p>Your marginal rate is the rate on your last rupee of income, such as 29% for Rs400,000 a month. Your effective rate is your total tax divided by your total income, which is lower because the lower slabs are taxed at lower rates. The calculator shows both.</p>
+    <h3>What counts as taxable salary</h3>
+    <p>Taxable salary generally includes basic pay, allowances, bonuses, overtime and the taxable value of benefits. Some items may be exempt or taxed differently, and employers apply the rules on your payslip. If your payslip shows a different figure, follow your payslip and ask your payroll team or a tax adviser.</p>
+    <h3>Limits of this calculator</h3>
+    <p>This tool is an estimate. It does not apply tax credits, exempt allowances, other income, provincial taxes or special treatment of arrears, gratuity or pension. It uses annual salary figures, and your employer may spread the tax across the year differently. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="percentage-calculator.html">Percentage Calculator</a><a href="zakat-calculator.html">Zakat Calculator</a><a href="gold-price-calculator.html">Gold Price Calculator</a><a href="tools.html">All Tools</a></div>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>What is the income tax-free limit for salaried people in Pakistan in 2026-27?</h3><p>Annual taxable salary up to Rs600,000, which is Rs50,000 a month, is taxed at 0%.</p></div>
+    <div class="faq-item"><h3>What is the highest tax rate for salaried individuals?</h3><p>35%. For 2026-27 it applies only to the part of your annual salary above Rs7,000,000. Before, it started at Rs4,100,000.</p></div>
+    <div class="faq-item"><h3>How is salary tax calculated?</h3><p>Tax is progressive. Each slab has a fixed amount plus a percentage of the income above the slab's lower limit. Only the income inside each slab is taxed at that slab's rate, so your overall rate is lower than your top rate.</p></div>
+    <div class="faq-item"><h3>What changed in the 2026-27 budget for salaried people?</h3><p>The rates for incomes between Rs2.2 million and Rs7 million were reduced, a new 32% slab was added, the 35% rate now starts at Rs7 million instead of Rs4.1 million, and the 9% surcharge on salaried people earning above Rs10 million was removed.</p></div>
+    <div class="faq-item"><h3>Does my employer deduct this tax?</h3><p>Yes. Employers deduct income tax from salary every month, usually by dividing the estimated annual tax by 12. Your payslip is the final word, because it also reflects things this calculator does not.</p></div>
+    <div class="faq-item"><h3>Do these rates apply to everyone?</h3><p>They apply to individuals whose salary income is more than 75% of their total taxable income. People with mostly business or other income are taxed under different slabs.</p></div>
+    <div class="faq-item"><h3>What does this calculator not include?</h3><p>Tax credits (such as for donations or pension contributions), exempt allowances, other income, and provincial or professional taxes. It also does not decide filer status.</p></div>
+    <div class="faq-item"><h3>Is my salary information saved?</h3><p>No. The calculation runs in your browser and nothing you enter is stored or sent to us.</p></div>
+  </section>
+</main>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
+<a class="fb" href="contact.html">💬 Feedback</a>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
+const bg=document.querySelector('.bgfx');
+/* ===== Salary tax slabs. Update every budget (July). Format: [lower limit, fixed tax, rate] ===== */
+const S27=[[0,0,0],[600000,0,0.01],[1200000,6000,0.11],[2200000,116000,0.20],[3200000,316000,0.25],[4100000,541000,0.29],[5600000,976000,0.32],[7000000,1424000,0.35]];
+const S26=[[0,0,0],[600000,0,0.01],[1200000,6000,0.11],[2200000,116000,0.23],[3200000,346000,0.30],[4100000,616000,0.35]];
+const $=id=>document.getElementById(id);
+const fmt=n=>'PKR '+Math.round(n).toLocaleString('en-PK');
+const num=id=>Math.max(0,parseFloat($(id).value)||0);
+function slab(x,S){let s=S[0];for(const r of S){if(x>r[0])s=r;}return s;}
+function tax(x,S){if(x<=600000)return 0;const s=slab(x,S);return s[1]+(x-s[0])*s[2];}
+function build(active){
+  $('st').innerHTML=S27.slice(1).map((r,i,a)=>{const hi=a[i+1]?a[i+1][0]:null;const lbl=(r[0]+1).toLocaleString('en-PK')+(hi?' – '+hi.toLocaleString('en-PK'):' and above');const on=active&&active[0]===r[0];return `<tr class="${on?'on':''}"><td>${lbl}</td><td>${(r[2]*100).toFixed(0)}%</td><td>${r[1]?r[1].toLocaleString('en-PK'):'–'}</td></tr>`;}).join('');
+}
+build(null);
+function count(el,t){const dur=900,st=performance.now();function step(n){const p=Math.min((n-st)/dur,1);el.textContent=fmt((1-Math.pow(1-p,3))*t);if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+function calc(){
+  const a=num('amt');if(!a){alert('Please enter your salary.');return;}
+  const annual=($('type').value==='m'?a*12:a)+num('bonus');
+  const t=tax(annual,S27),net=annual-t,s=slab(annual,S27);
+  count($('mtax'),t/12);
+  const pt=annual>0?t/annual*100:0;
+  setTimeout(()=>{$('bnet').style.width=(100-pt)+'%';$('btax').style.width=pt+'%';},80);
+  $('lnet').textContent=fmt(net/12)+' /month';$('ltax').textContent=fmt(t/12)+' /month';
+  $('d-a').textContent=fmt(annual);$('d-t').textContent=fmt(t);$('d-n').textContent=fmt(net/12);
+  $('d-e').textContent=pt.toFixed(2)+'%';$('d-m').textContent=annual<=600000?'0% (tax-free)':(s[2]*100).toFixed(0)+'%';
+  const old=tax(annual,S26),diff=old-t;
+  $('cmp').innerHTML=annual>10000000?'The 2025-26 comparison is not shown above Rs10 million, because a 9% surcharge applied then.':(diff>0?'Compared with the 2025-26 slabs you pay about <strong>'+fmt(diff)+'</strong> less per year (about '+fmt(diff/12)+' a month).':'Your tax is the same as under the 2025-26 slabs.');
+  build(annual>600000?s:null);
+  $('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body>
+</html>
