@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CGPA to Percentage Calculator – 4.0, 5.0 & 10.0 Scale (Pakistan) | QuickCalcs</title>
+<meta name="description" content="Free CGPA to percentage converter for Pakistani and international students. Convert on a 4.0, 5.0 or 10.0 scale, or percentage to CGPA, with formulas, a reference table and honest notes on official equivalence." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://quickcalcs-beta.vercel.app/cgpa-to-percentage-calculator.html" />
+<meta property="og:title" content="CGPA to Percentage Calculator – 4.0, 5.0 & 10.0 Scale (Pakistan)" />
+<meta property="og:description" content="Free CGPA to percentage converter for Pakistani and international students. Convert on a 4.0, 5.0 or 10.0 scale, or percentage to CGPA, with formulas, a reference table and honest notes on official equivalence." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quickcalcs-beta.vercel.app/cgpa-to-percentage-calculator.html" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "CGPA to Percentage Calculator", "url": "https://quickcalcs-beta.vercel.app/cgpa-to-percentage-calculator.html", "description": "Free CGPA to percentage and percentage to CGPA converter for 4.0, 5.0 and 10.0 scales.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert CGPA to percentage?", "acceptedAnswer": {"@type": "Answer", "text": "On a 4.0 scale, divide your CGPA by 4 and multiply by 100, which is the same as multiplying by 25. For example, 3.4 ÷ 4 × 100 = 85%. For a 5.0 scale multiply by 20, and for a 10.0 scale use your university's rule, often a factor of 9.5."}}, {"@type": "Question", "name": "Is there an official HEC formula?", "acceptedAnswer": {"@type": "Answer", "text": "Many websites call CGPA ÷ 4 × 100 the \"HEC formula\", but we could not confirm an official HEC conversion table, and some sources report that HEC has stopped issuing CGPA-to-percentage conversions. Treat this tool as an estimate and ask your university for an official conversion letter when one is required."}}, {"@type": "Question", "name": "How do I convert percentage to CGPA?", "acceptedAnswer": {"@type": "Answer", "text": "Reverse the formula. On a 4.0 scale divide the percentage by 25. For example, 80% ÷ 25 = 3.2 CGPA. On a 5.0 scale divide by 20."}}, {"@type": "Question", "name": "Is 3.0 CGPA equal to 75 percent?", "acceptedAnswer": {"@type": "Answer", "text": "Under the simple proportional method on a 4.0 scale, yes: 3.0 ÷ 4 × 100 = 75%. Your university may use its own conversion table, so check its rules."}}, {"@type": "Question", "name": "What does the \"multiply by 10\" shortcut do?", "acceptedAnswer": {"@type": "Answer", "text": "It is wrong for a 4.0 scale. A 3.5 CGPA is 87.5%, not 35%. The shortcut only makes sense for some 10-point systems, and even then universities differ."}}, {"@type": "Question", "name": "Which conversion do employers and universities abroad accept?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the organisation. Some accept a proportional conversion, while others ask for a letter from your university or a credential evaluation. Always read the application instructions."}}, {"@type": "Question", "name": "What do the grade bands mean?", "acceptedAnswer": {"@type": "Answer", "text": "They are the typical Punjab-board style bands: A1 for 80% and above, A for 70–79%, B for 60–69%, C for 50–59%, D for 40–49% and E for 33–39%. Other boards and universities use different bands."}}, {"@type": "Question", "name": "Is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing you enter is stored or sent to us."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-32CM7W7684"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-32CM7W7684');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#170e07;--text:#fff4e8;--muted:rgba(255,244,232,0.58);--border:rgba(255,255,255,0.1);--surface:rgba(255,255,255,0.04);--accent:#fb923c;--accent2:#fde047;--rgb:251,146,60;--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 15% 20%,rgba(251,146,60,0.12) 0%,transparent 48%),radial-gradient(ellipse at 85% 80%,rgba(253,224,71,0.08) 0%,transparent 45%);pointer-events:none;z-index:0}
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+header{position:sticky;top:0;z-index:100;background:rgba(23,14,7,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-left:1.1rem;transition:color 0.2s;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;width:40px;height:40px;gap:5px;background:none;border:none;cursor:pointer;border-radius:8px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{display:none;position:fixed;top:56px;left:0;right:0;background:rgba(23,14,7,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 1.5rem 1.5rem;flex-direction:column;gap:4px;z-index:999}
+.nav-mobile.open{display:flex}
+.nav-mobile a{font-size:16px;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:var(--radius-sm);margin-left:0}
+.nav-mobile a:hover{background:rgba(var(--rgb),0.1);color:var(--accent)}
+.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;top:56px}
+.nav-overlay.open{display:block}
+@media(max-width:860px){.nav-desktop{display:none}.hamburger{display:flex}}
+.page{max-width:900px;margin:0 auto;padding:3rem 1rem 5rem;position:relative;z-index:1}
+.hero{text-align:center;margin-bottom:3rem;padding:4rem 1.5rem 3rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);border-radius:30px;padding:6px 16px;font-size:13px;color:var(--accent);margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,6vw,56px);font-weight:400;line-height:1.1;margin-bottom:1rem;background:linear-gradient(120deg,#fff4e8 15%,#fb923c 42%,#fde047 70%,#fff4e8 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:fadeDown 0.6s 0.1s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;animation:fadeDown 0.6s 0.2s ease both}
+.emoji-ring{position:absolute;inset:0;pointer-events:none}
+.emoji-float{position:absolute;font-size:26px;animation:floatOrbit var(--dur2) ease-in-out infinite;animation-delay:var(--delay2);opacity:0.75}
+@keyframes floatOrbit{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-15px) rotate(4deg)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;backdrop-filter:blur(10px);animation:fadeUp 0.5s 0.2s ease both}
+.card-title{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.07em}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.row{display:flex;gap:8px;align-items:center}
+.row input,.row select,.field>input,.field>select{flex:1;min-width:0;width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:15px;background:rgba(255,255,255,0.06);color:var(--text);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.row input:focus,.row select:focus,.field>input:focus,.field>select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--rgb),0.2)}
+select option{background:#170e07;color:var(--text)}
+.cur{font-size:13px;font-weight:600;color:var(--accent);background:rgba(var(--rgb),0.12);padding:12px 14px;border-radius:var(--radius-sm);border:1px solid rgba(var(--rgb),0.25);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+.btn{width:100%;padding:15px;background:linear-gradient(135deg,#c2410c,#fb923c,#fde047);color:#170e07;border:none;border-radius:var(--radius-sm);font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 20px rgba(var(--rgb),0.35);margin-top:.5rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(var(--rgb),0.45)}
+.btn:active{transform:translateY(0)}
+.btn-sm{background:rgba(var(--rgb),0.12);border:1px solid rgba(var(--rgb),0.3);color:var(--accent);border-radius:var(--radius-sm);padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background 0.2s}
+.btn-sm:hover{background:rgba(var(--rgb),0.22)}
+.result{display:none;margin-top:1.75rem;animation:fadeUp 0.5s ease both}
+.big-box{text-align:center;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(var(--rgb),0.16),rgba(var(--rgb),0.05));border:1px solid rgba(var(--rgb),0.3);border-radius:var(--radius-sm);margin-bottom:1.25rem;position:relative;overflow:hidden}
+.big-num{font-family:'DM Serif Display',serif;font-size:clamp(34px,8vw,52px);line-height:1.1;background:linear-gradient(120deg,#fff4e8 15%,#fb923c 42%,#fde047 70%,#fff4e8 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite}
+.big-lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table tr{border-bottom:1px solid var(--border)}
+.detail-table tr:last-child{border-bottom:none}
+.detail-table td{padding:11px 0}
+.detail-table td:first-child{color:var(--muted)}
+.detail-table td:last-child{text-align:right;font-weight:500;color:var(--text)}
+.status{text-align:center;font-weight:500;padding:.9rem 1rem;border-radius:var(--radius-sm);margin-bottom:1rem;font-size:15px}
+.ok{background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:#6ee7b7}
+.no{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25);color:#fca5a5}
+.nisab-box{background:rgba(var(--rgb),0.08);border:1px solid rgba(var(--rgb),0.25);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:14px;color:var(--muted)}
+.nisab-box strong{color:var(--accent)}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{background:rgba(var(--rgb),0.07);border:1px solid rgba(var(--rgb),0.18);border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:var(--muted);transition:transform 0.2s,border-color 0.2s}
+.mini:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),0.4)}
+.mini strong{display:block;font-size:15px;color:var(--text);margin-bottom:2px}
+.seo-section{margin-top:3rem}
+.seo-section h2{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:.75rem}
+.seo-section h3{font-size:16px;font-weight:600;margin:1.5rem 0 .5rem;color:var(--accent)}
+.seo-section p{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:.75rem}
+.faq-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;margin-bottom:.75rem}
+.faq-item h3{font-size:15px;font-weight:500;margin-bottom:6px}
+.faq-item p{font-size:14px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);padding:1.5rem;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.fb{position:fixed;bottom:8px;right:24px;background:linear-gradient(135deg,#c2410c,#fb923c,#fde047);color:#170e07;padding:10px 18px;border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 16px rgba(var(--rgb),0.4);z-index:997}
+.num{position:absolute;font-family:'DM Serif Display',serif;font-size:var(--fs);color:rgba(251,146,60,.09);left:var(--l);top:var(--t);animation:drift var(--dur) ease-in-out infinite;animation-delay:var(--del)}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-26px) rotate(7deg)}}
+.gauge{height:18px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;margin:1rem 0 .4rem}
+.gauge div{height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#c2410c,#fb923c,#fde047);transition:width 1.1s cubic-bezier(.34,1.2,.64,1)}
+.gl{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:1.25rem}
+.chip{display:inline-block;margin:.4rem 0 1rem;padding:6px 16px;border-radius:30px;background:rgba(var(--rgb),.14);border:1px solid rgba(var(--rgb),.35);color:var(--accent);font-weight:600;font-size:14px}
+.reft{width:100%;border-collapse:collapse;font-size:14px}.reft th,.reft td{padding:9px 6px;border-bottom:1px solid var(--border);text-align:right}.reft th:first-child,.reft td:first-child{text-align:left}.reft th{color:var(--accent);font-size:12px;text-transform:uppercase}.reft td{color:var(--muted);font-variant-numeric:tabular-nums}
+.seo-section ul{padding-left:1.25rem;margin-bottom:.75rem}.seo-section li{font-size:15px;color:var(--muted);line-height:1.8}
+.seo-section a,.faq-item a{color:var(--accent)}
+.seo-section table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem;font-size:14px}
+.seo-section th,.seo-section td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left}
+.seo-section th{color:var(--accent);font-weight:600}.seo-section td{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+.upd{font-size:12px;color:var(--muted);margin-bottom:1rem}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.related a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent)}
+.related a:hover{background:rgba(255,255,255,0.06)}
+.note-box{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:var(--radius-sm);padding:.8rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="bgfx"><span class="num" style="--fs:79px;--l:34%;--t:50%;--dur:11s;--del:6s">4.0</span><span class="num" style="--fs:93px;--l:61%;--t:36%;--dur:11s;--del:0s">3.0</span><span class="num" style="--fs:47px;--l:49%;--t:65%;--dur:7s;--del:3s">3.5</span><span class="num" style="--fs:76px;--l:33%;--t:6%;--dur:11s;--del:1s">CGPA</span><span class="num" style="--fs:57px;--l:25%;--t:54%;--dur:7s;--del:6s">3.5</span><span class="num" style="--fs:48px;--l:81%;--t:84%;--dur:9s;--del:1s">3.0</span><span class="num" style="--fs:40px;--l:2%;--t:31%;--dur:7s;--del:1s">3.0</span><span class="num" style="--fs:58px;--l:42%;--t:30%;--dur:10s;--del:5s">85%</span><span class="num" style="--fs:51px;--l:90%;--t:30%;--dur:9s;--del:2s">4.0</span><span class="num" style="--fs:63px;--l:55%;--t:26%;--dur:7s;--del:2s">3.5</span><span class="num" style="--fs:61px;--l:40%;--t:82%;--dur:10s;--del:0s">A</span><span class="num" style="--fs:44px;--l:41%;--t:50%;--dur:8s;--del:3s">A</span><span class="num" style="--fs:51px;--l:63%;--t:65%;--dur:11s;--del:1s">4.0</span><span class="num" style="--fs:56px;--l:4%;--t:50%;--dur:9s;--del:0s">CGPA</span></div>
+<div class="nav-overlay" id="overlay" onclick="closeMenu()"></div>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">⚡ Quick<span>Calcs</span></a>
+    <nav class="nav-desktop"><a href="age-calculator.html">Age</a><a href="gpa-calculator.html">GPA</a><a href="bmi-calculator.html">BMI</a><a href="zakat-calculator.html">Zakat</a><a href="gold-price-calculator.html">Gold</a><a href="salary-tax-calculator.html">Salary Tax</a><a href="merit-calculator.html">Merit</a><a href="tools.html">All Tools</a><a href="about.html">About</a></nav>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="age-calculator.html" onclick="closeMenu()">🎂 Age Calculator</a>
+  <a href="gpa-calculator.html" onclick="closeMenu()">🎓 GPA Calculator</a>
+  <a href="cgpa-to-percentage-calculator.html" onclick="closeMenu()">🔄 CGPA to Percentage</a>
+  <a href="merit-calculator.html" onclick="closeMenu()">🏛️ Merit / Aggregate Calculator</a>
+  <a href="bmi-calculator.html" onclick="closeMenu()">💪 BMI Calculator</a>
+  <a href="percentage-calculator.html" onclick="closeMenu()">📊 Percentage Calculator</a>
+  <a href="unit-converter.html" onclick="closeMenu()">⚖️ Unit Converter</a>
+  <a href="salary-tax-calculator.html" onclick="closeMenu()">💼 Salary Tax Calculator</a>
+  <a href="zakat-calculator.html" onclick="closeMenu()">🌙 Zakat Calculator (PKR)</a>
+  <a href="zakat-calculator-international.html" onclick="closeMenu()">🌍 Zakat Calculator (USD, GBP, AED)</a>
+  <a href="gold-price-calculator.html" onclick="closeMenu()">🥇 Gold Price Calculator</a>
+  <a href="fitrana-calculator.html" onclick="closeMenu()">🌾 Fitrana &amp; Fidya Calculator</a>
+  <a href="tools.html" onclick="closeMenu()">🧮 All Tools</a>
+  <a href="about.html" onclick="closeMenu()">ℹ️ About</a>
+  <a href="contact.html" onclick="closeMenu()">💬 Contact</a>
+</nav>
+<main class="page">
+  <div class="hero">
+    <div class="emoji-ring">
+      <span class="emoji-float" style="top:10%;left:5%;--dur2:3.5s;--delay2:0s">🎓</span>
+      <span class="emoji-float" style="top:15%;right:8%;--dur2:4s;--delay2:0.5s">🔄</span>
+      <span class="emoji-float" style="bottom:20%;left:8%;--dur2:3s;--delay2:1s">📊</span>
+      <span class="emoji-float" style="bottom:15%;right:5%;--dur2:4.5s;--delay2:0.2s">📝</span>
+      <span class="emoji-float" style="top:50%;left:2%;--dur2:3.8s;--delay2:0.8s">⭐</span>
+      <span class="emoji-float" style="top:40%;right:2%;--dur2:3.2s;--delay2:1.2s">🏅</span>
+    </div>
+    <div class="hero-badge">🔄 Student Tool</div>
+    <h1>CGPA to Percentage<br>Converter</h1>
+    <p>Convert CGPA to percentage and back on a 4.0, 5.0 or 10.0 scale.</p>
+  </div>
+  <div class="card">
+    <p class="card-title">🔄 Convert</p>
+    <div class="grid2">
+      <div class="field"><label for="dir">Convert</label><select id="dir" onchange="chg()"><option value="c2p">CGPA to percentage</option><option value="p2c">Percentage to CGPA</option></select></div>
+      <div class="field"><label for="sc">Grading scale</label><select id="sc" onchange="chg()"><option value="4">4.0 scale</option><option value="5">5.0 scale</option><option value="10">10.0 scale</option><option value="custom">Custom maximum</option></select></div>
+    </div>
+    <div class="grid2" id="opts">
+      <div class="field" id="cm" style="display:none"><label for="mx">Maximum CGPA</label><input type="number" id="mx" min="1" step="any" value="4" inputmode="decimal" /></div>
+      <div class="field" id="mt" style="display:none"><label for="meth">10.0 scale method</label><select id="meth"><option value="95">× 9.5 (common)</option><option value="10">× 10 (proportional)</option></select></div>
+    </div>
+    <div class="field"><label for="val" id="vl">Your CGPA</label><input type="number" id="val" min="0" step="any" placeholder="e.g. 3.4" inputmode="decimal" /></div>
+    <button class="btn" onclick="calc()">🔄 Convert</button>
+    <div class="result" id="res">
+      <div class="big-box"><div class="big-num" id="out">0</div><div class="big-lbl" id="lbl"></div></div>
+      <div style="text-align:center"><span class="chip" id="chip"></span></div>
+      <div class="gauge"><div id="gb"></div></div>
+      <div class="gl"><span>0%</span><span>50%</span><span>100%</span></div>
+      <p class="note-box">This is an estimate and not an official equivalence. Ask your university for an official conversion if you need one. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    </div>
+  </div>
+  <div class="card"><p class="card-title">📌 Reference for your scale</p><div class="tbl-wrap"><table class="reft"><thead><tr><th>CGPA</th><th>Percentage</th></tr></thead><tbody id="rt"></tbody></table></div></div>
+
+  <section class="seo-section">
+    <h2>CGPA to Percentage Converter: formulas, examples and honest limits</h2>
+    <p class="upd">Last updated: December 2026</p>
+    <p>This free converter changes CGPA to percentage, or percentage back to CGPA, on a 4.0, 5.0 or 10.0 scale or on a scale you set yourself. It uses the simple proportional method that most students and employers recognise, and the notes below explain why the result is an estimate and not an official equivalence.</p>
+    <h3>How to use this CGPA to percentage converter</h3>
+    <p>Choose whether you want to convert CGPA to percentage or percentage to CGPA, pick your grading scale (4.0, 5.0, 10.0 or a custom maximum), and enter the value. For a 10.0 scale you can choose between a proportional method and the ×9.5 factor that some institutions use. The result appears with a progress bar and a grade band.</p>
+    <h3>The formulas</h3>
+    <ul><li><strong>4.0 scale:</strong> Percentage = CGPA ÷ 4 × 100 (the same as CGPA × 25). CGPA = Percentage ÷ 25.</li><li><strong>5.0 scale:</strong> Percentage = CGPA ÷ 5 × 100 (CGPA × 20).</li><li><strong>10.0 scale:</strong> Percentage = CGPA × 9.5 under the common factor, or CGPA × 10 if proportional.</li><li><strong>Any scale:</strong> Percentage = CGPA ÷ maximum CGPA × 100.</li></ul>
+    <h3>Quick reference: 4.0 scale</h3>
+    <div class="tbl-wrap"><table><tr><th>CGPA</th><th>Percentage</th></tr><tr><td>4.00</td><td>100%</td></tr><tr><td>3.75</td><td>93.75%</td></tr><tr><td>3.50</td><td>87.5%</td></tr><tr><td>3.25</td><td>81.25%</td></tr><tr><td>3.00</td><td>75%</td></tr><tr><td>2.75</td><td>68.75%</td></tr><tr><td>2.50</td><td>62.5%</td></tr><tr><td>2.00</td><td>50%</td></tr></table></div>
+    <h3>Worked examples</h3>
+    <ul><li>A 3.4 CGPA on a 4.0 scale is 3.4 ÷ 4 × 100 = <strong>85%</strong>.</li><li>A 78% result on a 4.0 scale is 78 ÷ 25 = <strong>3.12 CGPA</strong>.</li><li>A 4.2 CGPA on a 5.0 scale is 4.2 × 20 = <strong>84%</strong>.</li><li>An 8.0 CGPA on a 10.0 scale with the ×9.5 factor is 8.0 × 9.5 = <strong>76%</strong>.</li></ul>
+    <h3>Why this is an estimate, not an official equivalence</h3>
+    <p>Universities grade differently. Some use a 4.0 scale, some 5.0 or 10.0, and some use their own conversion tables. Many websites call the proportional formula the "HEC formula", but we could not confirm an official HEC table, and some sources report that HEC has stopped issuing CGPA-to-percentage conversions. For government jobs, scholarships, visas or attestation, ask your university's examination office for an official conversion letter and follow the instructions of the organisation you are applying to.</p>
+    <h3>Where you might need a conversion</h3>
+    <p>Job applications that ask for a percentage, scholarship and CV forms, foreign admissions that ask for a percentage equivalent, and comparison between degrees from different scales. When the organisation does not specify a method, state your CGPA with its scale and, if you also give a percentage, say how you calculated it.</p>
+    <h3>Common mistakes to avoid</h3>
+    <p>Using the "multiply by 10" shortcut on a 4.0 scale, mixing up the 4.0 and 5.0 scales, and quoting a converted percentage as official when it is only an estimate. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+    <h3>Related tools</h3>
+    <div class="related"><a href="gpa-calculator.html">GPA Calculator</a><a href="merit-calculator.html">Merit Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="tools.html">All Tools</a></div>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <div class="faq-item"><h3>How do I convert CGPA to percentage?</h3><p>On a 4.0 scale, divide your CGPA by 4 and multiply by 100, which is the same as multiplying by 25. For example, 3.4 ÷ 4 × 100 = 85%. For a 5.0 scale multiply by 20, and for a 10.0 scale use your university's rule, often a factor of 9.5.</p></div>
+    <div class="faq-item"><h3>Is there an official HEC formula?</h3><p>Many websites call CGPA ÷ 4 × 100 the "HEC formula", but we could not confirm an official HEC conversion table, and some sources report that HEC has stopped issuing CGPA-to-percentage conversions. Treat this tool as an estimate and ask your university for an official conversion letter when one is required.</p></div>
+    <div class="faq-item"><h3>How do I convert percentage to CGPA?</h3><p>Reverse the formula. On a 4.0 scale divide the percentage by 25. For example, 80% ÷ 25 = 3.2 CGPA. On a 5.0 scale divide by 20.</p></div>
+    <div class="faq-item"><h3>Is 3.0 CGPA equal to 75 percent?</h3><p>Under the simple proportional method on a 4.0 scale, yes: 3.0 ÷ 4 × 100 = 75%. Your university may use its own conversion table, so check its rules.</p></div>
+    <div class="faq-item"><h3>What does the "multiply by 10" shortcut do?</h3><p>It is wrong for a 4.0 scale. A 3.5 CGPA is 87.5%, not 35%. The shortcut only makes sense for some 10-point systems, and even then universities differ.</p></div>
+    <div class="faq-item"><h3>Which conversion do employers and universities abroad accept?</h3><p>It depends on the organisation. Some accept a proportional conversion, while others ask for a letter from your university or a credential evaluation. Always read the application instructions.</p></div>
+    <div class="faq-item"><h3>What do the grade bands mean?</h3><p>They are the typical Punjab-board style bands: A1 for 80% and above, A for 70–79%, B for 60–69%, C for 50–59%, D for 40–49% and E for 33–39%. Other boards and universities use different bands.</p></div>
+    <div class="faq-item"><h3>Is my data stored?</h3><p>No. The calculation runs in your browser and nothing you enter is stored or sent to us.</p></div>
+  </section>
+</main>
+<footer><p>⚡ QuickCalcs &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="index.html">Home</a></p><p style="margin-top:.5rem">&copy; 2026 QuickCalcs</p></footer>
+<a class="fb" href="contact.html">💬 Feedback</a>
+<script>
+function toggleMenu(){const h=document.getElementById('hamburger'),n=document.getElementById('nav-mobile'),o=document.getElementById('overlay');if(n.classList.contains('open')){closeMenu();}else{h.classList.add('open');n.classList.add('open');o.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMenu(){document.getElementById('hamburger').classList.remove('open');document.getElementById('nav-mobile').classList.remove('open');document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+window.addEventListener('resize',()=>{if(window.innerWidth>860)closeMenu()});
+const $=id=>document.getElementById(id);
+function maxS(){const s=$('sc').value;return s==='custom'?Math.max(1,parseFloat($('mx').value)||4):parseFloat(s);}
+function factor(){const m=maxS();return (m===10&&$('meth').value==='95')?9.5:100/m;}
+function band(p){return p>=80?'A1 (80% and above)':p>=70?'A (70–79%)':p>=60?'B (60–69%)':p>=50?'C (50–59%)':p>=40?'D (40–49%)':p>=33?'E (33–39%)':'Below pass mark';}
+function chg(){
+  $('cm').style.display=$('sc').value==='custom'?'block':'none';
+  $('mt').style.display=$('sc').value==='10'?'block':'none';
+  $('vl').textContent=$('dir').value==='c2p'?'Your CGPA':'Your percentage';
+  $('val').placeholder=$('dir').value==='c2p'?'e.g. 3.4':'e.g. 85';
+  $('res').style.display='none';table();
+}
+function table(){
+  const m=maxS(),f=factor(),steps=m<=5?[m,m*.9375,m*.875,m*.8125,m*.75,m*.6875,m*.625,m*.5]:[m,m*.9,m*.8,m*.7,m*.6,m*.5];
+  $('rt').innerHTML=steps.map(c=>{const cg=Math.round(c*100)/100;return `<tr><td>${cg}</td><td>${Math.min(100,cg*f).toFixed(2)}%</td></tr>`;}).join('');
+}
+['meth','mx'].forEach(i=>$(i).addEventListener('input',()=>{table();}));
+function calc(){
+  const v=parseFloat($('val').value),m=maxS(),f=factor();
+  if(isNaN(v)||v<0){alert('Please enter a value.');return;}
+  let pct,txt;
+  if($('dir').value==='c2p'){if(v>m){alert('CGPA cannot be above the maximum of '+m+'.');return;}pct=Math.min(100,v*f);txt='Percentage equivalent of CGPA '+v+' out of '+m;$('out').textContent=pct.toFixed(2)+'%';}
+  else{if(v>100){alert('Percentage cannot be above 100.');return;}pct=v;const cg=v/f;txt='CGPA equivalent of '+v+'% on a '+m+' scale';$('out').textContent=cg.toFixed(2)+' / '+m;}
+  $('lbl').textContent=txt;$('chip').textContent='Grade band: '+band(pct);
+  $('gb').style.width='0%';setTimeout(()=>{$('gb').style.width=pct+'%';},80);
+  $('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+chg();
+</script>
+</body>
+</html>
